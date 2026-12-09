@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "extra_optimizer_updates": 3,
+  "extra_global_training_samples": 96,
+  "diagnostic_input": "复用计时窗口末尾的真实训练batch，每rank短轮3个micro，共2轮",
+  "records": [
+    {
+      "epoch": 0,
+      "end_of_loader": false,
+      "sync": false,
+      "engine_steps": 8,
+      "loss": 1.6566869020462036,
+      "lr": [
+        1.6e-08,
+        8.000000000000001e-07,
+        8e-08
+      ]
+    },
+    {
+      "epoch": 0,
+      "end_of_loader": false,
+      "sync": true,
+      "engine_steps": 9,
+      "loss": 1.646712064743042,
+      "lr": [
+        1.8e-08,
+        9e-07,
+        9e-08
+      ]
+    },
+    {
+      "epoch": 0,
+      "end_of_loader": true,
+      "sync": false,
+      "engine_steps": 9,
+      "loss": 1.6541173458099365,
+      "lr": [
+        1.8e-08,
+        9e-07,
+        9e-08
+      ]
+    },
+    {
+      "epoch": 1,
+      "end_of_loader": false,
+      "sync": true,
+      "engine_steps": 10,
+      "loss": 1.68465256690979,
+      "lr": [
+        2e-08,
+        1.0000000000000002e-06,
+        1.0000000000000001e-07
+      ]
+    },
+    {
+      "epoch": 1,
+      "end_of_loader": false,
+      "sync": false,
+      "engine_steps": 10,
+      "loss": 1.6412899494171143,
+      "lr": [
+        2e-08,
+        1.0000000000000002e-06,
+        1.0000000000000001e-07
+      ]
+    },
+    {
+      "epoch": 1,
+      "end_of_loader": true,
+      "sync": true,
+      "engine_steps": 11,
+      "loss": 1.6426548957824707,
+      "lr": [
+        2.2e-08,
+        1.1e-06,
+        1.1e-07
+      ]
+    }
+  ],
+  "validation": {
+    "val/normalized_rmse": 1.2262792587280273,
+    "val/active_normalized_mae": 0.9923464059829712,
+    "val/enabled_accuracy": 0.561375,
+    "val/samples": 80
+  },
+  "validation_samples": 80,
+  "note": "真实全尺寸GPU模型；额外更新和验证在吞吐窗口外，仍计入资源账本；不保存权重"
+}

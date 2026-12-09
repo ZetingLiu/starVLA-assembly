@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "status": "failed_then_fixed",
+      "check": "训练与服务状态归一化逐值一致",
+      "observed_max_abs_diff": 5.9604645e-08,
+      "mismatched_elements": "8/22",
+      "cause": "训练Parquet列表重建float64，原服务先float32归一化",
+      "fix": "新服务保留原float32物理值后转float64归一化，最后float32打包；最终CPU/GPU通过"
+    },
+    {
+      "status": "passed",
+      "check": "最终验证集也使用训练统计，80样本映射一致"
+    }
+  ],
+  "note": "CPU开发校验未占GPU；正式GPU实验5次均完成，原始状态见ledger"
+}

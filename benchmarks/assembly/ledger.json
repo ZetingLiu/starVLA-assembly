@@ -1,0 +1,155 @@
+{
+  "budget_gpu_seconds": 1800,
+  "max_candidates": 3,
+  "runs": [
+    {
+      "name": "mb16-workers2-r1",
+      "candidate": "mb16-workers2",
+      "status": "passed",
+      "started": 1795577771.5864794,
+      "command": [
+        "/home/hello/miniforge3/envs/starVLA/bin/python",
+        "scripts/assembly/train.py",
+        "--config",
+        "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml",
+        "--benchmark",
+        "run_id=mb16-workers2-r1",
+        "run_root_dir=/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly",
+        "datasets.vla_data.num_workers=2",
+        "datasets.vla_data.per_device_batch_size=16",
+        "trainer.max_train_steps=30000",
+        "trainer.num_warmup_steps=1000",
+        "trainer.logging_frequency=1"
+      ],
+      "gpu_seconds": 75.29136919975281,
+      "timeout": 300,
+      "pid": 522319,
+      "exit_code": 0,
+      "ended": 1795577846.8778503
+    },
+    {
+      "name": "mb16-workers2-nogc-r1",
+      "candidate": "mb16-workers2-nogc",
+      "status": "passed",
+      "started": 1795577872.7874053,
+      "command": [
+        "/home/hello/miniforge3/envs/starVLA/bin/python",
+        "scripts/assembly/train.py",
+        "--config",
+        "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml",
+        "--benchmark",
+        "run_id=mb16-workers2-nogc-r1",
+        "run_root_dir=/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly",
+        "datasets.vla_data.num_workers=2",
+        "datasets.vla_data.per_device_batch_size=16",
+        "trainer.max_train_steps=30000",
+        "trainer.num_warmup_steps=1000",
+        "trainer.logging_frequency=1",
+        "trainer.gradient_checkpointing=false"
+      ],
+      "gpu_seconds": 55.90985059738159,
+      "timeout": 300,
+      "pid": 548521,
+      "exit_code": 0,
+      "ended": 1795577928.6972578
+    },
+    {
+      "name": "mb16-workers2-r2",
+      "candidate": "mb16-workers2",
+      "status": "passed",
+      "started": 1795577987.3168848,
+      "command": [
+        "/home/hello/miniforge3/envs/starVLA/bin/python",
+        "scripts/assembly/train.py",
+        "--config",
+        "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml",
+        "--benchmark",
+        "run_id=mb16-workers2-r2",
+        "run_root_dir=/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly",
+        "datasets.vla_data.num_workers=2",
+        "datasets.vla_data.per_device_batch_size=16",
+        "trainer.max_train_steps=30000",
+        "trainer.num_warmup_steps=1000",
+        "trainer.logging_frequency=1"
+      ],
+      "gpu_seconds": 60.831583976745605,
+      "timeout": 300,
+      "pid": 580787,
+      "exit_code": 0,
+      "ended": 1795578048.1484709
+    },
+    {
+      "name": "mb16-workers2-deterministic-r1",
+      "candidate": "mb16-workers2-deterministic",
+      "status": "passed",
+      "started": 1795578348.782438,
+      "command": [
+        "/home/hello/miniforge3/envs/starVLA/bin/python",
+        "scripts/assembly/train.py",
+        "--config",
+        "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml",
+        "--benchmark",
+        "run_id=mb16-workers2-deterministic-r1",
+        "run_root_dir=/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly",
+        "datasets.vla_data.num_workers=2",
+        "datasets.vla_data.per_device_batch_size=16",
+        "trainer.max_train_steps=30000",
+        "trainer.num_warmup_steps=1000",
+        "trainer.logging_frequency=1"
+      ],
+      "gpu_seconds": 67.33103227615356,
+      "timeout": 300,
+      "pid": 667118,
+      "exit_code": 0,
+      "ended": 1795578416.113471
+    },
+    {
+      "name": "mb16-workers2-deterministic-r2",
+      "candidate": "mb16-workers2-deterministic",
+      "status": "passed",
+      "started": 1795578463.720142,
+      "command": [
+        "/home/hello/miniforge3/envs/starVLA/bin/python",
+        "scripts/assembly/train.py",
+        "--config",
+        "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml",
+        "--benchmark",
+        "run_id=mb16-workers2-deterministic-r2",
+        "run_root_dir=/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly",
+        "datasets.vla_data.num_workers=2",
+        "datasets.vla_data.per_device_batch_size=16",
+        "trainer.max_train_steps=30000",
+        "trainer.num_warmup_steps=1000",
+        "trainer.logging_frequency=1"
+      ],
+      "gpu_seconds": 67.61122798919678,
+      "timeout": 300,
+      "pid": 692876,
+      "environment": {
+        "ASSEMBLY_DETERMINISTIC": "1",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "CUDA_VISIBLE_DEVICES": "1"
+      },
+      "exit_code": 0,
+      "ended": 1795578531.3313715
+    }
+  ],
+  "protocol": {
+    "warmup": 4,
+    "measure": 8,
+    "seed": 42,
+    "schedule_steps": 30000,
+    "warmup_schedule": 1000,
+    "search": "自适应单因素：baseline显示数据等待<1ms，GPU计算占主导；保持micro16/GA1/workers2，候选关闭梯度检查点，检查数值一致性。",
+    "repeats": 2,
+    "relative_noise_threshold": 0.03,
+    "loss_tolerance": {
+      "rtol": 0.0001,
+      "atol": 1e-05
+    },
+    "grad_tolerance": {
+      "rtol": 0.001,
+      "atol": 0.0001
+    }
+  }
+}

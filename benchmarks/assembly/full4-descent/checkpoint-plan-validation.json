@@ -1,0 +1,81 @@
+{
+  "scope": "真实启动脚本CPU dry-run及最终OmegaConf解析；未启动训练",
+  "cases": [
+    {
+      "bs": 2,
+      "args": [],
+      "steps": [
+        6000,
+        12000,
+        18000,
+        24000
+      ],
+      "status": "passed"
+    },
+    {
+      "bs": 2,
+      "args": [
+        "--checkpoint_count",
+        "3"
+      ],
+      "steps": [
+        8000,
+        16000,
+        24000
+      ],
+      "status": "passed"
+    },
+    {
+      "bs": 2,
+      "args": [
+        "--max_steps",
+        "10001"
+      ],
+      "steps": [
+        2501,
+        5001,
+        7501,
+        10001
+      ],
+      "status": "passed"
+    },
+    {
+      "bs": 8,
+      "args": [],
+      "steps": [
+        6000,
+        12000,
+        18000,
+        24000
+      ],
+      "status": "passed"
+    },
+    {
+      "bs": 8,
+      "args": [
+        "--checkpoint_count",
+        "3"
+      ],
+      "steps": [
+        8000,
+        16000,
+        24000
+      ],
+      "status": "passed"
+    },
+    {
+      "bs": 8,
+      "args": [
+        "--max_steps",
+        "10001"
+      ],
+      "steps": [
+        2501,
+        5001,
+        7501,
+        10001
+      ],
+      "status": "passed"
+    }
+  ]
+}

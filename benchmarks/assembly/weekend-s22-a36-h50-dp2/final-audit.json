@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "metadata_hash_unchanged": true,
+  "data_stat_unchanged": true,
+  "base_stat_unchanged": true,
+  "changed_sources_after_initial_identity": {
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/weekend_reduced_dataset.py": {
+      "before": "4410bcda75a6fd290514887859d32e725f13d93a5588a51a6220e5a952d14d65",
+      "after": "5092bf33f3b346f99810da8f5d99a9a06a828d955520bfefd13543027c03f6b0"
+    },
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/train.py": {
+      "before": "cc57685108f90b7566c6e826db4ac6a2f16ea12281009c77772022c54a865dd1",
+      "after": "cee9fa3580c1c864d07cd8bb8511d8af688323c1a326295eeb49bd52e613062e"
+    },
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/verify_checkpoint_plan_cpu.py": {
+      "before": "00bf6d61b621730312155fa39b551f89f7733aa5c175cfb029ecbf8fac175329",
+      "after": "3a31609fbbbbdfebdd18d0c6eb1d86216545672a2dc0068fca60e1c5c6726cc3"
+    },
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/probe.py": {
+      "before": "15e80e60a4d4d862f96f648661009c15dd1181a53b33396c6fa79a388baebb46",
+      "after": "579c5c386d3488ed8c829d9dc2d6b0ee7d4b070d64a709d6210668191cd13031"
+    },
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/runner.py": {
+      "before": "ba5f27b66da9bc43fadfdbb11425c8965987228e9201e89e1ec0eb28db026d03",
+      "after": "b521b1ddc6ef52c4cd8ac9e26add7c80e65cf5e186c577a023a71e357127e45a"
+    },
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/check_cpu.py": {
+      "before": "807d9613c94cd5ebc7ce1580682977e695a784e318682322886199c0e972869d",
+      "after": "e6e15d0b93c592e30f85793360d9dfdd05ceee9afc7cc65bfb3c2e18d2f8041f"
+    },
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/audit.py": {
+      "before": "3e6845162cd9a4f6b691cba5fd8cf043d11b71ffc93a882be12c97c3da5a1f89",
+      "after": "0037e6bc7b39c4b45f016bcf8c164d8771be01bd3b1b31e3cd297522677497bb"
+    }
+  },
+  "notes": [
+    "初始身份已包含S22/A36投影；后续仅新配置跨轮计步与验证统计修正，详情见PLAN",
+    "正式启动器最后显式固定原生分配器，dry-run验证通过；GPU确认使用相同原生分配器",
+    "GPU 1/2已释放；正式训练未启动；完整权重写盘数为0"
+  ]
+}

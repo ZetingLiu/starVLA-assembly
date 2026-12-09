@@ -1,0 +1,14 @@
+{
+  "time": 1796107197.5249267,
+  "new_authorization": "用户停止长训并要求优化model_time与吞吐；本轮独立上限30 GPU-min，不覆盖此前BS1短测及用户长训费用",
+  "frozen": "DP4/ZeRO2/BF16/GBS32/seed42/24000 scheduler/1000 warmup/fullbase/原数据与模型",
+  "protocol": "每配置1预热+3测量，含哈希与同步；仅改变micro与GA；最多BS2/4/8三配置，可预算内重复",
+  "code_sha256": {
+    "scripts/assembly/train.py": "28eaa537a2c539d1f59d28f24e304d8054576057bd8a28b2267498f4ea5f55ef",
+    "starVLA/training/train_starvla.py": "c5aa42bf95f5d6a5eb294bb606bad94fc4d253efba92fefccab821f688131645",
+    "benchmarks/assembly/full4-descent/fast-tune/probe.py": "c12ca461b11c343dabe66693c09c2ca0a876af801724e3d14ceaebd393623dc9",
+    "benchmarks/assembly/full4-descent/fast-tune/run.py": "02cc269fda95957e4d95e70c9ead258c994e5bfcfe6769745bbe6dd27b9dc148",
+    "benchmarks/assembly/full4-descent/recipe-bs2.yaml": "97c5e2a0088f73f43b153bb9a060d145cab5ac4c1e14f196698b7e76a49d917c"
+  },
+  "failed_run": "mb2-r1: FP32 linspace indices rounded past large tensor end; integer indices fixed; 51 seconds charged"
+}

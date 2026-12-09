@@ -1,0 +1,9 @@
+{
+  "run": "mb1-140913",
+  "rc": 0,
+  "wall_seconds": 395,
+  "accounting": "Ceil timeout process lifetime including initialization and exit, observed within 0.5 seconds; original launcher paused to prevent unaffordable next candidate",
+  "controller_pid": 1168952,
+  "timeout_pid": 1168988,
+  "wait_status": 0
+}

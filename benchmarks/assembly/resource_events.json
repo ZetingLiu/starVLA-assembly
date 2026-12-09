@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "test": "四卡NCCL准入",
+      "devices": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "status": "failed_resource_conflict",
+      "reason": "预检期间GPU5外部PID467573占用84248MiB；不终止外部任务，切换空闲GPU6",
+      "estimated_upper_gpu_seconds": 80
+    },
+    {
+      "test": "四卡NCCL成功准入",
+      "devices": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "status": "passed",
+      "conservative_upper_gpu_seconds": 60
+    },
+    {
+      "test": "首次正式训练初始化失败",
+      "devices": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "status": "failed_wandb_403",
+      "reason": "tmux服务器未继承主机代理；worker已修复代理继承，独立online创建和上传通过",
+      "conservative_upper_gpu_seconds": 240
+    }
+  ],
+  "note": "辅助检查/失败按保守上界计费，与ledger训练短测相加仍小于1800 GPU秒；正式持续训练单独按用户授权运行。"
+}

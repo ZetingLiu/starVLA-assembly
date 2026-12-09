@@ -1,0 +1,69 @@
+{
+  "inspected_at": "2026-10-14T06:43:33.949620+00:00",
+  "repository": "/data/zetingliu/starVLA_frontop",
+  "branch": "starvla-pro6000",
+  "base_branch": "piper_ascend",
+  "base_commit": "66476cde5f75b6ae637d305934754557db4c26d5",
+  "gpu_count": 8,
+  "gpu_model": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "memory_per_gpu_mib": 97887,
+  "compute_capability": "12.0",
+  "driver": "580.178.04",
+  "driver_max_cuda": "13.0",
+  "system_nvcc": "12.4.131",
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-38-generic",
+  "cpu": "2 x Intel Xeon Platinum 8563C",
+  "logical_cpus": 208,
+  "environment_prefix": "/data/miniconda3/envs/starvla-pro6000",
+  "torch_target": "2.7.1+cu128",
+  "torchvision_target": "0.22.1+cu128",
+  "attention": "sdpa",
+  "precision": "bfloat16",
+  "nccl_target": "2.31.2",
+  "dataset": "/home/ubuntu130/datasets/PIPER_ISAAC_922/lerobot_dataset_922",
+  "dataset_layout": "v3.0",
+  "episodes": 300,
+  "frames": 136800,
+  "action_dim": 7,
+  "state_dim": 7,
+  "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+  "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "installation_status": "complete",
+  "runtime_validation_status": "passed",
+  "runtime_checks": {
+    "pip_check": "passed",
+    "bf16_backward": "passed",
+    "sdpa_backward": "passed",
+    "torchvision_cuda_nms": "passed",
+    "real_video_decode": "passed",
+    "nccl_all_reduce": {
+      "ranks": 8,
+      "message_bytes": [
+        4,
+        1048576,
+        16777216
+      ],
+      "runtime": "2.31.2",
+      "status": "passed"
+    },
+    "lora_checkpoint_tests": {
+      "count": 22,
+      "status": "passed"
+    }
+  },
+  "pretrained_training_smoke_status": "passed",
+  "model_download_status": "complete_sha256_verified",
+  "training_modes_verified": [
+    "single_gpu_bf16_accum8",
+    "dual_gpu_ddp_bf16_accum4"
+  ],
+  "preferred_physical_gpus": [
+    6,
+    7
+  ],
+  "preferred_num_processes": 2,
+  "preferred_gradient_accumulation_steps": 1,
+  "preferred_effective_batch_size": 64,
+  "preferred_batch_per_device": 32
+}

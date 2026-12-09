@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "layer": "frontop真实rollout环境CPU函数；未启动模拟器或GPU",
+  "source": "/home/data2/frontop/funsim-dev-20261127/Project54/training/policy_contract.py",
+  "source_sha256": "7dd6b187aaf9443df27ab2efb4f6aface6a0d74ef5bf1dc843827d40de1ba447",
+  "raw_dim": 41,
+  "action_dim": 41,
+  "tcp_replaced_by_observation": true,
+  "fixed_channels_zero": true,
+  "working_switches_preserved": [
+    30,
+    32
+  ]
+}

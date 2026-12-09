@@ -1,0 +1,1019 @@
+{
+  "generated_at": "2026-12-01T15:15:07.457174+08:00",
+  "scope": "仅普通screen三配置四次运行与普通confirm两次；确定性诊断完全排除",
+  "performance_rows": [
+    {
+      "run": "screen-ll-gc-true-r1",
+      "phase": "screen",
+      "protocol": "ll",
+      "gradient_checkpointing": true,
+      "micro_batch": 8,
+      "gradient_accumulation": 1,
+      "world_size": 4,
+      "global_batch": 32,
+      "warmup_updates": 2,
+      "measured_updates": 6,
+      "measured_samples": 192,
+      "wall_mean_s": 6.017453721879671,
+      "measurement_wall_s": 36.104722331278026,
+      "host_update_mean_s": 6.018971961612503,
+      "p50_s": 5.9923592284321785,
+      "p95_s": 6.290696646319702,
+      "model_micro_mean_s": 6.009680313873105,
+      "model_update_mean_s": 6.01214906736277,
+      "samples_s": 5.317863913709363,
+      "peak_allocated_gib": 38.44124889373779,
+      "peak_reserved_gib": 49.603515625,
+      "peak_allocated_per_rank_gib": [
+        38.42903423309326,
+        38.44124889373779,
+        38.43439960479736,
+        38.42600393295288
+      ],
+      "peak_reserved_per_rank_gib": [
+        49.578125,
+        49.603515625,
+        49.583984375,
+        49.58203125
+      ],
+      "host_cv": 0.03670776121851078,
+      "host_cv_percent": 3.6707761218510777,
+      "run_wall_seconds": 109,
+      "gpu_minutes": 7.266666666666667,
+      "window_slowest_rank": 1,
+      "window_wall_s_per_rank": [
+        36.10472228098661,
+        36.104722331278026,
+        36.10470356978476,
+        36.10466688591987
+      ],
+      "slowest_rank_each_measured_update": [
+        {
+          "update": 3,
+          "rank": 0,
+          "host_s": 5.794825121760368,
+          "host_s_per_rank": [
+            5.794825121760368,
+            5.793852963019162,
+            5.794131952803582,
+            5.79442063299939
+          ]
+        },
+        {
+          "update": 4,
+          "rank": 0,
+          "host_s": 6.1359269306994975,
+          "host_s_per_rank": [
+            6.1359269306994975,
+            6.135892308782786,
+            6.135485270060599,
+            6.135231670923531
+          ]
+        },
+        {
+          "update": 5,
+          "rank": 3,
+          "host_s": 6.2633400009945035,
+          "host_s_per_rank": [
+            6.260650268755853,
+            6.260066108312458,
+            6.2602885835804045,
+            6.2633400009945035
+          ]
+        },
+        {
+          "update": 6,
+          "rank": 2,
+          "host_s": 5.8487915261648595,
+          "host_s_per_rank": [
+            5.842535030096769,
+            5.843588703777641,
+            5.8487915261648595,
+            5.841298731975257
+          ]
+        },
+        {
+          "update": 7,
+          "rank": 1,
+          "host_s": 5.771132661961019,
+          "host_s_per_rank": [
+            5.770903775002807,
+            5.771132661961019,
+            5.76526840403676,
+            5.7693295129574835
+          ]
+        },
+        {
+          "update": 8,
+          "rank": 3,
+          "host_s": 6.2998155280947685,
+          "host_s_per_rank": [
+            6.298619523178786,
+            6.299369466025382,
+            6.299080464988947,
+            6.2998155280947685
+          ]
+        }
+      ],
+      "timing_note": "screen含逐样本哈希和每micro显式CUDA同步",
+      "runtime_valid": true,
+      "production_validated": false,
+      "sources": {
+        "measured": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/measured.json",
+        "rank_files": [
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/rank-0.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/rank-1.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/rank-2.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/rank-3.json"
+        ]
+      }
+    },
+    {
+      "run": "screen-auto-gc-true-r1",
+      "phase": "screen",
+      "protocol": "auto",
+      "gradient_checkpointing": true,
+      "micro_batch": 8,
+      "gradient_accumulation": 1,
+      "world_size": 4,
+      "global_batch": 32,
+      "warmup_updates": 2,
+      "measured_updates": 6,
+      "measured_samples": 192,
+      "wall_mean_s": 3.747498501014585,
+      "measurement_wall_s": 22.484991006087512,
+      "host_update_mean_s": 3.7477986234395453,
+      "p50_s": 3.6792278294451535,
+      "p95_s": 3.978372937301174,
+      "model_micro_mean_s": 3.737893176556099,
+      "model_update_mean_s": 3.741013825405389,
+      "samples_s": 8.539029432923435,
+      "peak_allocated_gib": 38.44124889373779,
+      "peak_reserved_gib": 49.603515625,
+      "peak_allocated_per_rank_gib": [
+        38.42903423309326,
+        38.44124889373779,
+        38.43439960479736,
+        38.42600393295288
+      ],
+      "peak_reserved_per_rank_gib": [
+        49.578125,
+        49.603515625,
+        49.583984375,
+        49.58203125
+      ],
+      "host_cv": 0.0387248058789436,
+      "host_cv_percent": 3.87248058789436,
+      "run_wall_seconds": 91,
+      "gpu_minutes": 6.066666666666666,
+      "window_slowest_rank": 0,
+      "window_wall_s_per_rank": [
+        22.484991006087512,
+        22.48496945016086,
+        22.484976490028203,
+        22.484975847881287
+      ],
+      "slowest_rank_each_measured_update": [
+        {
+          "update": 3,
+          "rank": 0,
+          "host_s": 3.6414965610019863,
+          "host_s_per_rank": [
+            3.6414965610019863,
+            3.6407098663039505,
+            3.6399277690798044,
+            3.6396309081465006
+          ]
+        },
+        {
+          "update": 4,
+          "rank": 0,
+          "host_s": 3.8525748499669135,
+          "host_s_per_rank": [
+            3.8525748499669135,
+            3.8515852401033044,
+            3.8524559224024415,
+            3.8520902362652123
+          ]
+        },
+        {
+          "update": 5,
+          "rank": 3,
+          "host_s": 4.020305633079261,
+          "host_s_per_rank": [
+            4.019616842735559,
+            4.019642955157906,
+            4.020087806973606,
+            4.020305633079261
+          ]
+        },
+        {
+          "update": 6,
+          "rank": 2,
+          "host_s": 3.622352184727788,
+          "host_s_per_rank": [
+            3.621092415880412,
+            3.62193143973127,
+            3.622352184727788,
+            3.6215494768694043
+          ]
+        },
+        {
+          "update": 7,
+          "rank": 3,
+          "host_s": 3.6331034139730036,
+          "host_s_per_rank": [
+            3.6322869011200964,
+            3.632847486063838,
+            3.633043410256505,
+            3.6331034139730036
+          ]
+        },
+        {
+          "update": 8,
+          "rank": 0,
+          "host_s": 3.7169590978883207,
+          "host_s_per_rank": [
+            3.7169590978883207,
+            3.714243338909,
+            3.7130042812786996,
+            3.713996895123273
+          ]
+        }
+      ],
+      "timing_note": "screen含逐样本哈希和每micro显式CUDA同步",
+      "runtime_valid": true,
+      "production_validated": false,
+      "sources": {
+        "measured": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-true-r1/measured.json",
+        "rank_files": [
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-true-r1/rank-0.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-true-r1/rank-1.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-true-r1/rank-2.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-true-r1/rank-3.json"
+        ]
+      }
+    },
+    {
+      "run": "screen-ll-gc-true-r2",
+      "phase": "screen",
+      "protocol": "ll",
+      "gradient_checkpointing": true,
+      "micro_batch": 8,
+      "gradient_accumulation": 1,
+      "world_size": 4,
+      "global_batch": 32,
+      "warmup_updates": 2,
+      "measured_updates": 6,
+      "measured_samples": 192,
+      "wall_mean_s": 5.8882969175465405,
+      "measurement_wall_s": 35.32978150527924,
+      "host_update_mean_s": 5.889544214510049,
+      "p50_s": 5.884594191564247,
+      "p95_s": 6.1627066931687295,
+      "model_micro_mean_s": 5.880166815089372,
+      "model_update_mean_s": 5.883157259163757,
+      "samples_s": 5.434508559621573,
+      "peak_allocated_gib": 38.44124889373779,
+      "peak_reserved_gib": 49.603515625,
+      "peak_allocated_per_rank_gib": [
+        38.42903423309326,
+        38.44124889373779,
+        38.43439960479736,
+        38.42600393295288
+      ],
+      "peak_reserved_per_rank_gib": [
+        49.578125,
+        49.603515625,
+        49.583984375,
+        49.58203125
+      ],
+      "host_cv": 0.03683731795998624,
+      "host_cv_percent": 3.6837317959986238,
+      "run_wall_seconds": 110,
+      "gpu_minutes": 7.333333333333333,
+      "window_slowest_rank": 2,
+      "window_wall_s_per_rank": [
+        35.32978012599051,
+        35.329773045144975,
+        35.32978150527924,
+        35.329756716266274
+      ],
+      "slowest_rank_each_measured_update": [
+        {
+          "update": 3,
+          "rank": 2,
+          "host_s": 5.652377443853766,
+          "host_s_per_rank": [
+            5.648795408662409,
+            5.64782802015543,
+            5.652377443853766,
+            5.648425373714417
+          ]
+        },
+        {
+          "update": 4,
+          "rank": 0,
+          "host_s": 6.055290563032031,
+          "host_s_per_rank": [
+            6.055290563032031,
+            6.050824183039367,
+            6.045985032338649,
+            6.049454879947007
+          ]
+        },
+        {
+          "update": 5,
+          "rank": 0,
+          "host_s": 6.04484939808026,
+          "host_s_per_rank": [
+            6.04484939808026,
+            6.044688594993204,
+            6.044658835045993,
+            6.04476629383862
+          ]
+        },
+        {
+          "update": 6,
+          "rank": 2,
+          "host_s": 5.661896827165037,
+          "host_s_per_rank": [
+            5.659549415111542,
+            5.661634750198573,
+            5.661896827165037,
+            5.661809066776186
+          ]
+        },
+        {
+          "update": 7,
+          "rank": 1,
+          "host_s": 5.7243389850482345,
+          "host_s_per_rank": [
+            5.721800070721656,
+            5.7243389850482345,
+            5.724123036954552,
+            5.724306395277381
+          ]
+        },
+        {
+          "update": 8,
+          "rank": 0,
+          "host_s": 6.198512069880962,
+          "host_s_per_rank": [
+            6.198512069880962,
+            6.1969677419401705,
+            6.19767587678507,
+            6.197369078639895
+          ]
+        }
+      ],
+      "timing_note": "screen含逐样本哈希和每micro显式CUDA同步",
+      "runtime_valid": true,
+      "production_validated": false,
+      "sources": {
+        "measured": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r2/measured.json",
+        "rank_files": [
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r2/rank-0.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r2/rank-1.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r2/rank-2.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r2/rank-3.json"
+        ]
+      }
+    },
+    {
+      "run": "screen-auto-gc-false-r1",
+      "phase": "screen",
+      "protocol": "auto",
+      "gradient_checkpointing": false,
+      "micro_batch": 8,
+      "gradient_accumulation": 1,
+      "world_size": 4,
+      "global_batch": 32,
+      "warmup_updates": 2,
+      "measured_updates": 6,
+      "measured_samples": 192,
+      "wall_mean_s": 3.2878679753436395,
+      "measurement_wall_s": 19.727207852061838,
+      "host_update_mean_s": 3.288646405329928,
+      "p50_s": 3.272683691000566,
+      "p95_s": 3.378777971258387,
+      "model_micro_mean_s": 3.2784454270731658,
+      "model_update_mean_s": 3.281014907096202,
+      "samples_s": 9.732750901184055,
+      "peak_allocated_gib": 62.302963733673096,
+      "peak_reserved_gib": 77.13671875,
+      "peak_allocated_per_rank_gib": [
+        62.30213785171509,
+        62.27685260772705,
+        62.302963733673096,
+        62.30283212661743
+      ],
+      "peak_reserved_per_rank_gib": [
+        77.080078125,
+        77.13671875,
+        77.0859375,
+        77.115234375
+      ],
+      "host_cv": 0.017257093926249734,
+      "host_cv_percent": 1.7257093926249734,
+      "run_wall_seconds": 92,
+      "gpu_minutes": 6.133333333333334,
+      "window_slowest_rank": 1,
+      "window_wall_s_per_rank": [
+        19.72717885207385,
+        19.727207852061838,
+        19.727203292306513,
+        19.727186711970717
+      ],
+      "slowest_rank_each_measured_update": [
+        {
+          "update": 3,
+          "rank": 0,
+          "host_s": 3.4048979189246893,
+          "host_s_per_rank": [
+            3.4048979189246893,
+            3.402532794047147,
+            3.402993015013635,
+            3.402350422926247
+          ]
+        },
+        {
+          "update": 4,
+          "rank": 1,
+          "host_s": 3.2291973950341344,
+          "host_s_per_rank": [
+            3.226528118830174,
+            3.2291973950341344,
+            3.2270728992298245,
+            3.2266128077171743
+          ]
+        },
+        {
+          "update": 5,
+          "rank": 3,
+          "host_s": 3.2607434168457985,
+          "host_s_per_rank": [
+            3.260110357310623,
+            3.2590576838701963,
+            3.259464595001191,
+            3.2607434168457985
+          ]
+        },
+        {
+          "update": 6,
+          "rank": 0,
+          "host_s": 3.2519976077601314,
+          "host_s_per_rank": [
+            3.2519976077601314,
+            3.2498246002942324,
+            3.25136567465961,
+            3.2509841942228377
+          ]
+        },
+        {
+          "update": 7,
+          "rank": 1,
+          "host_s": 3.30041812825948,
+          "host_s_per_rank": [
+            3.2988031138665974,
+            3.30041812825948,
+            3.299332084134221,
+            3.2996206348761916
+          ]
+        },
+        {
+          "update": 8,
+          "rank": 3,
+          "host_s": 3.2846239651553333,
+          "host_s_per_rank": [
+            3.2840488026849926,
+            3.2845079451799393,
+            3.2838543923571706,
+            3.2846239651553333
+          ]
+        }
+      ],
+      "timing_note": "screen含逐样本哈希和每micro显式CUDA同步",
+      "runtime_valid": true,
+      "production_validated": false,
+      "sources": {
+        "measured": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-false-r1/measured.json",
+        "rank_files": [
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-false-r1/rank-0.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-false-r1/rank-1.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-false-r1/rank-2.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-false-r1/rank-3.json"
+        ]
+      }
+    },
+    {
+      "run": "confirm-ll-gc-true-r1",
+      "phase": "confirm",
+      "protocol": "ll",
+      "gradient_checkpointing": true,
+      "micro_batch": 8,
+      "gradient_accumulation": 1,
+      "world_size": 4,
+      "global_batch": 32,
+      "warmup_updates": 2,
+      "measured_updates": 12,
+      "measured_samples": 384,
+      "wall_mean_s": 5.902556416500981,
+      "measurement_wall_s": 70.83067699801177,
+      "host_update_mean_s": 5.904617837242161,
+      "p50_s": 5.933602083707228,
+      "p95_s": 6.109544801688753,
+      "model_micro_mean_s": 5.901202496082988,
+      "model_update_mean_s": 5.903649863631775,
+      "samples_s": 5.42137977886021,
+      "peak_allocated_gib": 38.44124889373779,
+      "peak_reserved_gib": 49.603515625,
+      "peak_allocated_per_rank_gib": [
+        38.42903423309326,
+        38.44124889373779,
+        38.43439960479736,
+        38.42600393295288
+      ],
+      "peak_reserved_per_rank_gib": [
+        49.578125,
+        49.603515625,
+        49.583984375,
+        49.58203125
+      ],
+      "host_cv": 0.025431910783730933,
+      "host_cv_percent": 2.543191078373093,
+      "run_wall_seconds": 144,
+      "gpu_minutes": 9.6,
+      "window_slowest_rank": 3,
+      "window_wall_s_per_rank": [
+        70.83067460823804,
+        70.83066056808457,
+        70.83062204672024,
+        70.83067699801177
+      ],
+      "slowest_rank_each_measured_update": [
+        {
+          "update": 3,
+          "rank": 2,
+          "host_s": 5.775553632993251,
+          "host_s_per_rank": [
+            5.773222491610795,
+            5.77364548901096,
+            5.775553632993251,
+            5.772808375302702
+          ]
+        },
+        {
+          "update": 4,
+          "rank": 1,
+          "host_s": 6.001303255092353,
+          "host_s_per_rank": [
+            6.000153244938701,
+            6.001303255092353,
+            5.99768331181258,
+            5.999857169110328
+          ]
+        },
+        {
+          "update": 5,
+          "rank": 1,
+          "host_s": 6.015915629919618,
+          "host_s_per_rank": [
+            6.011408526916057,
+            6.015915629919618,
+            6.011167922057211,
+            6.010283665265888
+          ]
+        },
+        {
+          "update": 6,
+          "rank": 3,
+          "host_s": 5.707552768755704,
+          "host_s_per_rank": [
+            5.696728285867721,
+            5.693184191826731,
+            5.69939901586622,
+            5.707552768755704
+          ]
+        },
+        {
+          "update": 7,
+          "rank": 1,
+          "host_s": 5.762179325800389,
+          "host_s_per_rank": [
+            5.759982204064727,
+            5.762179325800389,
+            5.761005912907422,
+            5.757675142027438
+          ]
+        },
+        {
+          "update": 8,
+          "rank": 0,
+          "host_s": 5.985755679197609,
+          "host_s_per_rank": [
+            5.985755679197609,
+            5.9841065080836415,
+            5.98287934390828,
+            5.980018648784608
+          ]
+        },
+        {
+          "update": 9,
+          "rank": 0,
+          "host_s": 6.159870469942689,
+          "host_s_per_rank": [
+            6.159870469942689,
+            6.1598259108141065,
+            6.158453842159361,
+            6.1581232361495495
+          ]
+        },
+        {
+          "update": 10,
+          "rank": 3,
+          "host_s": 5.809114315081388,
+          "host_s_per_rank": [
+            5.808607934974134,
+            5.807788330130279,
+            5.8080287841148674,
+            5.809114315081388
+          ]
+        },
+        {
+          "update": 11,
+          "rank": 1,
+          "host_s": 6.068369254935533,
+          "host_s_per_rank": [
+            6.064961643889546,
+            6.068369254935533,
+            6.067321661859751,
+            6.063578094355762
+          ]
+        },
+        {
+          "update": 12,
+          "rank": 3,
+          "host_s": 5.674522079993039,
+          "host_s_per_rank": [
+            5.672921856865287,
+            5.671880506910384,
+            5.672428206074983,
+            5.674522079993039
+          ]
+        },
+        {
+          "update": 13,
+          "rank": 1,
+          "host_s": 5.881448488216847,
+          "host_s_per_rank": [
+            5.878731597214937,
+            5.881448488216847,
+            5.879809881094843,
+            5.880891404114664
+          ]
+        },
+        {
+          "update": 14,
+          "rank": 0,
+          "host_s": 6.013829146977514,
+          "host_s_per_rank": [
+            6.013829146977514,
+            6.009408003184944,
+            6.011790183372796,
+            6.011288561858237
+          ]
+        }
+      ],
+      "timing_note": "confirm无输入哈希及额外逐microCUDA同步；保留正式计算和原有loss/grad同步，窗口边界同步",
+      "runtime_valid": true,
+      "production_validated": false,
+      "sources": {
+        "measured": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-ll-gc-true-r1/measured.json",
+        "rank_files": [
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-ll-gc-true-r1/rank-0.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-ll-gc-true-r1/rank-1.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-ll-gc-true-r1/rank-2.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-ll-gc-true-r1/rank-3.json"
+        ]
+      }
+    },
+    {
+      "run": "confirm-auto-gc-true-r1",
+      "phase": "confirm",
+      "protocol": "auto",
+      "gradient_checkpointing": true,
+      "micro_batch": 8,
+      "gradient_accumulation": 1,
+      "world_size": 4,
+      "global_batch": 32,
+      "warmup_updates": 2,
+      "measured_updates": 12,
+      "measured_samples": 384,
+      "wall_mean_s": 3.775612004993794,
+      "measurement_wall_s": 45.307344059925526,
+      "host_update_mean_s": 3.7767006466165185,
+      "p50_s": 3.8151179382111877,
+      "p95_s": 4.072690945630893,
+      "model_micro_mean_s": 3.774455043982016,
+      "model_update_mean_s": 3.7758177793196714,
+      "samples_s": 8.475447148084964,
+      "peak_allocated_gib": 38.44124889373779,
+      "peak_reserved_gib": 49.603515625,
+      "peak_allocated_per_rank_gib": [
+        38.42903423309326,
+        38.44124889373779,
+        38.43439960479736,
+        38.42600393295288
+      ],
+      "peak_reserved_per_rank_gib": [
+        49.578125,
+        49.603515625,
+        49.583984375,
+        49.58203125
+      ],
+      "host_cv": 0.05386017960242507,
+      "host_cv_percent": 5.386017960242507,
+      "run_wall_seconds": 110,
+      "gpu_minutes": 7.333333333333333,
+      "window_slowest_rank": 0,
+      "window_wall_s_per_rank": [
+        45.307344059925526,
+        45.30733474902809,
+        45.30732352891937,
+        45.30733086913824
+      ],
+      "slowest_rank_each_measured_update": [
+        {
+          "update": 3,
+          "rank": 3,
+          "host_s": 3.588584580924362,
+          "host_s_per_rank": [
+            3.5866873213090003,
+            3.5876278849318624,
+            3.587084881030023,
+            3.588584580924362
+          ]
+        },
+        {
+          "update": 4,
+          "rank": 0,
+          "host_s": 4.079394670203328,
+          "host_s_per_rank": [
+            4.079394670203328,
+            4.0776651138439775,
+            4.078273240011185,
+            4.076891103759408
+          ]
+        },
+        {
+          "update": 5,
+          "rank": 1,
+          "host_s": 3.8179279272444546,
+          "host_s_per_rank": [
+            3.8163834759034216,
+            3.8179279272444546,
+            3.8165100188925862,
+            3.81683839764446
+          ]
+        },
+        {
+          "update": 6,
+          "rank": 2,
+          "host_s": 3.609656970947981,
+          "host_s_per_rank": [
+            3.6088604191318154,
+            3.609028283972293,
+            3.609656970947981,
+            3.6086964551359415
+          ]
+        },
+        {
+          "update": 7,
+          "rank": 0,
+          "host_s": 3.54713112488389,
+          "host_s_per_rank": [
+            3.54713112488389,
+            3.544464792124927,
+            3.5454801600426435,
+            3.545192041900009
+          ]
+        },
+        {
+          "update": 8,
+          "rank": 2,
+          "host_s": 3.812307949177921,
+          "host_s_per_rank": [
+            3.808671589009464,
+            3.811340032145381,
+            3.812307949177921,
+            3.811068174894899
+          ]
+        },
+        {
+          "update": 9,
+          "rank": 2,
+          "host_s": 3.969951853621751,
+          "host_s_per_rank": [
+            3.9644997799769044,
+            3.96620020782575,
+            3.969951853621751,
+            3.964976224116981
+          ]
+        },
+        {
+          "update": 10,
+          "rank": 0,
+          "host_s": 4.067206080071628,
+          "host_s_per_rank": [
+            4.067206080071628,
+            4.064353378955275,
+            4.059103921987116,
+            4.0665316712111235
+          ]
+        },
+        {
+          "update": 11,
+          "rank": 0,
+          "host_s": 3.5212393146939576,
+          "host_s_per_rank": [
+            3.5212393146939576,
+            3.520861994009465,
+            3.5204988135956228,
+            3.5203668498434126
+          ]
+        },
+        {
+          "update": 12,
+          "rank": 1,
+          "host_s": 3.5128109669312835,
+          "host_s_per_rank": [
+            3.5123209729790688,
+            3.5128109669312835,
+            3.512372465338558,
+            3.5119607029482722
+          ]
+        },
+        {
+          "update": 13,
+          "rank": 2,
+          "host_s": 3.884598087053746,
+          "host_s_per_rank": [
+            3.8840294908732176,
+            3.8832850493490696,
+            3.884598087053746,
+            3.8836366590112448
+          ]
+        },
+        {
+          "update": 14,
+          "rank": 0,
+          "host_s": 3.9095982336439192,
+          "host_s_per_rank": [
+            3.9095982336439192,
+            3.9080840297974646,
+            3.908020197879523,
+            3.9091039788909256
+          ]
+        }
+      ],
+      "timing_note": "confirm无输入哈希及额外逐microCUDA同步；保留正式计算和原有loss/grad同步，窗口边界同步",
+      "runtime_valid": true,
+      "production_validated": false,
+      "sources": {
+        "measured": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-auto-gc-true-r1/measured.json",
+        "rank_files": [
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-auto-gc-true-r1/rank-0.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-auto-gc-true-r1/rank-1.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-auto-gc-true-r1/rank-2.json",
+          "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-auto-gc-true-r1/rank-3.json"
+        ]
+      }
+    }
+  ],
+  "B_vs_A": [
+    {
+      "baseline": "screen-ll-gc-true-r1",
+      "candidate": "screen-auto-gc-true-r1",
+      "step_reduction_percent": 37.72285298367065,
+      "throughput_gain_percent": 60.57254513245369,
+      "model_micro_reduction_percent": 37.802129542110194,
+      "p95_reduction_percent": 36.75783206572719,
+      "reserved_memory_change_gib": 0.0,
+      "allocated_memory_change_gib": 0.0
+    },
+    {
+      "baseline": "screen-ll-gc-true-r2",
+      "candidate": "screen-auto-gc-true-r1",
+      "step_reduction_percent": 36.35683537208507,
+      "throughput_gain_percent": 57.12606465225703,
+      "model_micro_reduction_percent": 36.432191567012765,
+      "p95_reduction_percent": 35.44438936691336,
+      "reserved_memory_change_gib": 0.0,
+      "allocated_memory_change_gib": 0.0
+    },
+    {
+      "baseline": "confirm-ll-gc-true-r1",
+      "candidate": "confirm-auto-gc-true-r1",
+      "step_reduction_percent": 36.03429194782748,
+      "throughput_gain_percent": 56.33376545826201,
+      "model_micro_reduction_percent": 36.039221726633386,
+      "p95_reduction_percent": 33.33888075417416,
+      "reserved_memory_change_gib": 0.0,
+      "allocated_memory_change_gib": 0.0
+    }
+  ],
+  "total_included_runs": 6,
+  "total_included_wall_seconds": 656,
+  "total_included_gpu_minutes": 43.733333333333334,
+  "runtime_estimates": {
+    "global_batch": 32,
+    "effective_training_startpoints": 197415,
+    "steps_per_equivalent_dataset_pass": 6169.21875,
+    "checkpoint_nodes": [
+      {
+        "optimizer_updates": 6000,
+        "cumulative_samples": 192000,
+        "equivalent_dataset_passes": 0.9725704733682851,
+        "confirm_A_LL": {
+          "seconds": 35415.338499005884,
+          "hours": 9.837594027501634,
+          "days": 0.40989975114590144
+        },
+        "confirm_B_auto": {
+          "seconds": 22653.672029962763,
+          "hours": 6.292686674989657,
+          "days": 0.262195278124569
+        },
+        "B_saves_hours": 3.544907352511978
+      },
+      {
+        "optimizer_updates": 12000,
+        "cumulative_samples": 384000,
+        "equivalent_dataset_passes": 1.9451409467365701,
+        "confirm_A_LL": {
+          "seconds": 70830.67699801177,
+          "hours": 19.675188055003268,
+          "days": 0.8197995022918029
+        },
+        "confirm_B_auto": {
+          "seconds": 45307.34405992553,
+          "hours": 12.585373349979314,
+          "days": 0.524390556249138
+        },
+        "B_saves_hours": 7.089814705023956
+      },
+      {
+        "optimizer_updates": 18000,
+        "cumulative_samples": 576000,
+        "equivalent_dataset_passes": 2.917711420104855,
+        "confirm_A_LL": {
+          "seconds": 106246.01549701765,
+          "hours": 29.512782082504902,
+          "days": 1.2296992534377043
+        },
+        "confirm_B_auto": {
+          "seconds": 67961.01608988829,
+          "hours": 18.87806002496897,
+          "days": 0.7865858343737071
+        },
+        "B_saves_hours": 10.634722057535933
+      },
+      {
+        "optimizer_updates": 24000,
+        "cumulative_samples": 768000,
+        "equivalent_dataset_passes": 3.8902818934731402,
+        "confirm_A_LL": {
+          "seconds": 141661.35399602354,
+          "hours": 39.350376110006536,
+          "days": 1.6395990045836057
+        },
+        "confirm_B_auto": {
+          "seconds": 90614.68811985105,
+          "hours": 25.170746699958627,
+          "days": 1.048781112498276
+        },
+        "B_saves_hours": 14.179629410047912
+      }
+    ],
+    "qualification": "从各confirm测量期平均step_s线性外推，仅训练计算与加载，不含初始化、正式日志/W&B、周期验证和checkpoint保存；12步单次短窗口，不是完工承诺。数据按轨迹/帧有放回采样，equivalent_dataset_passes为样本曝光量除有效起点数，不是严格逐样本epoch。"
+  },
+  "definitions": {
+    "wall_mean_s": "四rank同步测量窗口最长墙钟除测量更新数",
+    "p50_s/p95_s": "每次更新取四rank host耗时最大值后计算分位数；不是独占GPU kernel时间，confirm无逐步显式同步且窗口仅12步",
+    "model_micro_mean_s": "全部测量rank及microstep的模型阶段host耗时均值；本轮GA1",
+    "model_update_mean_s": "每次更新各rank模型阶段总时间取最大值，再取均值",
+    "host_cv": "各更新四rank最大host耗时的总体标准差除均值",
+    "gpu_minutes": "含初始化、预热、测量、进程退出的控制器整数秒乘4/60",
+    "slowest_rank_each_measured_update": "每个测量更新host时间最大的rank；确认阶段列表恰为12项",
+    "window_slowest_rank": "完整同步测量窗口时间最大的rank，与逐更新慢rank可不同"
+  },
+  "limitations": [
+    "screen包含额外哈希及micro同步，confirm去除此插桩，不能把两阶段的差值全部归因于配置",
+    "普通confirm各仅一次，没有独立吞吐重复；screen的A有两次重复",
+    "性能收益不代表数值等价或最终训练质量通过；数值结论应看compare及numerical-calibration",
+    "内存峰值包含初始化与优化器分配，不等于nvidia-smi进程峰值"
+  ],
+  "source_ledger": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/ledger.json",
+  "dataset_count_source": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-ll-gc-true-r1.log"
+}

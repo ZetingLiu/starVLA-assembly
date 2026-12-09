@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "layer": "真实CPU Accelerate，DeepSpeed固定GA边界按其引擎公式比对；GPU长轮边界未跑",
+  "cases": {
+    "2": {
+      "old_accelerate_update_microsteps": [
+        2,
+        4,
+        5,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15
+      ],
+      "fixed_engine_update_microsteps": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "new_accelerate_update_microsteps": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    "4": {
+      "old_accelerate_update_microsteps": [
+        4,
+        8,
+        9,
+        13,
+        17,
+        18,
+        22,
+        26,
+        27
+      ],
+      "fixed_engine_update_microsteps": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "new_accelerate_update_microsteps": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    }
+  }
+}

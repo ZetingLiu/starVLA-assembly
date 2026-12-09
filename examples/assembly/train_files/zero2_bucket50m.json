@@ -1,0 +1,17 @@
+{
+  "train_batch_size": "auto",
+  "train_micro_batch_size_per_gpu": "auto",
+  "gradient_accumulation_steps": "auto",
+  "gradient_clipping": 1.0,
+  "bf16": {"enabled": true},
+  "fp16": {"enabled": false},
+  "zero_allow_untested_optimizer": true,
+  "zero_optimization": {
+    "stage": 2,
+    "reduce_bucket_size": 50000000,
+    "allgather_bucket_size": 50000000,
+    "offload_optimizer": {"device": "none"},
+    "offload_param": {"device": "none"},
+    "stage3_gather_16bit_weights_on_model_save": false
+  }
+}

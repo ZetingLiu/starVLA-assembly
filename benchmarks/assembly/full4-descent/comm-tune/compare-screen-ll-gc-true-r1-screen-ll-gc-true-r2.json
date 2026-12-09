@@ -1,0 +1,206 @@
+{
+  "baseline": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1",
+  "candidate": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r2",
+  "status": "inconclusive",
+  "structural_errors": {
+    "baseline": [],
+    "candidate": []
+  },
+  "comparability_mismatches": [],
+  "missing_evidence": [],
+  "numeric": {
+    "loss": {
+      "status": "within_screening_band",
+      "count": 32,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank2/update7/micro0",
+        "baseline": 1.7160602807998657,
+        "candidate": 1.7155683040618896,
+        "abs_diff": 0.0004919767379760742,
+        "rel_diff": 0.0002866896597284805,
+        "warning": false,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank2/update7/micro0",
+        "baseline": 1.7160602807998657,
+        "candidate": 1.7155683040618896,
+        "abs_diff": 0.0004919767379760742,
+        "rel_diff": 0.0002866896597284805,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 0.0001527257263660431,
+      "relative_l2": 0.00012782067265208015,
+      "cosine_similarity": 0.9999999918356225,
+      "warning_count": 0,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 0.0001,
+        "rtol": 0.005,
+        "large_rtol": 0.1
+      }
+    },
+    "grad_norm": {
+      "status": "within_screening_band",
+      "count": 32,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank0/update8/micro0",
+        "baseline": 11.463016510009766,
+        "candidate": 11.406920433044434,
+        "abs_diff": 0.05609607696533203,
+        "rel_diff": 0.004893657521678318,
+        "warning": false,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank0/update8/micro0",
+        "baseline": 11.463016510009766,
+        "candidate": 11.406920433044434,
+        "abs_diff": 0.05609607696533203,
+        "rel_diff": 0.004893657521678318,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 0.014419198036193848,
+      "relative_l2": 0.0018448176243798925,
+      "cosine_similarity": 0.9999985954656401,
+      "warning_count": 0,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 0.0001,
+        "rtol": 0.02,
+        "large_rtol": 0.2
+      }
+    },
+    "master_delta_max_magnitude_only": {
+      "status": "within_screening_band",
+      "count": 12,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank0/0",
+        "baseline": 5.960464477539063e-08,
+        "candidate": 5.960464477539063e-08,
+        "abs_diff": 0.0,
+        "rel_diff": 0.0,
+        "warning": false,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank0/0",
+        "baseline": 5.960464477539063e-08,
+        "candidate": 5.960464477539063e-08,
+        "abs_diff": 0.0,
+        "rel_diff": 0.0,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 0.0,
+      "relative_l2": 0.0,
+      "cosine_similarity": 1.0000000000000002,
+      "warning_count": 0,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 1e-08,
+        "rtol": 0.1,
+        "large_rtol": 1.0
+      }
+    },
+    "master_signed_delta": {
+      "status": "large_difference",
+      "count": 1536,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank3/1/24",
+        "baseline": -1.0898220352828503e-06,
+        "candidate": -1.2448872439563274e-06,
+        "abs_diff": 1.5506520867347717e-07,
+        "rel_diff": 0.12456164960022444,
+        "warning": true,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank1/1/1",
+        "baseline": -9.12696123123169e-08,
+        "candidate": 6.146728992462158e-08,
+        "abs_diff": 1.5273690223693848e-07,
+        "rel_diff": 1.6734693877551021,
+        "warning": true,
+        "large_difference": true
+      },
+      "mean_abs_diff": 6.072831126857636e-09,
+      "relative_l2": 0.013953168031702576,
+      "cosine_similarity": 0.9999026657622986,
+      "warning_count": 22,
+      "large_difference_count": 2,
+      "tolerance": {
+        "atol": 1e-08,
+        "rtol": 0.1,
+        "large_rtol": 1.0
+      }
+    }
+  },
+  "timing": {
+    "baseline": {
+      "status": "observed",
+      "source": [
+        "update_records.host_s"
+      ],
+      "warmup_updates": 2,
+      "measure_updates": 6,
+      "mean_s": 6.018971961612503,
+      "p50_s": 5.9923592284321785,
+      "p95_s": 6.290696646319702,
+      "cv": 0.03670776121851078,
+      "samples_s": 5.316522523129862,
+      "update_seconds_slowest_rank": [
+        5.794825121760368,
+        6.1359269306994975,
+        6.2633400009945035,
+        5.8487915261648595,
+        5.771132661961019,
+        6.2998155280947685
+      ],
+      "window_wall_s_slowest_rank": 36.104722331278026,
+      "window_samples_s": 5.317863913709363
+    },
+    "candidate": {
+      "status": "observed",
+      "source": [
+        "update_records.host_s"
+      ],
+      "warmup_updates": 2,
+      "measure_updates": 6,
+      "mean_s": 5.889544214510049,
+      "p50_s": 5.884594191564247,
+      "p95_s": 6.1627066931687295,
+      "cv": 0.03683731795998624,
+      "samples_s": 5.4333576308268,
+      "update_seconds_slowest_rank": [
+        5.652377443853766,
+        6.055290563032031,
+        6.04484939808026,
+        5.661896827165037,
+        5.7243389850482345,
+        6.198512069880962
+      ],
+      "window_wall_s_slowest_rank": 35.32978150527924,
+      "window_samples_s": 5.434508559621573
+    },
+    "same_window_and_timer": true,
+    "mean_speedup": 1.021975851167495,
+    "mean_time_reduction_pct": 2.150329789337979,
+    "p95_ratio": 0.9796540891499113,
+    "window_speedup": 1.0219344924588052,
+    "window_time_reduction_pct": 2.1463697155411743
+  },
+  "limits": [
+    "同输入loss/梯度差异仅在输入hash相同的记录上计算；hash只证明所记录输入，不证明RNG状态一致。",
+    "阈值为保守预警线，未由本轮独立重复校准；超过阈值需复测，不能直接宣称发散。",
+    "within_screening_band不证明差异来自BF16噪声；screening_passed也不证明最终收敛或生产可用。",
+    "master_sample_delta_max只比较抽样更新幅度，不包含方向；有符号delta也是抽样，不代表全参数。",
+    "单次速度对比不是显著性检验；输入不可比时速度数值不能用于有效候选排名。"
+  ]
+}

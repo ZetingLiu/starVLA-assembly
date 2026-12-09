@@ -1,0 +1,47 @@
+{
+  "python": "3.10.22",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.21.0",
+    "accelerate": "1.5.2",
+    "diffusers": "0.35.1",
+    "deepspeed": "0.16.9",
+    "numpy": "1.26.4",
+    "av": "12.3.0",
+    "pyarrow": "14.0.1",
+    "pytorch3d": "0.7.6"
+  },
+  "torch_cuda": "12.8",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "nccl_runtime": [
+    2,
+    31,
+    2
+  ],
+  "nccl_torch_headers": [
+    2,
+    26,
+    2
+  ],
+  "dataset": "/home/ubuntu130/datasets/PIPER_ISAAC_922/lerobot_dataset_922",
+  "dataset_info": {
+    "codebase_version": "v3.0",
+    "total_episodes": 300,
+    "total_frames": 136800,
+    "fps": 30
+  },
+  "checks": [
+    "imports",
+    "framework_discovery",
+    "bf16_backward",
+    "sdpa_backward",
+    "torchvision_nms",
+    "real_video_decode"
+  ]
+}

@@ -1,0 +1,19 @@
+运行名称：screen-ll-gc-true-r1
+GPU：4,5,6,7
+每卡 batch：8；GA：1；DP：4；有效全局 batch：32
+动作 lr：1e-4；VLM lr：2e-6；更新数：24000；warmup：1000
+整轮保存节点：[6000,12000,18000,24000]（共4份）；评估/日志间隔：500/10；workers/卡：2；seed：42
+投影lr：1e-5；ZeRO-2/BF16；整轮生成总数：4（best/final只引用已有节点）；best指标：val/active_normalized_mae，越低越好。
+VLM 梯度检查点：true；NCCL协议：ll（auto在worker中清除NCCL_PROTO）
+worker协议设置：source /data/zetingliu_6000d/starVLA-assembly/scripts/assembly/nccl_protocol.sh; assembly_set_nccl_proto ll
+输出目录：/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1
+W&B：online，zetliu2001-qingdao-university/starVLA_Assembly
+W&B 专用代理：http://127.0.0.1:7898；远端确认/补传状态：/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/wandb_health.json
+训练命令：/home/hello/miniforge3/envs/starVLA/bin/python -u -m torch.distributed.run --standalone --nproc-per-node=4 /data/zetingliu_6000d/starVLA-assembly/scripts/assembly/train.py --full-from-base --config /data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/recipe-bs8.yaml run_root_dir=\"/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune\" run_id=\"screen-ll-gc-true-r1\" seed=42 wandb_project=\"starVLA_Assembly\" wandb_entity=\"zetliu2001-qingdao-university\" framework.qwenvl.base_vlm=\"/data/vla/starVLA/base_model/Qwen3-VL-4B-Instruct\" datasets.vla_data.data_root_dir=\"/data/zetingliu_6000d/datasets/assembly_stream30_joints27\" datasets.vla_data.per_device_batch_size=8 datasets.vla_data.num_workers=2 trainer.gradient_accumulation_steps=1 trainer.gradient_checkpointing=true trainer.max_train_steps=24000 trainer.num_warmup_steps=1000 trainer.save_interval=24001 trainer.eval_interval=500 trainer.logging_frequency=10 trainer.learning_rate.action_model=1e-4 trainer.learning_rate.qwen_vl_interface=2e-6 trainer.learning_rate.project_layers=1e-5 trainer.learning_rate.base=1e-5 trainer.checkpoint_steps=\[6000\,12000\,18000\,24000\] trainer.save_total_limit=4 trainer.keep_step=-1 framework.vlm.lora.enabled=false trainer.freeze_modules=\"\" 
+查询：
+tmux ls
+tmux attach -t =screen-ll-gc-true-r1
+tmux list-panes -t screen-ll-gc-true-r1:0 -F 'pid=#{pane_pid} exited=#{pane_dead} exit_code=#{pane_dead_status}'
+tmux capture-pane -p -t screen-ll-gc-true-r1:0.0 -S -100
+tail -n 100 -f /data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/console.log
+Ctrl+b 后按 d 脱离 tmux，训练继续。退出码记录：/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-ll-gc-true-r1/exit_code

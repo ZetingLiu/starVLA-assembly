@@ -1,0 +1,212 @@
+{
+  "status": "needs_validation",
+  "recommendation": "本次速度参考BS8/GA2，原生分桶；所有候选未过10%显存余量门槛，未作长训批准",
+  "runs": [
+    {
+      "label": "01-screen-bs8-ga2",
+      "bs": 8,
+      "ga": 2,
+      "small_buckets": false,
+      "phase": "screen",
+      "mean_s": 4.523930619005114,
+      "p50_s": 4.521459843497723,
+      "p95_s": 4.74222142950166,
+      "samples_s": 7.073494864303936,
+      "cv": 0.04238833922392633,
+      "data_micro_ms": 0.6580948538612574,
+      "model_micro_s": 2.251014865556499,
+      "slowest_rank": 1,
+      "window_s": 18.095722476020455,
+      "measured_samples": 128,
+      "peak_allocated_gib": [
+        67.38397884368896,
+        67.37606763839722
+      ],
+      "peak_reserved_gib": [
+        79.32421875,
+        79.296875
+      ],
+      "reserved_headroom_fraction": [
+        0.051639794047938725,
+        0.05196670208170362
+      ],
+      "runtime_pass": true,
+      "memory_gate_pass": false,
+      "gpu_minutes": 4.033333333333333,
+      "charged_seconds": 121
+    },
+    {
+      "label": "02-screen-bs4-ga4",
+      "bs": 4,
+      "ga": 4,
+      "small_buckets": false,
+      "phase": "screen",
+      "mean_s": 6.542426906526089,
+      "p50_s": 6.419589948607609,
+      "p95_s": 7.446136424993164,
+      "samples_s": 4.8911513200216135,
+      "cv": 0.10445640895771498,
+      "data_micro_ms": 0.6992893468122929,
+      "model_micro_s": 1.626665013784077,
+      "slowest_rank": 0,
+      "window_s": 26.169707626104355,
+      "measured_samples": 128,
+      "peak_allocated_gib": [
+        67.38348722457886,
+        67.37557601928711
+      ],
+      "peak_reserved_gib": [
+        79.34375,
+        79.31640625
+      ],
+      "reserved_headroom_fraction": [
+        0.0514062883095352,
+        0.05173319634330009
+      ],
+      "runtime_pass": true,
+      "memory_gate_pass": false,
+      "gpu_minutes": 4.733333333333333,
+      "charged_seconds": 142
+    },
+    {
+      "label": "03-screen-bs8-ga2-bucket50m",
+      "bs": 8,
+      "ga": 2,
+      "small_buckets": true,
+      "phase": "screen",
+      "mean_s": 5.6388944464270025,
+      "p50_s": 5.9160625054501,
+      "p95_s": 6.227522289124318,
+      "samples_s": 5.674871254289269,
+      "cv": 0.12302343877169572,
+      "data_micro_ms": 0.8880660170689225,
+      "model_micro_s": 2.8069540243886877,
+      "slowest_rank": 1,
+      "window_s": 22.55557778570801,
+      "measured_samples": 128,
+      "peak_allocated_gib": [
+        67.38397884368896,
+        67.37606763839722
+      ],
+      "peak_reserved_gib": [
+        79.32421875,
+        79.296875
+      ],
+      "reserved_headroom_fraction": [
+        0.051639794047938725,
+        0.05196670208170362
+      ],
+      "runtime_pass": true,
+      "memory_gate_pass": false,
+      "gpu_minutes": 4.866666666666666,
+      "charged_seconds": 146
+    },
+    {
+      "label": "04-confirm-bs8-ga2",
+      "bs": 8,
+      "ga": 2,
+      "small_buckets": false,
+      "phase": "confirm",
+      "mean_s": 4.641632113838568,
+      "p50_s": 4.551243615336716,
+      "p95_s": 5.183106000651605,
+      "samples_s": 6.8941267242173625,
+      "cv": 0.07452818199240391,
+      "data_micro_ms": 0.5596847622655332,
+      "model_micro_s": 2.31904733631139,
+      "slowest_rank": 1,
+      "window_s": 27.84979268303141,
+      "measured_samples": 192,
+      "peak_allocated_gib": [
+        67.38397884368896,
+        67.37606763839722
+      ],
+      "peak_reserved_gib": [
+        79.32421875,
+        79.296875
+      ],
+      "reserved_headroom_fraction": [
+        0.051639794047938725,
+        0.05196670208170362
+      ],
+      "runtime_pass": true,
+      "memory_gate_pass": false,
+      "gpu_minutes": 5.733333333333333,
+      "charged_seconds": 172
+    },
+    {
+      "label": "05-confirm-bs8-ga2",
+      "bs": 8,
+      "ga": 2,
+      "small_buckets": false,
+      "phase": "confirm",
+      "mean_s": 4.707282383305331,
+      "p50_s": 4.634851731592789,
+      "p95_s": 5.166999710723758,
+      "samples_s": 6.797977557813397,
+      "cv": 0.06116506883776655,
+      "data_micro_ms": 0.5767330876551569,
+      "model_micro_s": 2.3517596482415684,
+      "slowest_rank": 0,
+      "window_s": 28.243694299831986,
+      "measured_samples": 192,
+      "peak_allocated_gib": [
+        67.38397884368896,
+        67.37606763839722
+      ],
+      "peak_reserved_gib": [
+        79.32421875,
+        79.296875
+      ],
+      "reserved_headroom_fraction": [
+        0.051639794047938725,
+        0.05196670208170362
+      ],
+      "runtime_pass": true,
+      "memory_gate_pass": false,
+      "gpu_minutes": 5.866666666666666,
+      "charged_seconds": 176
+    }
+  ],
+  "candidates": 3,
+  "run_count": 5,
+  "gpu_minutes": 25.233333333333334,
+  "budget_gpu_minutes": 30,
+  "remaining_seconds": 143,
+  "checkpoints_written": 0,
+  "confirmation": {
+    "aggregate_samples_s": 6.845714550020973,
+    "aggregate_mean_s": 4.67445724857195,
+    "relative_rate_range": 0.014143789911964966,
+    "eta_step_s": 4.707282383305331
+  },
+  "plan": {
+    "gbs": 32,
+    "max_optimizer_updates": 36725,
+    "drawn_samples": 1175200,
+    "equivalent_epochs": 4.000081689891557,
+    "validation_calls": 78,
+    "checkpoints": [
+      {
+        "step": 9182,
+        "draws": 293824,
+        "eta_training_hours": 12.006185234308207
+      },
+      {
+        "step": 18363,
+        "draws": 587616,
+        "eta_training_hours": 24.01106289017661
+      },
+      {
+        "step": 27544,
+        "draws": 881408,
+        "eta_training_hours": 36.01594054604501
+      },
+      {
+        "step": 36725,
+        "draws": 1175200,
+        "eta_training_hours": 48.02081820191341
+      }
+    ]
+  }
+}

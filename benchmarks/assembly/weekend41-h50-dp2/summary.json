@@ -1,0 +1,348 @@
+{
+  "settled": true,
+  "runs": [
+    {
+      "label": "01-screen-bs8-ga2",
+      "bs": 8,
+      "ga": 2,
+      "phase": "screen",
+      "seconds": 154,
+      "measured_updates": 4,
+      "samples": 128,
+      "mean_s": 5.206196460290812,
+      "p50_s": 5.210517407162115,
+      "p95_s": 5.425139477127232,
+      "cv": 0.03602693291949714,
+      "samples_s": 6.146521792651005,
+      "micro_model_s": 2.590718458784977,
+      "micro_data_ms": 0.9317650692537427,
+      "measured_loss_range": [
+        1.5116454362869263,
+        1.6857061386108398
+      ],
+      "measured_grad_range": [
+        8.670351028442383,
+        9.067659378051758
+      ],
+      "slowest_window_gpu": 1,
+      "passes_headroom": false,
+      "per_gpu": [
+        {
+          "gpu": 1,
+          "uuid": "GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5",
+          "pid": 1971116,
+          "updates": 6,
+          "skipped": 0,
+          "measured_samples": 64,
+          "allocated_gib": 67.38368940353394,
+          "reserved_gib": 79.322265625,
+          "headroom_pct": 5.166314462177912,
+          "window_s": 20.824785841163248,
+          "micro_model_s": 2.5905836684978567,
+          "last_micro_model_s": 2.670315346098505,
+          "micro_data_ms": 0.9183235233649611,
+          "sampled_master_delta_max": [
+            3.3527612686157227e-08,
+            1.5031546354293823e-06,
+            1.5087425708770752e-07
+          ]
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643",
+          "pid": 1971117,
+          "updates": 6,
+          "skipped": 0,
+          "measured_samples": 64,
+          "allocated_gib": 67.37586975097656,
+          "reserved_gib": 79.296875,
+          "headroom_pct": 5.196670208170362,
+          "window_s": 20.82456934498623,
+          "micro_model_s": 2.5908532490720972,
+          "last_micro_model_s": 2.6780112457927316,
+          "micro_data_ms": 0.9452066151425242,
+          "sampled_master_delta_max": [
+            3.3527612686157227e-08,
+            1.5033874660730362e-06,
+            1.5087425708770752e-07
+          ]
+        }
+      ]
+    },
+    {
+      "label": "02-screen-bs4-ga4",
+      "bs": 4,
+      "ga": 4,
+      "phase": "screen",
+      "seconds": 148,
+      "measured_updates": 4,
+      "samples": 128,
+      "mean_s": 6.821708979667164,
+      "p50_s": 6.900129909394309,
+      "p95_s": 7.434762662695721,
+      "cv": 0.08035381881509093,
+      "samples_s": 4.690906647495434,
+      "micro_model_s": 1.697801197093213,
+      "micro_data_ms": 0.9196517639793456,
+      "measured_loss_range": [
+        1.4981322288513184,
+        1.830007553100586
+      ],
+      "measured_grad_range": [
+        8.604069709777832,
+        9.184588432312012
+      ],
+      "slowest_window_gpu": 2,
+      "passes_headroom": false,
+      "per_gpu": [
+        {
+          "gpu": 1,
+          "uuid": "GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5",
+          "pid": 2115232,
+          "updates": 6,
+          "skipped": 0,
+          "measured_samples": 64,
+          "allocated_gib": 67.38359785079956,
+          "reserved_gib": 79.34375,
+          "headroom_pct": 5.14062883095352,
+          "window_s": 27.286825567949563,
+          "micro_model_s": 1.6965206254681107,
+          "last_micro_model_s": 2.0987453535199165,
+          "micro_data_ms": 0.9808250761125237,
+          "sampled_master_delta_max": [
+            3.3527612686157227e-08,
+            1.5022233128547668e-06,
+            1.5087425708770752e-07
+          ]
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643",
+          "pid": 2115266,
+          "updates": 6,
+          "skipped": 0,
+          "measured_samples": 64,
+          "allocated_gib": 67.37538146972656,
+          "reserved_gib": 79.31640625,
+          "headroom_pct": 5.173319634330009,
+          "window_s": 27.286835918668658,
+          "micro_model_s": 1.6990817687183153,
+          "last_micro_model_s": 2.0998540914151818,
+          "micro_data_ms": 0.8584784518461674,
+          "sampled_master_delta_max": [
+            3.3527612686157227e-08,
+            1.5022233128547668e-06,
+            1.7881393432617188e-07
+          ]
+        }
+      ]
+    },
+    {
+      "label": "03-screen-bs8-ga2-expandable",
+      "bs": 8,
+      "ga": 2,
+      "phase": "screen",
+      "seconds": 137,
+      "measured_updates": 4,
+      "samples": 128,
+      "mean_s": 5.163137284223922,
+      "p50_s": 5.150415053823963,
+      "p95_s": 5.457948032114655,
+      "cv": 0.046571373165201255,
+      "samples_s": 6.19778213098782,
+      "micro_model_s": 2.5687159134540707,
+      "micro_data_ms": 0.9681827505119145,
+      "measured_loss_range": [
+        1.5115947723388672,
+        1.685804843902588
+      ],
+      "measured_grad_range": [
+        8.664641380310059,
+        9.069418907165527
+      ],
+      "slowest_window_gpu": 2,
+      "passes_headroom": false,
+      "per_gpu": [
+        {
+          "gpu": 1,
+          "uuid": "GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5",
+          "pid": 2358478,
+          "updates": 6,
+          "skipped": 0,
+          "measured_samples": 64,
+          "allocated_gib": 67.3821759223938,
+          "reserved_gib": 74.28125,
+          "headroom_pct": 11.193097570372789,
+          "window_s": 20.652503503952175,
+          "micro_model_s": 2.569919600558933,
+          "last_micro_model_s": 2.6554086736869067,
+          "micro_data_ms": 0.9268932626582682,
+          "sampled_master_delta_max": [
+            3.3527612686157227e-08,
+            1.5026889741420746e-06,
+            1.5087425708770752e-07
+          ]
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643",
+          "pid": 2358481,
+          "updates": 6,
+          "skipped": 0,
+          "measured_samples": 64,
+          "allocated_gib": 67.37435626983643,
+          "reserved_gib": 81.99609375,
+          "headroom_pct": 1.9696209034336998,
+          "window_s": 20.652549136895686,
+          "micro_model_s": 2.5675122263492085,
+          "last_micro_model_s": 2.648924866109155,
+          "micro_data_ms": 1.0094722383655608,
+          "sampled_master_delta_max": [
+            3.3527612686157227e-08,
+            1.5032710507512093e-06,
+            1.5087425708770752e-07
+          ]
+        }
+      ]
+    },
+    {
+      "label": "04-confirm-bs8-ga2",
+      "bs": 8,
+      "ga": 2,
+      "phase": "confirm",
+      "seconds": 178,
+      "measured_updates": 6,
+      "samples": 192,
+      "mean_s": 5.323025379795581,
+      "p50_s": 5.279381991829723,
+      "p95_s": 6.014767024316825,
+      "cv": 0.09106494181587828,
+      "samples_s": 6.011618904065584,
+      "micro_model_s": 2.658822859210583,
+      "micro_data_ms": 0.7990436473240455,
+      "measured_loss_range": [
+        1.5114035606384277,
+        1.7624685764312744
+      ],
+      "measured_grad_range": [
+        8.563077926635742,
+        9.06960391998291
+      ],
+      "slowest_window_gpu": 1,
+      "passes_headroom": false,
+      "per_gpu": [
+        {
+          "gpu": 1,
+          "uuid": "GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5",
+          "pid": 2503086,
+          "updates": 8,
+          "skipped": 0,
+          "measured_samples": 96,
+          "allocated_gib": 67.38368940353394,
+          "reserved_gib": 79.322265625,
+          "headroom_pct": 5.166314462177912,
+          "window_s": 31.938152278773487,
+          "micro_model_s": 2.65770133479964,
+          "last_micro_model_s": 2.8011082012671977,
+          "micro_data_ms": 0.6754132530962428,
+          "sampled_master_delta_max": [
+            5.960464477539063e-08,
+            2.8051435947418213e-06,
+            2.812594175338745e-07
+          ]
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643",
+          "pid": 2503087,
+          "updates": 8,
+          "skipped": 0,
+          "measured_samples": 96,
+          "allocated_gib": 67.37586975097656,
+          "reserved_gib": 79.296875,
+          "headroom_pct": 5.196670208170362,
+          "window_s": 31.93811086565256,
+          "micro_model_s": 2.6599443836215264,
+          "last_micro_model_s": 2.8027012650854886,
+          "micro_data_ms": 0.9226740415518483,
+          "sampled_master_delta_max": [
+            5.960464477539063e-08,
+            2.8060749173164368e-06,
+            2.812594175338745e-07
+          ]
+        }
+      ]
+    },
+    {
+      "label": "05-confirm-bs4-ga4",
+      "bs": 4,
+      "ga": 4,
+      "phase": "confirm",
+      "seconds": 143,
+      "measured_updates": 6,
+      "samples": 192,
+      "mean_s": 6.103201269172132,
+      "p50_s": 6.118836889509112,
+      "p95_s": 6.435734866652638,
+      "cv": 0.04112199989082685,
+      "samples_s": 5.2431500435083365,
+      "micro_model_s": 1.5246595200151205,
+      "micro_data_ms": 0.554103326673309,
+      "measured_loss_range": [
+        1.462520956993103,
+        1.8299481868743896
+      ],
+      "measured_grad_range": [
+        8.462929725646973,
+        9.189743995666504
+      ],
+      "slowest_window_gpu": 2,
+      "passes_headroom": false,
+      "per_gpu": [
+        {
+          "gpu": 1,
+          "uuid": "GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5",
+          "pid": 2673379,
+          "updates": 8,
+          "skipped": 0,
+          "measured_samples": 96,
+          "allocated_gib": 67.38359785079956,
+          "reserved_gib": 79.34375,
+          "headroom_pct": 5.14062883095352,
+          "window_s": 36.61916892230511,
+          "micro_model_s": 1.5244806575162027,
+          "last_micro_model_s": 1.8822684994277854,
+          "micro_data_ms": 0.5234309549753865,
+          "sampled_master_delta_max": [
+            5.960464477539063e-08,
+            2.8052600100636482e-06,
+            2.812594175338745e-07
+          ]
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643",
+          "pid": 2673380,
+          "updates": 8,
+          "skipped": 0,
+          "measured_samples": 96,
+          "allocated_gib": 67.37538146972656,
+          "reserved_gib": 79.31640625,
+          "headroom_pct": 5.173319634330009,
+          "window_s": 36.61920761503279,
+          "micro_model_s": 1.5248383825140384,
+          "last_micro_model_s": 1.8829535422846675,
+          "micro_data_ms": 0.5847756983712316,
+          "sampled_master_delta_max": [
+            5.960464477539063e-08,
+            2.8065405786037445e-06,
+            2.980232238769531e-07
+          ]
+        }
+      ]
+    }
+  ],
+  "seconds": 760,
+  "gpu_minutes": 25.333333333333332,
+  "limit_gpu_minutes": 30
+}

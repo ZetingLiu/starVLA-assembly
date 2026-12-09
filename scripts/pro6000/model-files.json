@@ -1,0 +1,12 @@
+[
+  {
+    "file": "model-00001-of-00002.safetensors",
+    "bytes": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "file": "model-00002-of-00002.safetensors",
+    "bytes": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  }
+]

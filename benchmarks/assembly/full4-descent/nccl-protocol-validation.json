@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "default_protocol": "ll",
+  "default_gradient_checkpointing": true,
+  "checks": [
+    {
+      "mode": "ll",
+      "dry_run": "passed",
+      "worker_environment": "passed",
+      "command_wrapper": "passed"
+    },
+    {
+      "mode": "auto",
+      "dry_run": "passed",
+      "worker_environment": "passed",
+      "command_wrapper": "passed"
+    }
+  ],
+  "invalid_and_missing_arguments": "rejected",
+  "scope": "实际启动器dry-run及worker同源环境设置；无GPU、tmux或W&B启动",
+  "sha256": {
+    "scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh": "2cfc95332787da1300454869feec4fbfd33e12aa8d1971a3f9e90511db05af3d",
+    "scripts/assembly/nccl_protocol.sh": "5e95e41b2312f176036055902ce800eaead3adb5888823817435580f8934746c"
+  }
+}

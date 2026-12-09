@@ -1,0 +1,4 @@
+{
+  "scripts/assembly/train.py": "baseline r1至r2期间修复正式训练分支的所有rank验证集构造barrier及W&B错误广播；benchmark分支跳过验证并在W&B门禁前return，所测计算/加载/计时路径未改。由独立review对照运行前读取的代码及当前实现复核。 后续新增 ASSEMBLY_DETERMINISTIC=1 分支，仅det候选启用torch确定性算法/cuDNN确定性/CUBLAS_WORKSPACE_CONFIG=:4096:8；非det分支计算保持不变。比较器将det视为独立执行模式，只将同det重复用于严格数值复现门禁。",
+  "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml": "默认micro16/workers2/max_steps30000/warmup1000改为与launcher一致；各次benchmark原本均通过CLI显式覆盖同值。比较器额外核对每run config.full.yaml，不能仅凭默认源文件hash决定等价。"
+}

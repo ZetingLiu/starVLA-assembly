@@ -1,0 +1,151 @@
+{
+  "valid": true,
+  "phase": "screen",
+  "step_s": 5.8882969175465405,
+  "model_s": 5.880166815089372,
+  "model_update_s": 5.883157259163757,
+  "p50_s": 5.884594191564247,
+  "p95_s": 6.1627066931687295,
+  "samples_s": 5.434508559621573,
+  "measurement_wall_s": 35.32978150527924,
+  "peak_reserved_gib": 49.603515625,
+  "peak_allocated_gib": 38.44124889373779,
+  "measured_updates": 6,
+  "measured_samples": 192,
+  "micro_batch": 8,
+  "accumulation": 1,
+  "warmup_updates": 2,
+  "actual_config": {
+    "gradient_checkpointing_requested": true,
+    "gradient_checkpointing_actual": true,
+    "nccl_environment": {
+      "NCCL_PROTO": "LL"
+    },
+    "tune_proto": "ll",
+    "tune_gc": "true",
+    "seed": 42,
+    "scheduler_steps": 24000,
+    "warmup_scheduler_steps": 1000,
+    "micro_batch": 8,
+    "accumulation": 1,
+    "world_size": 4,
+    "effective_batch": 32,
+    "deepspeed": {
+      "train_batch_size": 32,
+      "train_micro_batch_size_per_gpu": 8,
+      "gradient_accumulation_steps": 1,
+      "zero_optimization": {
+        "stage": 2,
+        "offload_optimizer": {
+          "device": "none",
+          "nvme_path": null
+        },
+        "offload_param": {
+          "device": "none",
+          "nvme_path": null
+        },
+        "stage3_gather_16bit_weights_on_model_save": false
+      },
+      "gradient_clipping": 1.0,
+      "steps_per_print": Infinity,
+      "bf16": {
+        "enabled": true
+      },
+      "fp16": {
+        "enabled": false
+      },
+      "zero_allow_untested_optimizer": true
+    }
+  },
+  "runtime_gate": "四rank计数/LR/有限数值/FP32主权重抽样更新/小张量通信通过",
+  "production_validated": false,
+  "shortcomings": [
+    "不含正式验证和保存路径",
+    "FP32权重为抽样更新证据，不是每个参数逐元素证明",
+    "单次短窗口，P95为各更新host计时的插值统计，confirm无逐更新设备同步，不能解释为精确GPU尾延迟",
+    "跨配置输入与数值等价需另由compare.py验证，未包含收敛或闭环成功率"
+  ],
+  "instrumentation": "screen含逐样本哈希和每micro显式CUDA同步",
+  "details": {
+    "update_host_s": [
+      5.652377443853766,
+      6.055290563032031,
+      6.04484939808026,
+      5.661896827165037,
+      5.7243389850482345,
+      6.198512069880962
+    ],
+    "update_model_s": [
+      5.646190305706114,
+      6.048260737210512,
+      6.038322446867824,
+      5.655900421086699,
+      5.718612351920456,
+      6.191657292190939
+    ],
+    "model_micro_s": [
+      5.642334581818432,
+      5.641890868078917,
+      5.646190305706114,
+      5.641873778309673,
+      6.048260737210512,
+      6.044906355440617,
+      6.03730424772948,
+      6.042655761819333,
+      6.0344800259917974,
+      6.035395551007241,
+      6.035331982187927,
+      6.038322446867824,
+      5.650431600864977,
+      5.653834803029895,
+      5.65209122095257,
+      5.655900421086699,
+      5.712653931695968,
+      5.716053908225149,
+      5.715733390767127,
+      5.718612351920456,
+      6.189853319432586,
+      6.188315591774881,
+      6.189919088035822,
+      6.191657292190939
+    ],
+    "data_micro_mean_s": 0.00044198211980983615,
+    "host_cv": 0.03683731795998624,
+    "loss_range": [
+      1.5259146690368652,
+      1.733715534210205
+    ],
+    "grad_norm_range": [
+      11.19951057434082,
+      13.05201530456543
+    ],
+    "per_rank_window_s": [
+      35.32978012599051,
+      35.329773045144975,
+      35.32978150527924,
+      35.329756716266274
+    ],
+    "master_sample_delta_max": [
+      [
+        5.960464477539063e-08,
+        2.8070062398910522e-06,
+        2.812594175338745e-07
+      ],
+      [
+        5.960464477539063e-08,
+        2.80747190117836e-06,
+        2.805609256029129e-07
+      ],
+      [
+        5.960464477539063e-08,
+        2.8051435947418213e-06,
+        2.812594175338745e-07
+      ],
+      [
+        5.960464477539063e-08,
+        2.8079375624656677e-06,
+        2.812594175338745e-07
+      ]
+    ]
+  }
+}

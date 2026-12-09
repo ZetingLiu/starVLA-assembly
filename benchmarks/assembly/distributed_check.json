@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "world_size": 4,
+  "seconds": 3.694336414337158,
+  "gpu_names": [
+    "NVIDIA RTX 6000D",
+    "NVIDIA RTX 6000D",
+    "NVIDIA RTX 6000D",
+    "NVIDIA RTX 6000D"
+  ],
+  "NCCL_PROTO": "LL"
+}

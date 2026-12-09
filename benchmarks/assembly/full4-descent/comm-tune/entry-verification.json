@@ -1,0 +1,161 @@
+{
+  "captured_at_unix": 1796109124.4879363,
+  "status": "passed_readonly_entry_check",
+  "entry": {
+    "launcher": "/data/zetingliu_6000d/starVLA-assembly/scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh",
+    "cwd": "/tmp",
+    "command": [
+      "bash",
+      "/data/zetingliu_6000d/starVLA-assembly/scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh",
+      "--dry-run",
+      "--nccl_proto",
+      "auto",
+      "--gradient_checkpointing",
+      "true",
+      "--run_root",
+      "/tmp/tmp7o951yqb",
+      "--run_name",
+      "entry-auto-gc-true-check"
+    ],
+    "training_command": [
+      "/home/hello/miniforge3/envs/starVLA/bin/python",
+      "-u",
+      "-m",
+      "torch.distributed.run",
+      "--standalone",
+      "--nproc-per-node=4",
+      "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/train.py",
+      "--full-from-base",
+      "--config",
+      "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/recipe-bs8.yaml",
+      "run_root_dir=\"/tmp/tmp7o951yqb\"",
+      "run_id=\"entry-auto-gc-true-check\"",
+      "seed=42",
+      "wandb_project=\"starVLA_Assembly\"",
+      "wandb_entity=\"zetliu2001-qingdao-university\"",
+      "framework.qwenvl.base_vlm=\"/data/vla/starVLA/base_model/Qwen3-VL-4B-Instruct\"",
+      "datasets.vla_data.data_root_dir=\"/data/zetingliu_6000d/datasets/assembly_stream30_joints27\"",
+      "datasets.vla_data.per_device_batch_size=8",
+      "datasets.vla_data.num_workers=2",
+      "trainer.gradient_accumulation_steps=1",
+      "trainer.gradient_checkpointing=true",
+      "trainer.max_train_steps=24000",
+      "trainer.num_warmup_steps=1000",
+      "trainer.save_interval=24001",
+      "trainer.eval_interval=500",
+      "trainer.logging_frequency=10",
+      "trainer.learning_rate.action_model=1e-4",
+      "trainer.learning_rate.qwen_vl_interface=2e-6",
+      "trainer.learning_rate.project_layers=1e-5",
+      "trainer.learning_rate.base=1e-5",
+      "trainer.checkpoint_steps=[6000,12000,18000,24000]",
+      "trainer.save_total_limit=4",
+      "trainer.keep_step=-1",
+      "framework.vlm.lora.enabled=false",
+      "trainer.freeze_modules=\"\""
+    ],
+    "protocol": "auto",
+    "protocol_unset_verified": true,
+    "gradient_checkpointing": true,
+    "micro_batch": 8,
+    "accumulation": 1,
+    "dp": 4,
+    "global_batch": 32,
+    "max_updates": 24000,
+    "checkpoint_steps": [
+      6000,
+      12000,
+      18000,
+      24000
+    ],
+    "checkpoint_count": 4,
+    "native_periodic_save_disabled": true,
+    "best_final": "链接已有计划权重，不增加实体保存",
+    "dry_run_no_run_directory": true,
+    "actual_gpu_run": false,
+    "notes": "独立复核实际启动器dry-run与worker同源协议设置；未执行模型初始化/四卡保存"
+  },
+  "dataset": {
+    "train_episodes": 90,
+    "train_frames": 198765,
+    "train_effective_action_chunk_starts": 197415,
+    "validation_episodes": 10,
+    "validation_frames": 22010,
+    "validation_effective_action_chunk_starts": 21860,
+    "action_horizon": 16,
+    "validation_fixed_examples": 80,
+    "validation_every_updates": 500,
+    "first_update_validation": true,
+    "validation_calls_for_24k": 49,
+    "sampling": "LeRobotMixtureDataset：根据(epoch,index,seed)构造随机数；先选dataset，再等权选trajectory，最后在该trajectory有效区间随机选起点。当前balance_trajectory_weights=false，属于可重复的有放回采样，不是将197415个起点无放回遍历一遍。",
+    "loader": "原始DataLoader未设置shuffle=True；index是采样种子，顺序index不等于顺序读取轨迹帧。每epoch更新dataset/sampler且persistent_workers=false。",
+    "equivalent_epoch_definition": "累计实际全局训练样本数 / 197415；一个样本是16动作的chunk起点，不是16个独立训练样本。",
+    "samples_per_update": 32,
+    "updates_per_equivalent_epoch": 6169.21875,
+    "checkpoints": [
+      {
+        "step": 6000,
+        "processed_sample_draws": 192000,
+        "equivalent_epochs": 0.9725704733682851
+      },
+      {
+        "step": 12000,
+        "processed_sample_draws": 384000,
+        "equivalent_epochs": 1.9451409467365701
+      },
+      {
+        "step": 18000,
+        "processed_sample_draws": 576000,
+        "equivalent_epochs": 2.917711420104855
+      },
+      {
+        "step": 24000,
+        "processed_sample_draws": 768000,
+        "equivalent_epochs": 3.8902818934731402
+      }
+    ],
+    "convergence_warning": "等效epoch只用于训练量口径，不保证所有有效起点被覆盖。重复diffusion_steps=2是同样本的噪声训练重复，不将GBS32翻倍。"
+  },
+  "prior_formal_evidence": {
+    "run": "/data/zetingliu_6000d/checkpoints/starvla_assembly/assembly-fullbase-4gpu-bs2-ga4-lr1e-4-20261201-143046",
+    "global_batch": 32,
+    "micro_batch": 2,
+    "accumulation": 4,
+    "steady_update_s": 14.847648561093957,
+    "initial_validation_examples": 80,
+    "initial_best_step": 1,
+    "best_file_bytes": 10920694973,
+    "direct_eval_seconds": null,
+    "direct_save_seconds": null,
+    "estimated_first_eval_plus_save_seconds": 16.435579089224337,
+    "estimate_method": "tqdm step1 elapsed23.26s，step10 elapsed约172s；step10 wall_s193.567用于扣除准备验证集的时钟偏移，再由step1 wall_s61.263推得额外约16.4s。tqdm整秒截断且含其他Python开销，非直接分项计时。",
+    "limitation": "旧BS2/LL运行曾通过首轮80样本验证及完整best保存；不能将该总耗时作为auto+GC true的验证/保存独立精确测量。"
+  },
+  "eta": {
+    "phase": "confirm",
+    "step_seconds": 3.775612004993794,
+    "pure_training_hours_24k": 25.170746699958627,
+    "pure_training_hours_per_6k": 6.292686674989657,
+    "omitted": [
+      "模型加载/DeepSpeed初始化",
+      "固定验证集预解码",
+      "第1步及每500步验证（24k共49次）",
+      "4次完整权重写盘及引用/元数据发布",
+      "长期I/O/网络/系统竞争及数据迭代器重建波动"
+    ],
+    "total_formula": "24000 * 实际稳态更新秒数 + 初始化 + 49 * 单次80样本验证时间 + 4 * 单次checkpoint写盘时间 + 其他波动",
+    "warning": "外推基于12个有效更新的四rank同步窗口。初始化、正式验证和写盘应另计。",
+    "source": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/confirm-auto-gc-true-r1/measured.json"
+  },
+  "sources": {
+    "dataset_sampling": "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/datasets.py:2386",
+    "dataloader": "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/__init__.py:37",
+    "saved_validation_manifest": "/data/zetingliu_6000d/checkpoints/starvla_assembly/assembly-fullbase-4gpu-bs2-ga4-lr1e-4-20261201-143046/validation_samples.json",
+    "actual_train_log": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/screen-auto-gc-true-r1.log",
+    "checkpoint_hook_test": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/checkpoint-hook-validation.json"
+  },
+  "sha256": {
+    "scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh": "2cfc95332787da1300454869feec4fbfd33e12aa8d1971a3f9e90511db05af3d",
+    "scripts/assembly/nccl_protocol.sh": "5e95e41b2312f176036055902ce800eaead3adb5888823817435580f8934746c"
+  }
+}

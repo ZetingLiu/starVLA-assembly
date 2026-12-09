@@ -1,0 +1,3475 @@
+{
+  "time_utc": "2026-12-09T02:42:58.873756+00:00",
+  "git": {
+    "rc": 128,
+    "text": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n"
+  },
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.5.2",
+    "deepspeed": "0.16.9",
+    "numpy": "1.26.4",
+    "torchvision": "0.22.1+cu128",
+    "omegaconf": "2.4.0",
+    "websockets": "16.1.1"
+  },
+  "gpu": {
+    "rc": 0,
+    "text": "index, uuid, name, driver_version, memory.total [MiB], memory.used [MiB], utilization.gpu [%]\n0, GPU-ec5e9d8c-30cd-68d7-8e1e-8729048a8fde, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 60692 MiB, 0 %\n1, GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 8 MiB, 0 %\n2, GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 8 MiB, 0 %\n3, GPU-95134d6c-9737-2057-5412-6b3e54a9d915, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 45668 MiB, 95 %\n4, GPU-d329dac6-2648-ff24-55a8-e4788665ae7e, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 57991 MiB, 100 %\n5, GPU-5a63bb51-75c5-c799-4042-6d450427e109, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 57991 MiB, 100 %\n6, GPU-2971b8ea-d4fa-47df-233b-260a9ac18c5c, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 57991 MiB, 100 %\n7, GPU-7e2124c1-e1d9-df30-905f-202594145ddf, NVIDIA RTX 6000D, 595.99.02, 85651 MiB, 57991 MiB, 100 %\n"
+  },
+  "topology": {
+    "rc": 0,
+    "text": "\t\u001b[4mGPU0\tGPU1\tGPU2\tGPU3\tGPU4\tGPU5\tGPU6\tGPU7\tNIC0\tNIC1\tCPU Affinity\tNUMA Affinity\tGPU NUMA ID\u001b[0m\nGPU0\t X \tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\t48-63,176-191\t3\t\tN/A\nGPU1\tSYS\t X \tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\t32-47,160-175\t2\t\tN/A\nGPU2\tSYS\tSYS\t X \tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\t0-15,128-143\t0\t\tN/A\nGPU3\tSYS\tSYS\tSYS\t X \tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\t16-31,144-159\t1\t\tN/A\nGPU4\tSYS\tSYS\tSYS\tSYS\t X \tSYS\tSYS\tSYS\tSYS\tSYS\t112-127,240-255\t7\t\tN/A\nGPU5\tSYS\tSYS\tSYS\tSYS\tSYS\t X \tSYS\tSYS\tSYS\tSYS\t96-111,224-239\t6\t\tN/A\nGPU6\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\t X \tSYS\tPHB\tPHB\t64-79,192-207\t4\t\tN/A\nGPU7\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\t X \tSYS\tSYS\t80-95,208-223\t5\t\tN/A\nNIC0\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tPHB\tSYS\t X \tPIX\t\t\t\t\nNIC1\tSYS\tSYS\tSYS\tSYS\tSYS\tSYS\tPHB\tSYS\tPIX\t X \t\t\t\t\n\nLegend:\n\n  X    = Self\n  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)\n  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node\n  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)\n  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)\n  PIX  = Connection traversing at most a single PCIe bridge\n  NV#  = Connection traversing a bonded set of # NVLinks\n\nNIC Legend:\n\n  NIC0: mlx5_0\n  NIC1: mlx5_1\n\n"
+  },
+  "source_sha256": {
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/assembly_state.py": "ca5b9b939d38f44609fb7c28cb501375eec5130bf961b93db6e7e289ad8668d9",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/weekend_layout.py": "4ce750e00688839caf02d67e569ca57eb65ee3c1f5a72bc362348261a76c0e94",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/__init__.py": "3d1d21ece1379816386a14c5fd9a0120158c3af756acf07c251df329f5a28fcb",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/lerobot_datasets.py": "e8126c2896321764fc843e7e30324634fa8d3ec37ecccdf607824463e7661a4a",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/umi_datasets.py": "4327bb2cbe3dc8632ff195358992aaa7e4a8f3d46f2b77ab2d613d0ebabe21c0",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/vlm_datasets.py": "8f6e0650b9e47bc102e0f7da88fc079ffc53f072fc84f2f29e09d0bc4830817f",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/data_config.py": "f5b3fa6fb1f6e2bb142c2cf1e348fd3d65365e4f6f00cc8a9efea641f8a73a61",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/datasets.py": "d8ab9f932751b016ecfc4766fca4a7cdcca65d63f6668233a5de1fbc40df415b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/embodiment_tags.py": "b8088884a6ea1afaca51f85c6e11606544a7b6a2a2d3d2ed1128303c576640c8",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/mixtures.py": "3d0d6b634a50c20a07f67961038059940c81d9db3058f8d3fb2a26bce731f24b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/registry.py": "070d38dd4d2383262ad26b62d2d3284c3d6861d7d5792cb0e6ac346940d67f5b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/schema.py": "8c819ca93f273714f78f46c7478fdfa749c198dfc5e56def1061e765ea9dc3e9",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/video.py": "bc22497636b6cd2e7d8b5bc885889b9b56e042c23cacdce5d8145f8db9aeb19c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/transform/__init__.py": "60481fd6279cfa54aaec2bce78505c344486b203c2299051ef3bdaa3c5bb0efc",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/transform/base.py": "d201caaebd2730f07f4f86235d5e87396e60eb092a3e1f2bf449899a188f12ef",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/transform/concat.py": "915a04860ae67aefd6cc1551f15cc6a19a9b0e33cc92f88533f7175a0242d168",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/transform/state_action.py": "aa2088ff19813ab90bc8dc890b7f4edcda3e47495cf82ea4d8a4e3eb4983867c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/gr00t_lerobot/transform/video.py": "405e9df6219b69dcc0b3324f4a6d81afb49dd057578eb202cb3fa64d458da5fe",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/qwenvl_llavajson/qwen_data_config.py": "c94b0a4c2653b1a868f709776804627806e13ecbb3f4beefaeb0f3b63b8f31a3",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/dataloader/qwenvl_llavajson/rope2d.py": "97c9f8f49a3a1f782f6dacea538e3032fadfe24e5b60a630d3ae62053250542c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/tools.py": "2f351050adf3c3a2d7056fa34215bc1a167ad6a63b47e08cbe0910d2f04bf1d1",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/__init__.py": "6d920f507781d5ffd7eb80159f09359220997829ab0452ca75cb2fb232bf3d48",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/base_framework.py": "03e732aa4867905d80dc2dd1c6809d8d8eb8ef5b58e3a9ce98e954a2b1c4e1b8",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/share_tools.py": "6041089534c627766bbc396b7dcf3b2fd5a9656b8f29b3108c82f343fcf9aa4a",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/ABot_M0.py": "3fce718d248346ea0f697ba9856642ff19a4902a0d21dabe0abbc87a8603e512",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/CosmosGR00T.py": "b214b1e7ec9f605200a0dd7683b305ce10bd7dd3c66b29f64b6147672f58e5b4",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/EgoVLA.py": "8deac8041e527f24d464478a716ab56b2e57822b2ad27b97124ec91554dba60a",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/Gemma4GR00T.py": "c9df9517b02574f269d2084df28a08a1898b3a76029888eff2db8366eea27b31",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/Gemma4PI.py": "b90b7cc238de29729f4126ddf14dbb517d187347c96ea411a91e1fb8253a54c0",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/LangForce.py": "cdd179700ec04d7716121091fae8da1c5e522801ca431a0b16641546840becc9",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/M1.py": "4afbdc7889f0b527efbdf037832153285aad5e786093ac09497b9732187abde3",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/MiniCPMGR00T.py": "2f2be397be8a4f0214df769554a809c532fb04723d5a73c7877d9d7f0cb54c38",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/MiniCPMPI.py": "ae4f50a13893db8be2be504700ed009ece85cd815218f9108687d296086a6390",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/MiniCPMRobotManip.py": "1774aa6138fff7397327ef11a2125fae735763ee347157bf8843ad115e71df1b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/PI0.py": "8e1651f170297358743a11caad6533b9dae7573383f9f14c8ee66d666a1a3fe9",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/PI05.py": "4deed996f772265464aa6bc3a4a95b37396da79638ced4f3faf329b56467782b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenAdapter.py": "9f3a11fced4f6db3d7e960dfcd5027262ac807d9b6b76b9036c66f3564632fe5",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenDiscreteDiffusion.py": "bbe3b4dc2a587896e223a5edb2233dee4eff62c8f78903b65e66e528a2859523",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenDual.py": "063966c825b3ea9cd16291d2084eaebe6f284763e436fedc2de7a14f92eb400b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenFast.py": "d323cf40f94a93f5405e6f5cf8a0334d29e04876bac89d2d328bd86008b22f6e",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenGR00T.py": "645d99d8d6a8daaccb7bb6e3211971b5cc7396d39968b0e9c20c3894d6883249",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenOFT.py": "b65da4bf86b9d6c571c7a3217307042cc884d1c655f91a0268cccaf1f6033f32",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenPI.py": "be9520f9677285ae7177c1d271307729bdde2983e4dde96341d634e5578681a2",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/QwenPI_v3.py": "5fb3e909a55a047bbd77c5e364e16586fbca97c4969a19f91e569c4c84d57252",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VLM4A/__init__.py": "bf7ea8a9d118cba3c9b00765597df909433dba7aeb54f91c0d8554d87f5fdc87",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/ACT.py": "5988a280345d9a22a25d3c556398ebaa751c3ad4f5b41b2d77a799ee5fcbd7cc",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/DiffusionPolicy.py": "8712f9e49889f241d6dafb129caa08c39b277855f8120a1440404e1f774356f2",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/common/pytorch_util.py": "96ce50e191b4c837532529040af65d2b9a1f433f33a5187f8cf256b62d84b6b4",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/common/dict_of_tensor_mixin.py": "158b63a244bcfb9aa377206730f5f59778c6aeb9138ff55c76d2c28ec46952d1",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/common/module_attr_mixin.py": "658dececa20f7628960fc1a8db89e4be3693e1bba47f63d1ff8a4faa2d481e45",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/common/normalizer.py": "9125df269c93b38ce67ef455dd41af40d4b9bd8b20561dcb049ac341a873f2a5",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/common/tensor_util.py": "751b042aa5390ddf1f5b6220a465dfa20dbb9304e3c057f04512d6ee55f4e1b1",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/diffusion/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/diffusion/conditional_unet1d.py": "8a95014f8aa52ade086f967c9018a66bf0c68f2133969c8f7a8522da01b472ac",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/diffusion/conv1d_components.py": "ea2aa10e297cf253bc1a1919ba47fe6ae32049b5eaaab292ed9cc145d8d2adc0",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/diffusion/ema_model.py": "f683be124722abe0703e2cf003566ab2d446783383cdcd5202063e20148ae467",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/diffusion/mask_generator.py": "23dba4c112ed57e41d530612c79d9841c9b3c5bd3d6790863d1739190a9ab7b0",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/diffusion/positional_embedding.py": "2266c75ecc9c9ac8ca126839d39a7bafbdd7af8800d6de903f66815e64cc366c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/vision/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/vision/crop_randomizer.py": "85787b6becd337352c2a1795f1e77be977c073134f91c3d0924b9d0e36c92978",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/model/vision/multi_image_obs_encoder.py": "d0b02e56142804bbaec766896d8f903e251bd643d117d075512737132cd6638c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/policy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/policy/base_image_policy.py": "32fd3fe35e2827f4472e195381e642dd8d78f4f0038f4f9625e0128c76e1aecd",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/VM4A/_dp_vendor/diffusion_policy/policy/diffusion_unet_image_policy.py": "00d6767fcbc965a6e7a38ef4ae143116122e5b189ae381f082cdc6f817ca09c9",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/CosmoPredict2GR00T.py": "6e214e3e1c5efa2b148cfbf2653eb9121d35949584a7a6dda2a333f762b6ff59",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/CosmoPredict2OFT.py": "a9c5b594e74045c799a26273060ad665699728a8a148b12115e995647452c4a1",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/CosmoPredict2PI.py": "b8d0590f7c41df497e7dd6de94b28abf27a339180999a177ba88e03be28cc2ef",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/WanGR00T.py": "720ac0ca82609b2acdedaac09b85c93e3a78ac998b6b2cc0ed486f180dc14036",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/WanOFT.py": "c2f8117f316c325fe7d7de5c497b30e0ed2aa1588409c69833fb4037369cb091",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/WanPI.py": "26a6e933aef45c953c5751f444636b0f977a5e9cd89df399cbad8cec4322c439",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/framework/WM4A/__init__.py": "e5747a1604e1168531e9849d58eef7979ba49fed140598db9c0ea83deb0f9644",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/AML_ActionHeader.py": "ff3916881719bbdfe05e6e960cd1239869dc5afe4352d0e444da96cde65e00bf",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/DiTActionHeader.py": "e542521ab12a50e680953914713326baadf48cf5bffa3958149335c820d6be50",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/EgoVLA_ActionHeader.py": "282e8fd48bd22b0cde171287261ee6b1cee9bddd0f0731a5377573db095e9a20",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/GR00T_ActionHeader.py": "a01c7ca048589835a23bf46cf670275dfa643a1fb2da0bafd14654e1a57236e5",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/LayerwiseDiscreteDiffusion_ActionHeader.py": "40601b1c27fc0bc0ecc08169c266f05ff45ad27128f0a43e761ef7d6480f688c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/LayerwiseFM_ActionHeader.py": "22ff2e4f7729c4bdbee895175f92a885f4a32290f57e3502adcf4892f07c357c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/MLP_ActionHeader.py": "cba7b5a7bbd3df95c816c3835af48383ea0b0cba20de705bdfc7caf91064367d",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/OpenPI_ActionHead.py": "03abef03f93e54cd78d4785b977b6633b526731ad30f617e9d5250adae1becb0",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/VLA_AdapterHeader.py": "12297e03af43bb4b23b21e0c86a40f93b754ae0c2d064618ee63d397e54d6e06",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/__init__.py": "579e88c5ae47b8ad98ce663ea5d5845b0314b2097a2f9f74feaebc89633cd6bb",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/fast_ActionHeader.py": "0a8d7f8230e135e797d29396865c6ee709cbe3e083315ecd4b13585fff74ef50",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/spike_action_model_multitimestep.py": "4e7c66f3e514faa8316b6caf357656a6c6929a785e319e3aeb4462c874b56766",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/DiT_modules/diffusion_utils.py": "f845cafa6ba8161caf8555bcd770a05fe05023cb5a7625494bbdc6a194056b5b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/DiT_modules/gaussian_diffusion.py": "32d678d6412ad7907c2748a247f3154e1f355684d805884efd2cf5f43b90bd6f",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/DiT_modules/models.py": "000853695dafad2cdf45b64dc58c45d20bf6847ea7466fd7e994d6ac583b4853",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/DiT_modules/respace.py": "1a1df0ae517bd467585449bc79c2c8df330f3a9b3883a25c45d2fb4cf25e19e4",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/DiT_modules/timestep_sampler.py": "147beb460d77d5c0c926b080ef68251567ce4d1185c57d92f47701ff7dc37b46",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/discrete_diffusion/__init__.py": "f6cc668a57c360002a2afed8c862e502abd2031244065dffed631457258473f7",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/discrete_diffusion/action_binning.py": "069405fb9a29e21efc689983eb7fd4bf719d4363db91d0a20fcf18e41af70f55",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/discrete_diffusion/mask_git_schedule.py": "6781c04d853bc1974d2f6aaec790cea5aa9e6e9a1d911595c5d3146d64b614cd",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/flow_matching_head/__init__.py": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/flow_matching_head/action_encoder.py": "a7db82289f35c5ad93525f85dfec4fb093ac2eb0a4b44fbfc247dfd25c8a688c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/action_model/flow_matching_head/cross_attention_dit.py": "36cbf839faaaeb00d8c9cc44fbd6ce73c487949d7f7f09728f29cc6ace08c6db",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/dino_model/dino.py": "6b2b0d362f07aa1a1ab165cbc896908cc85468ce4902ce4606cfe61b2f574700",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/dino_model/dino_transforms.py": "725823be317c6a549810740c6566a2a448ba1eba85eea87769c10b986dda2e5b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/projector/QFormer.py": "2bae2eefe656a31597858e3d5cec62ae8c6e1da2203ba30e8d67154a8325d67c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/projector/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/CosmosReason2.py": "42d7cbb3b9700073e47e3cdd3b3c1596a90c45aa085cdd3926ad481b66d27ff1",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/Florence2.py": "fe56e32eb140b8964a23c2ca93f8e3b6342c2a1f9d69f18d07a79554a1f538ea",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/Gemma4.py": "38afd294a3aa96183a914e1c2a34fb482320bd0190f776de1c29a6421bbab04e",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/MiniCPM_V.py": "8bcd2ebd55ffd7515b964c3c0c3be179617ca8c8cfa565892cc5fb6904c53cc7",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/Molmo2.py": "aaf1510c91a73ca1539648a9ad1aae60267bbe3d04c68b3f0d668b13bec3a92c",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/OpenPIPaliGemma.py": "b770f93c5c4297d3ec9eac951ca131dc96719784e5609795f1c38eea9f89ffe6",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/QWen2_5.py": "296a6b22859517ed9c302bc7c4e1c3362690e1da12ec8ad9a26b8a90d25dabec",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/QWen3.py": "76a6da8e3a12cd5e1fc07b9dbe3f2146ed8821e0f820de286d37377303137948",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/QWen3_5.py": "a0209cb334cd5d00b43a0df50f8a970ab9cb3735174518e47263beccff5f75d3",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/VILA.py": "964ab8e1bb7b4009dd0a1bcb6f341a15a9f2586f5cd624eb0ef748dab089a135",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/__init__.py": "0fdb89619ee01dd236caecbfd511459bbb482811eb2366b7f592d3545faa9982",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/lora_checkpoint.py": "c13a5606be1a0778ded203957ee1fc605ca5a27b82c5a20c2e155f7678c38ce2",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/lora_utils.py": "f4fac93de2d0c977257833b5939f40427b7f32e687af79b6d514d15ee2e28b1e",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/gemma/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/gemma/configuration_gemma.py": "97aae8d0e9903515bcd99552d398805ee338d9c233b15000c1a0c4f7d4b4e3d3",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/gemma/modeling_gemma.py": "f2f348e238f5c954b1b2635ca143c79cdefeb1a91412fe7cd6b467ac3f6c1b18",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/siglip/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/siglip/check.py": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/openpi_transformers/siglip/modeling_siglip.py": "1f19bea478b045acfee0e1e15eff58b7dec36f4a2185521ec9d97431300dcff0",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/tools/add_qwen_special_tokens/add_special_tokens_to_qwen.py": "5d92c59bfda2db9341f96a72256bc5b6ea5c69a13c341194a8b97b98e091d1b2",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/vila_egovla/__init__.py": "02ba49472b5042b61f5c14fc26aaabd7d6b9f88743d59784d0b7399ae5856645",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/vila_egovla/arch.py": "b3c29a1d5b5fb0b929f6ac1d3b7da5c10feed3c7ffc048685604807d35277ca3",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/vlm/vila_egovla/projector.py": "de3c2eedf4b84047e41119efb55fbcca29f908daffb3882d7cb6d5766ada3b16",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/world_model/CosmoPredict2.py": "1d79339d735bf61b309ecb000c1b0c5e5f71804741a952affd52cf8916f8a65b",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/world_model/Wan2.py": "0ee91654ed85384744211f8dea67f0bfea805cef3dac9b44b697db8c88169a30",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/model/modules/world_model/__init__.py": "f090a247cbcb3d64903357696c280787ae31d3988fa2170210deda8f0a253719",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/train_starvla.py": "c5aa42bf95f5d6a5eb294bb606bad94fc4d253efba92fefccab821f688131645",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/train_starvla_cotrain.py": "443bf42b8f5bba8ab15ce0128e49057583901abb85c77f8b2fb42b409ce55635",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/train_starvlm.py": "3c19e58f37e71ebd85e0a1148c14c6f0f7fea1dcf69f46b7b9af09f20b4e5a6a",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/train_starvln.py": "7e0405c9ba9c311d5f08a07d966eb51e30265b647fc9ea1acddacd4075a9c2aa",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/trainer_utils/__init__.py": "bd036db0376e394f189a420f798d0fa0b93637b72004419ccaaf316b8b5e757d",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/trainer_utils/config_tracker.py": "18b0e7ffc016e75e5b863893241225b649ed99def9265aa26e1a355b296f3dde",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/trainer_utils/monkey_patch.py": "f10e4dcc8f426582e76bc1e5b68f981d8796456447b4944e7963c5f85eec060e",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/trainer_utils/npu_shims.py": "7c0fc9c5ae4c80d497527f358bf70ab2b651ce1080c31867dd515042ec90dbbe",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/trainer_utils/overwatch.py": "26490d610d638c975b1f60ade0d94125d09f86e1773ce8ad0fb65d81e6bf057f",
+    "/data/zetingliu_6000d/starVLA-assembly/starVLA/training/trainer_utils/trainer_tools.py": "884fa0984f14ffc96e377139df6c44382df901a6a84f081e655cb70bee2cac74",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/verify_data_cpu.py": "2d8f580ba8c88b284f95ab61dc77d27d23c651915c2c6f15dd138e3af1c21835",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/verify_runner_cpu.py": "9e1cf667b4f307b5d6bdf2a090b5058390624ad7960c46d77ddb29f6e5458e03",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/verify_epoch_cpu.py": "d386cab3550c10e7a444b070b4e4631b79a9f316bb91b3728dbed9f04d561103",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/verify_spawn_cpu.py": "ac0048b7ef7b1b1ded2633423afeb4833b0fa87d5293b226d2c86fb4b8f9509b",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/causal_dataset.py": "f7b1b09b63db99e32df5cde20bb3806434e1e264732d3d8e6a8d0fe35e3fe248",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/verify_causal_state_cpu.py": "e0c508bbb0158a0a55bb5e47555c33ef604c8eae55dc22ccd1bad003a8d0c248",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/weekend_dataset.py": "8fad64e6ab6138b60a0fa564428bb3c12fa6ef0cfd186bf1d61fd6ca2b02594e",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/verify_weekend_filter.py": "7c2199633c76dde27c1c03064fe93051e1b1ab306551849ca7540b09c90333a1",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/weekend_reduced_dataset.py": "5092bf33f3b346f99810da8f5d99a9a06a828d955520bfefd13543027c03f6b0",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/train_files/data_registry/data_config.py": "16f0e4970dc0324b6e3638009e3f9bcdf8699d6be5896726c54793bca4850f5c",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/train.py": "cee9fa3580c1c864d07cd8bb8511d8af688323c1a326295eeb49bd52e613062e",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/benchmark.py": "2778a120e53fda1a04bad6beb0be9b595080a7e4f0c5cd7f124b59464059487b",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/supplement_identity.py": "289479e8cfb7fd340b4af218027bccdefd85330e9d06abe8317304b8fa356ed4",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/compare_benchmarks.py": "9ba88483d0ec006a202c13bc564b0eb0ed76c0936da46e14dcdee05483d58edb",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/check_distributed.py": "b8ae900d166ed74349f3b295daa7944b3f0c4236513a19fd6aef8a9665af4ad9",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/wandb_guard.py": "12dd8acf85bce3db1192528d634a38960058ae438771359cc411b4236866d5a1",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/quick_eval.py": "537a9264f3ceea95b4ebe915af9c2830eb6c791b2b1b044d5160bebea831ee4e",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/full_episode_eval.py": "967d3c3325cdec27b3f87ff33791e7d40bf5114d04d65b4f358aa7f0bbd5f657",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/checkpoint_retention.py": "50edc5de519686887ad3c64e238eb099578bc447cbe7acde75fcbbcd42bfbdeb",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/checkpoint_plan.py": "90e1de99ab93ebd7efc981168d084192021cfd3d69d2f4dd19e355b326fc63bb",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/verify_checkpoint_plan_cpu.py": "3a31609fbbbbdfebdd18d0c6eb1d86216545672a2dc0068fca60e1c5c6726cc3",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/verify_nccl_protocol_cpu.py": "3bea8e6200fb2d63240da9155a281f455f031054e45cb3c270ede986706b5571",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/assembly/eval_switch_transitions.py": "a57806f1728db5e9a71791104ee5627aacd0886406c9fcf3b8f84d969b703e05",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/probe.py": "579c5c386d3488ed8c829d9dc2d6b0ee7d4b070d64a709d6210668191cd13031",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/metrics.py": "47d42388f873a1b3e63f1e37c198951b13c65dc8737cb09e9a6fae5db12dc0b4",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/compare.py": "2015c48a6f5d30d511b0c5aba2315f08ccc3f0bc733909c63084410b3ea44105",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/runner.py": "b521b1ddc6ef52c4cd8ac9e26add7c80e65cf5e186c577a023a71e357127e45a",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/endpoint_check.py": "faf62b970a3ec6661b4aa7204aa239e278e2a938cc952d8efdb2c7f5f8de9495",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/check_cpu.py": "e6e15d0b93c592e30f85793360d9dfdd05ceee9afc7cc65bfb3c2e18d2f8041f",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/audit.py": "0037e6bc7b39c4b45f016bcf8c164d8771be01bd3b1b31e3cd297522677497bb",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/check_accumulation.py": "c9aeb58d2b444a6ff0f22b021888278a81652aa27961216a97fcc42025b6d058",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/check_saving.py": "1d63de50cd2573a01dd5f9a152942618f414085645d52c1c1a71d232c22739e3",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/check_launcher.py": "c79b39582231b44217710289f9b1626f6fd699edbef16f6090f5c4665c98c7dc",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/training_check.py": "aa2d17fe59444d0fd22933d5b8bb9ca88c0c7bb944ded548fc19feeac8981f12",
+    "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/summarize.py": "e214dbfdfbbeb4a34b52168602e2ccd61d67435ce6ec7235d4baf23e96a5846c",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml": "eef4b41024b6931b3af9583b052b15eca4e96f5581ef4cc9e1422d74576de83c",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/train_files/weekend41_h50.yaml": "f3cc06a577dc58e9320b0c4663d8db34251949cac6665d77722d7bb62da0e8a6",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/train_files/weekend_s22_a36_h50.yaml": "c13ebdbde94d8613d1c5c051459ef4d1c0db4a50a474eba977f428e0f12a5c40",
+    "/data/zetingliu_6000d/handoff/weekend41/server_s22_a36.py": "002ef332be1e4777a1f906a1cf6731d84469d90118ade4d23cf3b8a4969f5645",
+    "/data/zetingliu_6000d/handoff/weekend41/start-s22-a36-service.sh": "d9030e7c2dc28d4de5e89365a57045dc4bcd403c22bbd54c1ad5d350ecf65b0e",
+    "/data/zetingliu_6000d/handoff/weekend41/install-s22-a36.sh": "1dc5089082cee37379858160f1b02cefb04d1085e69fc732e1a7069d4eee1a0a",
+    "/data/zetingliu_6000d/handoff/weekend41/rollout-s22-a36.sh": "4cba630d0e1ec3f994c6a03ea2f34b29e054d3dab01ae37ae18dd52823819c7a",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh": "03520ea93674d48d3d79052e8b66122aae7fcdf9278488bd6d97e42a6a2ac3b8",
+    "/data/zetingliu_6000d/starVLA-assembly/scripts/train_weekend_s22_a36_2gpu_bs8_lr1e-4.sh": "2f53b62c362b0efa388385a0f9ef67d0884a93de168e67daa9a6f172a649d7c8",
+    "/data/zetingliu_6000d/starVLA-assembly/examples/assembly/train_files/zero2_bucket50m.json": "c5515354a318bf541912ecb831191d75a77647d5046ab4eeb84aa67551656625"
+  },
+  "metadata_sha256": {
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/test/seeds.json": "04f7590f1118b0d5c7c811a873b4060c3a67667cc2a4671f08c313632867e0ac",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/test/meta/info.json": "0941f33f648e84441d4f7dcfbda0c60809507fad1d83e55bc6226bcf90d29ace",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/test/meta/tasks.parquet": "c05f41e2de3cc40d6abfc205c56f88cd4505005d092a3b26b4edb7b0e58fed2e",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/test/meta/stats.json": "b9a282b38fce74084eaa595019fba2ced6d128a7087ee9aa778239bde8302069",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/test/meta/episodes/chunk-000/file-000.parquet": "4a865a21043d37dceca1b47c16b52eed15d4ad84232b81b36df6faa4540c623f",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/train/seeds.json": "cc0e5be5058bfc0fa61c831b9258c3968b4929a607fd9eeecdd313a1c87296d7",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/train/meta/info.json": "76eaef16bfbdfe663f1a769de44ad2f729c49cce8d95db0933ca358b54077a64",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/train/meta/tasks.parquet": "c05f41e2de3cc40d6abfc205c56f88cd4505005d092a3b26b4edb7b0e58fed2e",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/train/meta/stats.json": "13fa33d007758fc727acc04700720ab8b2c7979f30510c8c45a67f2fd23cc0ed",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/train/meta/episodes/chunk-000/file-000.parquet": "a80a368e8f27b7d7d9dcad0d58133e182172bb3636049d2bb35b86300e7e3c69",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/validation/seeds.json": "6180c1426ecddf1f389dd00df93626e56cf5ddbd3b7449b8409c7f81edb04104",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/validation/meta/info.json": "305cb1b132c570afeb2e7e50ad6548ee30761ce7a48fa92f14e305f437104340",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/validation/meta/tasks.parquet": "c05f41e2de3cc40d6abfc205c56f88cd4505005d092a3b26b4edb7b0e58fed2e",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/validation/meta/stats.json": "b4ab2a5c25b49086b7815ea062becde65699fcfdf79d6ef97982ad9b0b22b8fb",
+    "/data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset/validation/meta/episodes/chunk-000/file-000.parquet": "9982c70902c4e0acca1f0820403207066f9f29c124bfb9018f3e995a162d2058",
+    "/data/zetingliu_6000d/analysis/funsim-weekend-qc-20261207/首帧筛查.json": "6db5e21349798a845f9638924ed883792c7463d88f511f3efe1f7544558ff4ce"
+  },
+  "data_stat": {
+    "test/data/chunk-000/file-000.parquet": {
+      "bytes": 890617,
+      "mtime_ns": 1796605100260608305
+    },
+    "test/data/chunk-000/file-001.parquet": {
+      "bytes": 889992,
+      "mtime_ns": 1796605101120627004
+    },
+    "test/data/chunk-000/file-002.parquet": {
+      "bytes": 890212,
+      "mtime_ns": 1796605101761640943
+    },
+    "test/data/chunk-000/file-003.parquet": {
+      "bytes": 891812,
+      "mtime_ns": 1796605102331653339
+    },
+    "test/data/chunk-000/file-004.parquet": {
+      "bytes": 890266,
+      "mtime_ns": 1796605102843664474
+    },
+    "test/data/chunk-000/file-005.parquet": {
+      "bytes": 890427,
+      "mtime_ns": 1796605103350675501
+    },
+    "test/data/chunk-000/file-006.parquet": {
+      "bytes": 890899,
+      "mtime_ns": 1796605103893687312
+    },
+    "test/data/chunk-000/file-007.parquet": {
+      "bytes": 892200,
+      "mtime_ns": 1796605104398698297
+    },
+    "test/data/chunk-000/file-008.parquet": {
+      "bytes": 890620,
+      "mtime_ns": 1796605105686726317
+    },
+    "test/data/chunk-000/file-009.parquet": {
+      "bytes": 892384,
+      "mtime_ns": 1796605106561745354
+    },
+    "test/data/chunk-000/file-010.parquet": {
+      "bytes": 892405,
+      "mtime_ns": 1796605107096756995
+    },
+    "test/data/chunk-000/file-011.parquet": {
+      "bytes": 890392,
+      "mtime_ns": 1796605107634768702
+    },
+    "test/data/chunk-000/file-012.parquet": {
+      "bytes": 893285,
+      "mtime_ns": 1796605108071778212
+    },
+    "test/data/chunk-000/file-013.parquet": {
+      "bytes": 892455,
+      "mtime_ns": 1796605108489787308
+    },
+    "test/data/chunk-000/file-014.parquet": {
+      "bytes": 890337,
+      "mtime_ns": 1796605108937797059
+    },
+    "test/data/chunk-000/file-015.parquet": {
+      "bytes": 890000,
+      "mtime_ns": 1796605109433807854
+    },
+    "test/data/chunk-000/file-016.parquet": {
+      "bytes": 891074,
+      "mtime_ns": 1796605109961819346
+    },
+    "test/data/chunk-000/file-017.parquet": {
+      "bytes": 891336,
+      "mtime_ns": 1796605110576832733
+    },
+    "test/meta/episodes/chunk-000/file-000.parquet": {
+      "bytes": 259916,
+      "mtime_ns": 1796605110716835781
+    },
+    "test/meta/info.json": {
+      "bytes": 8833,
+      "mtime_ns": 1796605110731836107
+    },
+    "test/meta/stats.json": {
+      "bytes": 44672,
+      "mtime_ns": 1796605110747836455
+    },
+    "test/meta/tasks.parquet": {
+      "bytes": 2262,
+      "mtime_ns": 1796605110728836042
+    },
+    "test/seeds.json": {
+      "bytes": 126,
+      "mtime_ns": 1796605135564377402
+    },
+    "test/videos/observation.images.video0/chunk-000/file-000.mp4": {
+      "bytes": 12018717,
+      "mtime_ns": 1796605099822598781
+    },
+    "test/videos/observation.images.video0/chunk-000/file-001.mp4": {
+      "bytes": 12020626,
+      "mtime_ns": 1796605100386611045
+    },
+    "test/videos/observation.images.video0/chunk-000/file-002.mp4": {
+      "bytes": 12021024,
+      "mtime_ns": 1796605101328631527
+    },
+    "test/videos/observation.images.video0/chunk-000/file-003.mp4": {
+      "bytes": 12023602,
+      "mtime_ns": 1796605101912644227
+    },
+    "test/videos/observation.images.video0/chunk-000/file-004.mp4": {
+      "bytes": 12018717,
+      "mtime_ns": 1796605102465656253
+    },
+    "test/videos/observation.images.video0/chunk-000/file-005.mp4": {
+      "bytes": 12020182,
+      "mtime_ns": 1796605102978667410
+    },
+    "test/videos/observation.images.video0/chunk-000/file-006.mp4": {
+      "bytes": 12022081,
+      "mtime_ns": 1796605103496678677
+    },
+    "test/videos/observation.images.video0/chunk-000/file-007.mp4": {
+      "bytes": 12021600,
+      "mtime_ns": 1796605104064691031
+    },
+    "test/videos/observation.images.video0/chunk-000/file-008.mp4": {
+      "bytes": 12022321,
+      "mtime_ns": 1796605104535701277
+    },
+    "test/videos/observation.images.video0/chunk-000/file-009.mp4": {
+      "bytes": 12019281,
+      "mtime_ns": 1796605106228738109
+    },
+    "test/videos/observation.images.video0/chunk-000/file-010.mp4": {
+      "bytes": 12022002,
+      "mtime_ns": 1796605106728748988
+    },
+    "test/videos/observation.images.video0/chunk-000/file-011.mp4": {
+      "bytes": 12021579,
+      "mtime_ns": 1796605107270760781
+    },
+    "test/videos/observation.images.video0/chunk-000/file-012.mp4": {
+      "bytes": 12025789,
+      "mtime_ns": 1796605107745771117
+    },
+    "test/videos/observation.images.video0/chunk-000/file-013.mp4": {
+      "bytes": 12022592,
+      "mtime_ns": 1796605108178780540
+    },
+    "test/videos/observation.images.video0/chunk-000/file-014.mp4": {
+      "bytes": 12017887,
+      "mtime_ns": 1796605108603789790
+    },
+    "test/videos/observation.images.video0/chunk-000/file-015.mp4": {
+      "bytes": 12017894,
+      "mtime_ns": 1796605109071799975
+    },
+    "test/videos/observation.images.video0/chunk-000/file-016.mp4": {
+      "bytes": 12018573,
+      "mtime_ns": 1796605109625812033
+    },
+    "test/videos/observation.images.video0/chunk-000/file-017.mp4": {
+      "bytes": 12024477,
+      "mtime_ns": 1796605110131823046
+    },
+    "test/videos/observation.images.video1/chunk-000/file-000.mp4": {
+      "bytes": 11101956,
+      "mtime_ns": 1796605099868599782
+    },
+    "test/videos/observation.images.video1/chunk-000/file-001.mp4": {
+      "bytes": 11099618,
+      "mtime_ns": 1796605100440612218
+    },
+    "test/videos/observation.images.video1/chunk-000/file-002.mp4": {
+      "bytes": 11102611,
+      "mtime_ns": 1796605101387632810
+    },
+    "test/videos/observation.images.video1/chunk-000/file-003.mp4": {
+      "bytes": 11099941,
+      "mtime_ns": 1796605101982645749
+    },
+    "test/videos/observation.images.video1/chunk-000/file-004.mp4": {
+      "bytes": 11097273,
+      "mtime_ns": 1796605102531657689
+    },
+    "test/videos/observation.images.video1/chunk-000/file-005.mp4": {
+      "bytes": 11098339,
+      "mtime_ns": 1796605103022668367
+    },
+    "test/videos/observation.images.video1/chunk-000/file-006.mp4": {
+      "bytes": 11106762,
+      "mtime_ns": 1796605103545679743
+    },
+    "test/videos/observation.images.video1/chunk-000/file-007.mp4": {
+      "bytes": 11106542,
+      "mtime_ns": 1796605104109692010
+    },
+    "test/videos/observation.images.video1/chunk-000/file-008.mp4": {
+      "bytes": 11103952,
+      "mtime_ns": 1796605104585702365
+    },
+    "test/videos/observation.images.video1/chunk-000/file-009.mp4": {
+      "bytes": 11102348,
+      "mtime_ns": 1796605106278739197
+    },
+    "test/videos/observation.images.video1/chunk-000/file-010.mp4": {
+      "bytes": 11105101,
+      "mtime_ns": 1796605106775750011
+    },
+    "test/videos/observation.images.video1/chunk-000/file-011.mp4": {
+      "bytes": 11101323,
+      "mtime_ns": 1796605107315761760
+    },
+    "test/videos/observation.images.video1/chunk-000/file-012.mp4": {
+      "bytes": 11105437,
+      "mtime_ns": 1796605107791772119
+    },
+    "test/videos/observation.images.video1/chunk-000/file-013.mp4": {
+      "bytes": 11102739,
+      "mtime_ns": 1796605108226781585
+    },
+    "test/videos/observation.images.video1/chunk-000/file-014.mp4": {
+      "bytes": 11101317,
+      "mtime_ns": 1796605108647790747
+    },
+    "test/videos/observation.images.video1/chunk-000/file-015.mp4": {
+      "bytes": 11099481,
+      "mtime_ns": 1796605109111800845
+    },
+    "test/videos/observation.images.video1/chunk-000/file-016.mp4": {
+      "bytes": 11098202,
+      "mtime_ns": 1796605109670813012
+    },
+    "test/videos/observation.images.video1/chunk-000/file-017.mp4": {
+      "bytes": 11106096,
+      "mtime_ns": 1796605110194824418
+    },
+    "test/videos/observation.images.video2/chunk-000/file-000.mp4": {
+      "bytes": 24258446,
+      "mtime_ns": 1796605099941601369
+    },
+    "test/videos/observation.images.video2/chunk-000/file-001.mp4": {
+      "bytes": 24231646,
+      "mtime_ns": 1796605100572615089
+    },
+    "test/videos/observation.images.video2/chunk-000/file-002.mp4": {
+      "bytes": 24231858,
+      "mtime_ns": 1796605101489635028
+    },
+    "test/videos/observation.images.video2/chunk-000/file-003.mp4": {
+      "bytes": 24203220,
+      "mtime_ns": 1796605102073647728
+    },
+    "test/videos/observation.images.video2/chunk-000/file-004.mp4": {
+      "bytes": 24207989,
+      "mtime_ns": 1796605102617659559
+    },
+    "test/videos/observation.images.video2/chunk-000/file-005.mp4": {
+      "bytes": 24223922,
+      "mtime_ns": 1796605103105670172
+    },
+    "test/videos/observation.images.video2/chunk-000/file-006.mp4": {
+      "bytes": 24241476,
+      "mtime_ns": 1796605103630681591
+    },
+    "test/videos/observation.images.video2/chunk-000/file-007.mp4": {
+      "bytes": 24221309,
+      "mtime_ns": 1796605104194693859
+    },
+    "test/videos/observation.images.video2/chunk-000/file-008.mp4": {
+      "bytes": 24214012,
+      "mtime_ns": 1796605104661704018
+    },
+    "test/videos/observation.images.video2/chunk-000/file-009.mp4": {
+      "bytes": 24212766,
+      "mtime_ns": 1796605106352740807
+    },
+    "test/videos/observation.images.video2/chunk-000/file-010.mp4": {
+      "bytes": 24280060,
+      "mtime_ns": 1796605106859751838
+    },
+    "test/videos/observation.images.video2/chunk-000/file-011.mp4": {
+      "bytes": 24221837,
+      "mtime_ns": 1796605107395763501
+    },
+    "test/videos/observation.images.video2/chunk-000/file-012.mp4": {
+      "bytes": 24182373,
+      "mtime_ns": 1796605107864773707
+    },
+    "test/videos/observation.images.video2/chunk-000/file-013.mp4": {
+      "bytes": 24172011,
+      "mtime_ns": 1796605108304783283
+    },
+    "test/videos/observation.images.video2/chunk-000/file-014.mp4": {
+      "bytes": 24269389,
+      "mtime_ns": 1796605108724792423
+    },
+    "test/videos/observation.images.video2/chunk-000/file-015.mp4": {
+      "bytes": 24235523,
+      "mtime_ns": 1796605109185802456
+    },
+    "test/videos/observation.images.video2/chunk-000/file-016.mp4": {
+      "bytes": 24212226,
+      "mtime_ns": 1796605109753814819
+    },
+    "test/videos/observation.images.video2/chunk-000/file-017.mp4": {
+      "bytes": 24231893,
+      "mtime_ns": 1796605110290826507
+    },
+    "test/videos/observation.images.video3/chunk-000/file-000.mp4": {
+      "bytes": 25531509,
+      "mtime_ns": 1796605100068604130
+    },
+    "test/videos/observation.images.video3/chunk-000/file-001.mp4": {
+      "bytes": 25527988,
+      "mtime_ns": 1796605100894622090
+    },
+    "test/videos/observation.images.video3/chunk-000/file-002.mp4": {
+      "bytes": 25501225,
+      "mtime_ns": 1796605101570636790
+    },
+    "test/videos/observation.images.video3/chunk-000/file-003.mp4": {
+      "bytes": 25506025,
+      "mtime_ns": 1796605102177649990
+    },
+    "test/videos/observation.images.video3/chunk-000/file-004.mp4": {
+      "bytes": 25497940,
+      "mtime_ns": 1796605102701661386
+    },
+    "test/videos/observation.images.video3/chunk-000/file-005.mp4": {
+      "bytes": 25508105,
+      "mtime_ns": 1796605103217672609
+    },
+    "test/videos/observation.images.video3/chunk-000/file-006.mp4": {
+      "bytes": 25532112,
+      "mtime_ns": 1796605103705683223
+    },
+    "test/videos/observation.images.video3/chunk-000/file-007.mp4": {
+      "bytes": 25522939,
+      "mtime_ns": 1796605104274695600
+    },
+    "test/videos/observation.images.video3/chunk-000/file-008.mp4": {
+      "bytes": 25480704,
+      "mtime_ns": 1796605104742705780
+    },
+    "test/videos/observation.images.video3/chunk-000/file-009.mp4": {
+      "bytes": 25499740,
+      "mtime_ns": 1796605106435742613
+    },
+    "test/videos/observation.images.video3/chunk-000/file-010.mp4": {
+      "bytes": 25522472,
+      "mtime_ns": 1796605106942753644
+    },
+    "test/videos/observation.images.video3/chunk-000/file-011.mp4": {
+      "bytes": 25540819,
+      "mtime_ns": 1796605107478765307
+    },
+    "test/videos/observation.images.video3/chunk-000/file-012.mp4": {
+      "bytes": 25552889,
+      "mtime_ns": 1796605107945775470
+    },
+    "test/videos/observation.images.video3/chunk-000/file-013.mp4": {
+      "bytes": 25506520,
+      "mtime_ns": 1796605108385785045
+    },
+    "test/videos/observation.images.video3/chunk-000/file-014.mp4": {
+      "bytes": 25531529,
+      "mtime_ns": 1796605108815794403
+    },
+    "test/videos/observation.images.video3/chunk-000/file-015.mp4": {
+      "bytes": 25534520,
+      "mtime_ns": 1796605109309805155
+    },
+    "test/videos/observation.images.video3/chunk-000/file-016.mp4": {
+      "bytes": 25563291,
+      "mtime_ns": 1796605109827816429
+    },
+    "test/videos/observation.images.video3/chunk-000/file-017.mp4": {
+      "bytes": 25527717,
+      "mtime_ns": 1796605110372828292
+    },
+    "test/videos/observation.images.video4/chunk-000/file-000.mp4": {
+      "bytes": 22928985,
+      "mtime_ns": 1796605100202607043
+    },
+    "test/videos/observation.images.video4/chunk-000/file-001.mp4": {
+      "bytes": 22934368,
+      "mtime_ns": 1796605100992624221
+    },
+    "test/videos/observation.images.video4/chunk-000/file-002.mp4": {
+      "bytes": 22933843,
+      "mtime_ns": 1796605101650638529
+    },
+    "test/videos/observation.images.video4/chunk-000/file-003.mp4": {
+      "bytes": 22936685,
+      "mtime_ns": 1796605102270652012
+    },
+    "test/videos/observation.images.video4/chunk-000/file-004.mp4": {
+      "bytes": 22914494,
+      "mtime_ns": 1796605102776663017
+    },
+    "test/videos/observation.images.video4/chunk-000/file-005.mp4": {
+      "bytes": 22905840,
+      "mtime_ns": 1796605103292674240
+    },
+    "test/videos/observation.images.video4/chunk-000/file-006.mp4": {
+      "bytes": 22942609,
+      "mtime_ns": 1796605103791685093
+    },
+    "test/videos/observation.images.video4/chunk-000/file-007.mp4": {
+      "bytes": 22920471,
+      "mtime_ns": 1796605104346697166
+    },
+    "test/videos/observation.images.video4/chunk-000/file-008.mp4": {
+      "bytes": 22874977,
+      "mtime_ns": 1796605105531722944
+    },
+    "test/videos/observation.images.video4/chunk-000/file-009.mp4": {
+      "bytes": 22955007,
+      "mtime_ns": 1796605106511744266
+    },
+    "test/videos/observation.images.video4/chunk-000/file-010.mp4": {
+      "bytes": 22945314,
+      "mtime_ns": 1796605107028755515
+    },
+    "test/videos/observation.images.video4/chunk-000/file-011.mp4": {
+      "bytes": 22915268,
+      "mtime_ns": 1796605107571767331
+    },
+    "test/videos/observation.images.video4/chunk-000/file-012.mp4": {
+      "bytes": 22963845,
+      "mtime_ns": 1796605108023777167
+    },
+    "test/videos/observation.images.video4/chunk-000/file-013.mp4": {
+      "bytes": 22969590,
+      "mtime_ns": 1796605108458786634
+    },
+    "test/videos/observation.images.video4/chunk-000/file-014.mp4": {
+      "bytes": 22932315,
+      "mtime_ns": 1796605108893796101
+    },
+    "test/videos/observation.images.video4/chunk-000/file-015.mp4": {
+      "bytes": 22920318,
+      "mtime_ns": 1796605109392806961
+    },
+    "test/videos/observation.images.video4/chunk-000/file-016.mp4": {
+      "bytes": 22940355,
+      "mtime_ns": 1796605109903818084
+    },
+    "test/videos/observation.images.video4/chunk-000/file-017.mp4": {
+      "bytes": 22958406,
+      "mtime_ns": 1796605110466830339
+    },
+    "train/data/chunk-000/file-000.parquet": {
+      "bytes": 890239,
+      "mtime_ns": 1796604854747358988
+    },
+    "train/data/chunk-000/file-001.parquet": {
+      "bytes": 891812,
+      "mtime_ns": 1796604855172367896
+    },
+    "train/data/chunk-000/file-002.parquet": {
+      "bytes": 891913,
+      "mtime_ns": 1796604855606376993
+    },
+    "train/data/chunk-000/file-003.parquet": {
+      "bytes": 890657,
+      "mtime_ns": 1796604856100387348
+    },
+    "train/data/chunk-000/file-004.parquet": {
+      "bytes": 890483,
+      "mtime_ns": 1796604856541396593
+    },
+    "train/data/chunk-000/file-005.parquet": {
+      "bytes": 889996,
+      "mtime_ns": 1796604856987405943
+    },
+    "train/data/chunk-000/file-006.parquet": {
+      "bytes": 891128,
+      "mtime_ns": 1796604857409414792
+    },
+    "train/data/chunk-000/file-007.parquet": {
+      "bytes": 890689,
+      "mtime_ns": 1796604857819423389
+    },
+    "train/data/chunk-000/file-008.parquet": {
+      "bytes": 890828,
+      "mtime_ns": 1796604858236432134
+    },
+    "train/data/chunk-000/file-009.parquet": {
+      "bytes": 890099,
+      "mtime_ns": 1796604858644440691
+    },
+    "train/data/chunk-000/file-010.parquet": {
+      "bytes": 891330,
+      "mtime_ns": 1796604859037448933
+    },
+    "train/data/chunk-000/file-011.parquet": {
+      "bytes": 892046,
+      "mtime_ns": 1796604859455457702
+    },
+    "train/data/chunk-000/file-012.parquet": {
+      "bytes": 890475,
+      "mtime_ns": 1796604859878466575
+    },
+    "train/data/chunk-000/file-013.parquet": {
+      "bytes": 890080,
+      "mtime_ns": 1796604860321475869
+    },
+    "train/data/chunk-000/file-014.parquet": {
+      "bytes": 891987,
+      "mtime_ns": 1796604860750484870
+    },
+    "train/data/chunk-000/file-015.parquet": {
+      "bytes": 889816,
+      "mtime_ns": 1796604861230494941
+    },
+    "train/data/chunk-000/file-016.parquet": {
+      "bytes": 889778,
+      "mtime_ns": 1796604861686504510
+    },
+    "train/data/chunk-000/file-017.parquet": {
+      "bytes": 889521,
+      "mtime_ns": 1796604862344518319
+    },
+    "train/data/chunk-000/file-018.parquet": {
+      "bytes": 890839,
+      "mtime_ns": 1796604862923530472
+    },
+    "train/data/chunk-000/file-019.parquet": {
+      "bytes": 892183,
+      "mtime_ns": 1796604863489542353
+    },
+    "train/data/chunk-000/file-020.parquet": {
+      "bytes": 891354,
+      "mtime_ns": 1796604864097555117
+    },
+    "train/data/chunk-000/file-021.parquet": {
+      "bytes": 892528,
+      "mtime_ns": 1796604864622566140
+    },
+    "train/data/chunk-000/file-022.parquet": {
+      "bytes": 889741,
+      "mtime_ns": 1796604865133576870
+    },
+    "train/data/chunk-000/file-023.parquet": {
+      "bytes": 890029,
+      "mtime_ns": 1796604865598586635
+    },
+    "train/data/chunk-000/file-024.parquet": {
+      "bytes": 891942,
+      "mtime_ns": 1796604866060596338
+    },
+    "train/data/chunk-000/file-025.parquet": {
+      "bytes": 891064,
+      "mtime_ns": 1796604866605607785
+    },
+    "train/data/chunk-000/file-026.parquet": {
+      "bytes": 889905,
+      "mtime_ns": 1796604867102618225
+    },
+    "train/data/chunk-000/file-027.parquet": {
+      "bytes": 890982,
+      "mtime_ns": 1796604867555627741
+    },
+    "train/data/chunk-000/file-028.parquet": {
+      "bytes": 891089,
+      "mtime_ns": 1796604868007637237
+    },
+    "train/data/chunk-000/file-029.parquet": {
+      "bytes": 892972,
+      "mtime_ns": 1796604868485647281
+    },
+    "train/data/chunk-000/file-030.parquet": {
+      "bytes": 892240,
+      "mtime_ns": 1796604868989657871
+    },
+    "train/data/chunk-000/file-031.parquet": {
+      "bytes": 891101,
+      "mtime_ns": 1796604869441667371
+    },
+    "train/data/chunk-000/file-032.parquet": {
+      "bytes": 891065,
+      "mtime_ns": 1796604869882676639
+    },
+    "train/data/chunk-000/file-033.parquet": {
+      "bytes": 891772,
+      "mtime_ns": 1796604870352686518
+    },
+    "train/data/chunk-000/file-034.parquet": {
+      "bytes": 892207,
+      "mtime_ns": 1796604870820696355
+    },
+    "train/data/chunk-000/file-035.parquet": {
+      "bytes": 891638,
+      "mtime_ns": 1796604871422709011
+    },
+    "train/data/chunk-000/file-036.parquet": {
+      "bytes": 890576,
+      "mtime_ns": 1796604872109723455
+    },
+    "train/data/chunk-000/file-037.parquet": {
+      "bytes": 889900,
+      "mtime_ns": 1796604872790737775
+    },
+    "train/data/chunk-000/file-038.parquet": {
+      "bytes": 890523,
+      "mtime_ns": 1796604873382750225
+    },
+    "train/data/chunk-000/file-039.parquet": {
+      "bytes": 892318,
+      "mtime_ns": 1796604874020763643
+    },
+    "train/data/chunk-000/file-040.parquet": {
+      "bytes": 891113,
+      "mtime_ns": 1796604874574775297
+    },
+    "train/data/chunk-000/file-041.parquet": {
+      "bytes": 890668,
+      "mtime_ns": 1796604875149787393
+    },
+    "train/data/chunk-000/file-042.parquet": {
+      "bytes": 889939,
+      "mtime_ns": 1796604875704799070
+    },
+    "train/data/chunk-000/file-043.parquet": {
+      "bytes": 890364,
+      "mtime_ns": 1796604876182809128
+    },
+    "train/data/chunk-000/file-044.parquet": {
+      "bytes": 892265,
+      "mtime_ns": 1796604876765821396
+    },
+    "train/data/chunk-000/file-045.parquet": {
+      "bytes": 892589,
+      "mtime_ns": 1796604877341833518
+    },
+    "train/data/chunk-000/file-046.parquet": {
+      "bytes": 890341,
+      "mtime_ns": 1796604877874844736
+    },
+    "train/data/chunk-000/file-047.parquet": {
+      "bytes": 890582,
+      "mtime_ns": 1796604878360854967
+    },
+    "train/data/chunk-000/file-048.parquet": {
+      "bytes": 890554,
+      "mtime_ns": 1796604878795864124
+    },
+    "train/data/chunk-000/file-049.parquet": {
+      "bytes": 890716,
+      "mtime_ns": 1796604879259873893
+    },
+    "train/data/chunk-000/file-050.parquet": {
+      "bytes": 892308,
+      "mtime_ns": 1796604879724883683
+    },
+    "train/data/chunk-000/file-051.parquet": {
+      "bytes": 891051,
+      "mtime_ns": 1796604880145892548
+    },
+    "train/data/chunk-000/file-052.parquet": {
+      "bytes": 891726,
+      "mtime_ns": 1796604880621902572
+    },
+    "train/data/chunk-000/file-053.parquet": {
+      "bytes": 891756,
+      "mtime_ns": 1796604881113912933
+    },
+    "train/data/chunk-000/file-054.parquet": {
+      "bytes": 890101,
+      "mtime_ns": 1796604881619923591
+    },
+    "train/data/chunk-000/file-055.parquet": {
+      "bytes": 891359,
+      "mtime_ns": 1796604882119934123
+    },
+    "train/data/chunk-000/file-056.parquet": {
+      "bytes": 891170,
+      "mtime_ns": 1796604882599944235
+    },
+    "train/data/chunk-000/file-057.parquet": {
+      "bytes": 892895,
+      "mtime_ns": 1796604883084954452
+    },
+    "train/data/chunk-000/file-058.parquet": {
+      "bytes": 890036,
+      "mtime_ns": 1796604883542964103
+    },
+    "train/data/chunk-000/file-059.parquet": {
+      "bytes": 891174,
+      "mtime_ns": 1796604884032974427
+    },
+    "train/data/chunk-000/file-060.parquet": {
+      "bytes": 891985,
+      "mtime_ns": 1796604884498984248
+    },
+    "train/data/chunk-000/file-061.parquet": {
+      "bytes": 891626,
+      "mtime_ns": 1796604885122997398
+    },
+    "train/data/chunk-000/file-062.parquet": {
+      "bytes": 893494,
+      "mtime_ns": 1796604885601007474
+    },
+    "train/data/chunk-000/file-063.parquet": {
+      "bytes": 890579,
+      "mtime_ns": 1796604886123018477
+    },
+    "train/data/chunk-000/file-064.parquet": {
+      "bytes": 891474,
+      "mtime_ns": 1796604886632029207
+    },
+    "train/data/chunk-000/file-065.parquet": {
+      "bytes": 889262,
+      "mtime_ns": 1796604887117039432
+    },
+    "train/data/chunk-000/file-066.parquet": {
+      "bytes": 889925,
+      "mtime_ns": 1796604887697051662
+    },
+    "train/data/chunk-000/file-067.parquet": {
+      "bytes": 891729,
+      "mtime_ns": 1796604888158061382
+    },
+    "train/data/chunk-000/file-068.parquet": {
+      "bytes": 891919,
+      "mtime_ns": 1796604888706072939
+    },
+    "train/data/chunk-000/file-069.parquet": {
+      "bytes": 893038,
+      "mtime_ns": 1796604889265084729
+    },
+    "train/data/chunk-000/file-070.parquet": {
+      "bytes": 891528,
+      "mtime_ns": 1796604889790095803
+    },
+    "train/data/chunk-000/file-071.parquet": {
+      "bytes": 890435,
+      "mtime_ns": 1796604891004121414
+    },
+    "train/data/chunk-000/file-072.parquet": {
+      "bytes": 890431,
+      "mtime_ns": 1796604894453194206
+    },
+    "train/data/chunk-000/file-073.parquet": {
+      "bytes": 891719,
+      "mtime_ns": 1796604894956204825
+    },
+    "train/data/chunk-000/file-074.parquet": {
+      "bytes": 890426,
+      "mtime_ns": 1796604895503216375
+    },
+    "train/data/chunk-000/file-075.parquet": {
+      "bytes": 892023,
+      "mtime_ns": 1796604896003226932
+    },
+    "train/data/chunk-000/file-076.parquet": {
+      "bytes": 890479,
+      "mtime_ns": 1796604896451236394
+    },
+    "train/data/chunk-000/file-077.parquet": {
+      "bytes": 890773,
+      "mtime_ns": 1796604896940246721
+    },
+    "train/data/chunk-000/file-078.parquet": {
+      "bytes": 890141,
+      "mtime_ns": 1796604897397256374
+    },
+    "train/data/chunk-000/file-079.parquet": {
+      "bytes": 892133,
+      "mtime_ns": 1796604897871266386
+    },
+    "train/data/chunk-000/file-080.parquet": {
+      "bytes": 891052,
+      "mtime_ns": 1796604898752284998
+    },
+    "train/data/chunk-000/file-081.parquet": {
+      "bytes": 890473,
+      "mtime_ns": 1796604899372298098
+    },
+    "train/data/chunk-000/file-082.parquet": {
+      "bytes": 891766,
+      "mtime_ns": 1796604902777370066
+    },
+    "train/data/chunk-000/file-083.parquet": {
+      "bytes": 890850,
+      "mtime_ns": 1796604903254380151
+    },
+    "train/data/chunk-000/file-084.parquet": {
+      "bytes": 890521,
+      "mtime_ns": 1796604903747390575
+    },
+    "train/data/chunk-000/file-085.parquet": {
+      "bytes": 891289,
+      "mtime_ns": 1796604904251401233
+    },
+    "train/data/chunk-000/file-086.parquet": {
+      "bytes": 893403,
+      "mtime_ns": 1796604904759411977
+    },
+    "train/data/chunk-000/file-087.parquet": {
+      "bytes": 890210,
+      "mtime_ns": 1796604905266422700
+    },
+    "train/data/chunk-000/file-088.parquet": {
+      "bytes": 890793,
+      "mtime_ns": 1796604905740432726
+    },
+    "train/data/chunk-000/file-089.parquet": {
+      "bytes": 890412,
+      "mtime_ns": 1796604906277444086
+    },
+    "train/data/chunk-000/file-090.parquet": {
+      "bytes": 891953,
+      "mtime_ns": 1796604906914457562
+    },
+    "train/data/chunk-000/file-091.parquet": {
+      "bytes": 893502,
+      "mtime_ns": 1796604907453468967
+    },
+    "train/data/chunk-000/file-092.parquet": {
+      "bytes": 891913,
+      "mtime_ns": 1796604907970479906
+    },
+    "train/data/chunk-000/file-093.parquet": {
+      "bytes": 892462,
+      "mtime_ns": 1796604911226548827
+    },
+    "train/data/chunk-000/file-094.parquet": {
+      "bytes": 892264,
+      "mtime_ns": 1796604911900563098
+    },
+    "train/data/chunk-000/file-095.parquet": {
+      "bytes": 890305,
+      "mtime_ns": 1796604912471575190
+    },
+    "train/data/chunk-000/file-096.parquet": {
+      "bytes": 890930,
+      "mtime_ns": 1796604912953585397
+    },
+    "train/data/chunk-000/file-097.parquet": {
+      "bytes": 890346,
+      "mtime_ns": 1796604913462596178
+    },
+    "train/meta/episodes/chunk-000/file-000.parquet": {
+      "bytes": 656314,
+      "mtime_ns": 1796604913619599504
+    },
+    "train/meta/info.json": {
+      "bytes": 8834,
+      "mtime_ns": 1796604913632599779
+    },
+    "train/meta/stats.json": {
+      "bytes": 44772,
+      "mtime_ns": 1796604913673600648
+    },
+    "train/meta/tasks.parquet": {
+      "bytes": 2262,
+      "mtime_ns": 1796604913631599758
+    },
+    "train/seeds.json": {
+      "bytes": 686,
+      "mtime_ns": 1796605069449939621
+    },
+    "train/videos/observation.images.video0/chunk-000/file-000.mp4": {
+      "bytes": 12020111,
+      "mtime_ns": 1796604854420352135
+    },
+    "train/videos/observation.images.video0/chunk-000/file-001.mp4": {
+      "bytes": 12021598,
+      "mtime_ns": 1796604854855361252
+    },
+    "train/videos/observation.images.video0/chunk-000/file-002.mp4": {
+      "bytes": 12020778,
+      "mtime_ns": 1796604855294370453
+    },
+    "train/videos/observation.images.video0/chunk-000/file-003.mp4": {
+      "bytes": 12019541,
+      "mtime_ns": 1796604855730379592
+    },
+    "train/videos/observation.images.video0/chunk-000/file-004.mp4": {
+      "bytes": 12020487,
+      "mtime_ns": 1796604856221389884
+    },
+    "train/videos/observation.images.video0/chunk-000/file-005.mp4": {
+      "bytes": 12020373,
+      "mtime_ns": 1796604856678399465
+    },
+    "train/videos/observation.images.video0/chunk-000/file-006.mp4": {
+      "bytes": 12021446,
+      "mtime_ns": 1796604857104408396
+    },
+    "train/videos/observation.images.video0/chunk-000/file-007.mp4": {
+      "bytes": 12025926,
+      "mtime_ns": 1796604857525417224
+    },
+    "train/videos/observation.images.video0/chunk-000/file-008.mp4": {
+      "bytes": 12020637,
+      "mtime_ns": 1796604857942425968
+    },
+    "train/videos/observation.images.video0/chunk-000/file-009.mp4": {
+      "bytes": 12019567,
+      "mtime_ns": 1796604858357434672
+    },
+    "train/videos/observation.images.video0/chunk-000/file-010.mp4": {
+      "bytes": 12019249,
+      "mtime_ns": 1796604858741442725
+    },
+    "train/videos/observation.images.video0/chunk-000/file-011.mp4": {
+      "bytes": 12025729,
+      "mtime_ns": 1796604859158451472
+    },
+    "train/videos/observation.images.video0/chunk-000/file-012.mp4": {
+      "bytes": 12020126,
+      "mtime_ns": 1796604859580460324
+    },
+    "train/videos/observation.images.video0/chunk-000/file-013.mp4": {
+      "bytes": 12018309,
+      "mtime_ns": 1796604860018469512
+    },
+    "train/videos/observation.images.video0/chunk-000/file-014.mp4": {
+      "bytes": 12026272,
+      "mtime_ns": 1796604860420477946
+    },
+    "train/videos/observation.images.video0/chunk-000/file-015.mp4": {
+      "bytes": 12019918,
+      "mtime_ns": 1796604860888487765
+    },
+    "train/videos/observation.images.video0/chunk-000/file-016.mp4": {
+      "bytes": 12020437,
+      "mtime_ns": 1796604861371497900
+    },
+    "train/videos/observation.images.video0/chunk-000/file-017.mp4": {
+      "bytes": 12019179,
+      "mtime_ns": 1796604861894508875
+    },
+    "train/videos/observation.images.video0/chunk-000/file-018.mp4": {
+      "bytes": 12026067,
+      "mtime_ns": 1796604862542522475
+    },
+    "train/videos/observation.images.video0/chunk-000/file-019.mp4": {
+      "bytes": 12024719,
+      "mtime_ns": 1796604863098534145
+    },
+    "train/videos/observation.images.video0/chunk-000/file-020.mp4": {
+      "bytes": 12024070,
+      "mtime_ns": 1796604863731547433
+    },
+    "train/videos/observation.images.video0/chunk-000/file-021.mp4": {
+      "bytes": 12020430,
+      "mtime_ns": 1796604864264558624
+    },
+    "train/videos/observation.images.video0/chunk-000/file-022.mp4": {
+      "bytes": 12021089,
+      "mtime_ns": 1796604864772569290
+    },
+    "train/videos/observation.images.video0/chunk-000/file-023.mp4": {
+      "bytes": 12018809,
+      "mtime_ns": 1796604865280579957
+    },
+    "train/videos/observation.images.video0/chunk-000/file-024.mp4": {
+      "bytes": 12018745,
+      "mtime_ns": 1796604865737589554
+    },
+    "train/videos/observation.images.video0/chunk-000/file-025.mp4": {
+      "bytes": 12021912,
+      "mtime_ns": 1796604866208599446
+    },
+    "train/videos/observation.images.video0/chunk-000/file-026.mp4": {
+      "bytes": 12022541,
+      "mtime_ns": 1796604866778611419
+    },
+    "train/videos/observation.images.video0/chunk-000/file-027.mp4": {
+      "bytes": 12021727,
+      "mtime_ns": 1796604867247621271
+    },
+    "train/videos/observation.images.video0/chunk-000/file-028.mp4": {
+      "bytes": 12020975,
+      "mtime_ns": 1796604867709630977
+    },
+    "train/videos/observation.images.video0/chunk-000/file-029.mp4": {
+      "bytes": 12023353,
+      "mtime_ns": 1796604868159640431
+    },
+    "train/videos/observation.images.video0/chunk-000/file-030.mp4": {
+      "bytes": 12336555,
+      "mtime_ns": 1796604868640650538
+    },
+    "train/videos/observation.images.video0/chunk-000/file-031.mp4": {
+      "bytes": 12025707,
+      "mtime_ns": 1796604869133660898
+    },
+    "train/videos/observation.images.video0/chunk-000/file-032.mp4": {
+      "bytes": 12021310,
+      "mtime_ns": 1796604869570670082
+    },
+    "train/videos/observation.images.video0/chunk-000/file-033.mp4": {
+      "bytes": 12023484,
+      "mtime_ns": 1796604870017679476
+    },
+    "train/videos/observation.images.video0/chunk-000/file-034.mp4": {
+      "bytes": 12025561,
+      "mtime_ns": 1796604870489689397
+    },
+    "train/videos/observation.images.video0/chunk-000/file-035.mp4": {
+      "bytes": 12021753,
+      "mtime_ns": 1796604870956699214
+    },
+    "train/videos/observation.images.video0/chunk-000/file-036.mp4": {
+      "bytes": 12019371,
+      "mtime_ns": 1796604871641713615
+    },
+    "train/videos/observation.images.video0/chunk-000/file-037.mp4": {
+      "bytes": 12020966,
+      "mtime_ns": 1796604872410729784
+    },
+    "train/videos/observation.images.video0/chunk-000/file-038.mp4": {
+      "bytes": 12022832,
+      "mtime_ns": 1796604872963741413
+    },
+    "train/videos/observation.images.video0/chunk-000/file-039.mp4": {
+      "bytes": 12021102,
+      "mtime_ns": 1796604873602754852
+    },
+    "train/videos/observation.images.video0/chunk-000/file-040.mp4": {
+      "bytes": 12018996,
+      "mtime_ns": 1796604874226767977
+    },
+    "train/videos/observation.images.video0/chunk-000/file-041.mp4": {
+      "bytes": 12018821,
+      "mtime_ns": 1796604874731778600
+    },
+    "train/videos/observation.images.video0/chunk-000/file-042.mp4": {
+      "bytes": 12018533,
+      "mtime_ns": 1796604875326791117
+    },
+    "train/videos/observation.images.video0/chunk-000/file-043.mp4": {
+      "bytes": 12020532,
+      "mtime_ns": 1796604875849802121
+    },
+    "train/videos/observation.images.video0/chunk-000/file-044.mp4": {
+      "bytes": 12022110,
+      "mtime_ns": 1796604876366813000
+    },
+    "train/videos/observation.images.video0/chunk-000/file-045.mp4": {
+      "bytes": 12027021,
+      "mtime_ns": 1796604876935824973
+    },
+    "train/videos/observation.images.video0/chunk-000/file-046.mp4": {
+      "bytes": 12019247,
+      "mtime_ns": 1796604877549837896
+    },
+    "train/videos/observation.images.video0/chunk-000/file-047.mp4": {
+      "bytes": 12024356,
+      "mtime_ns": 1796604878017847746
+    },
+    "train/videos/observation.images.video0/chunk-000/file-048.mp4": {
+      "bytes": 12019526,
+      "mtime_ns": 1796604878484857577
+    },
+    "train/videos/observation.images.video0/chunk-000/file-049.mp4": {
+      "bytes": 12016977,
+      "mtime_ns": 1796604878917866692
+    },
+    "train/videos/observation.images.video0/chunk-000/file-050.mp4": {
+      "bytes": 12019891,
+      "mtime_ns": 1796604879412877114
+    },
+    "train/videos/observation.images.video0/chunk-000/file-051.mp4": {
+      "bytes": 12020859,
+      "mtime_ns": 1796604879846886252
+    },
+    "train/videos/observation.images.video0/chunk-000/file-052.mp4": {
+      "bytes": 12023980,
+      "mtime_ns": 1796604880275895286
+    },
+    "train/videos/observation.images.video0/chunk-000/file-053.mp4": {
+      "bytes": 12021467,
+      "mtime_ns": 1796604880790906131
+    },
+    "train/videos/observation.images.video0/chunk-000/file-054.mp4": {
+      "bytes": 12023173,
+      "mtime_ns": 1796604881286916577
+    },
+    "train/videos/observation.images.video0/chunk-000/file-055.mp4": {
+      "bytes": 12020416,
+      "mtime_ns": 1796604881774926856
+    },
+    "train/videos/observation.images.video0/chunk-000/file-056.mp4": {
+      "bytes": 12020206,
+      "mtime_ns": 1796604882287937662
+    },
+    "train/videos/observation.images.video0/chunk-000/file-057.mp4": {
+      "bytes": 12023408,
+      "mtime_ns": 1796604882770947837
+    },
+    "train/videos/observation.images.video0/chunk-000/file-058.mp4": {
+      "bytes": 12022991,
+      "mtime_ns": 1796604883243957803
+    },
+    "train/videos/observation.images.video0/chunk-000/file-059.mp4": {
+      "bytes": 12018498,
+      "mtime_ns": 1796604883706967558
+    },
+    "train/videos/observation.images.video0/chunk-000/file-060.mp4": {
+      "bytes": 12020470,
+      "mtime_ns": 1796604884192977799
+    },
+    "train/videos/observation.images.video0/chunk-000/file-061.mp4": {
+      "bytes": 12021820,
+      "mtime_ns": 1796604884817990970
+    },
+    "train/videos/observation.images.video0/chunk-000/file-062.mp4": {
+      "bytes": 12022543,
+      "mtime_ns": 1796604885283000771
+    },
+    "train/videos/observation.images.video0/chunk-000/file-063.mp4": {
+      "bytes": 12018074,
+      "mtime_ns": 1796604885732010235
+    },
+    "train/videos/observation.images.video0/chunk-000/file-064.mp4": {
+      "bytes": 12023856,
+      "mtime_ns": 1796604886281021807
+    },
+    "train/videos/observation.images.video0/chunk-000/file-065.mp4": {
+      "bytes": 12018996,
+      "mtime_ns": 1796604886779032306
+    },
+    "train/videos/observation.images.video0/chunk-000/file-066.mp4": {
+      "bytes": 12019852,
+      "mtime_ns": 1796604887315043607
+    },
+    "train/videos/observation.images.video0/chunk-000/file-067.mp4": {
+      "bytes": 12020942,
+      "mtime_ns": 1796604887855054993
+    },
+    "train/videos/observation.images.video0/chunk-000/file-068.mp4": {
+      "bytes": 12021810,
+      "mtime_ns": 1796604888348065390
+    },
+    "train/videos/observation.images.video0/chunk-000/file-069.mp4": {
+      "bytes": 12024568,
+      "mtime_ns": 1796604888900077031
+    },
+    "train/videos/observation.images.video0/chunk-000/file-070.mp4": {
+      "bytes": 12022661,
+      "mtime_ns": 1796604889409087767
+    },
+    "train/videos/observation.images.video0/chunk-000/file-071.mp4": {
+      "bytes": 12018512,
+      "mtime_ns": 1796604889976099726
+    },
+    "train/videos/observation.images.video0/chunk-000/file-072.mp4": {
+      "bytes": 12015743,
+      "mtime_ns": 1796604891607134137
+    },
+    "train/videos/observation.images.video0/chunk-000/file-073.mp4": {
+      "bytes": 12019370,
+      "mtime_ns": 1796604894607197457
+    },
+    "train/videos/observation.images.video0/chunk-000/file-074.mp4": {
+      "bytes": 12021462,
+      "mtime_ns": 1796604895147208857
+    },
+    "train/videos/observation.images.video0/chunk-000/file-075.mp4": {
+      "bytes": 12024883,
+      "mtime_ns": 1796604895664219774
+    },
+    "train/videos/observation.images.video0/chunk-000/file-076.mp4": {
+      "bytes": 12021020,
+      "mtime_ns": 1796604896134229699
+    },
+    "train/videos/observation.images.video0/chunk-000/file-077.mp4": {
+      "bytes": 12027831,
+      "mtime_ns": 1796604896623240026
+    },
+    "train/videos/observation.images.video0/chunk-000/file-078.mp4": {
+      "bytes": 12022399,
+      "mtime_ns": 1796604897082249720
+    },
+    "train/videos/observation.images.video0/chunk-000/file-079.mp4": {
+      "bytes": 12023027,
+      "mtime_ns": 1796604897539259373
+    },
+    "train/videos/observation.images.video0/chunk-000/file-080.mp4": {
+      "bytes": 12020078,
+      "mtime_ns": 1796604898418277942
+    },
+    "train/videos/observation.images.video0/chunk-000/file-081.mp4": {
+      "bytes": 12018138,
+      "mtime_ns": 1796604899004290322
+    },
+    "train/videos/observation.images.video0/chunk-000/file-082.mp4": {
+      "bytes": 12022131,
+      "mtime_ns": 1796604899929309867
+    },
+    "train/videos/observation.images.video0/chunk-000/file-083.mp4": {
+      "bytes": 12024488,
+      "mtime_ns": 1796604902933373364
+    },
+    "train/videos/observation.images.video0/chunk-000/file-084.mp4": {
+      "bytes": 12022147,
+      "mtime_ns": 1796604903399383217
+    },
+    "train/videos/observation.images.video0/chunk-000/file-085.mp4": {
+      "bytes": 12019141,
+      "mtime_ns": 1796604903901393832
+    },
+    "train/videos/observation.images.video0/chunk-000/file-086.mp4": {
+      "bytes": 12023872,
+      "mtime_ns": 1796604904405404490
+    },
+    "train/videos/observation.images.video0/chunk-000/file-087.mp4": {
+      "bytes": 12020225,
+      "mtime_ns": 1796604904921415403
+    },
+    "train/videos/observation.images.video0/chunk-000/file-088.mp4": {
+      "bytes": 12022559,
+      "mtime_ns": 1796604905388425280
+    },
+    "train/videos/observation.images.video0/chunk-000/file-089.mp4": {
+      "bytes": 12023120,
+      "mtime_ns": 1796604905899436089
+    },
+    "train/videos/observation.images.video0/chunk-000/file-090.mp4": {
+      "bytes": 12021025,
+      "mtime_ns": 1796604906434447407
+    },
+    "train/videos/observation.images.video0/chunk-000/file-091.mp4": {
+      "bytes": 12020138,
+      "mtime_ns": 1796604907111461730
+    },
+    "train/videos/observation.images.video0/chunk-000/file-092.mp4": {
+      "bytes": 12026631,
+      "mtime_ns": 1796604907585471760
+    },
+    "train/videos/observation.images.video0/chunk-000/file-093.mp4": {
+      "bytes": 12021524,
+      "mtime_ns": 1796604908530491757
+    },
+    "train/videos/observation.images.video0/chunk-000/file-094.mp4": {
+      "bytes": 12021116,
+      "mtime_ns": 1796604911498554586
+    },
+    "train/videos/observation.images.video0/chunk-000/file-095.mp4": {
+      "bytes": 12022957,
+      "mtime_ns": 1796604912114567629
+    },
+    "train/videos/observation.images.video0/chunk-000/file-096.mp4": {
+      "bytes": 12022118,
+      "mtime_ns": 1796604912623578409
+    },
+    "train/videos/observation.images.video0/chunk-000/file-097.mp4": {
+      "bytes": 12018643,
+      "mtime_ns": 1796604913113588786
+    },
+    "train/videos/observation.images.video1/chunk-000/file-000.mp4": {
+      "bytes": 11097249,
+      "mtime_ns": 1796604854464353057
+    },
+    "train/videos/observation.images.video1/chunk-000/file-001.mp4": {
+      "bytes": 11103204,
+      "mtime_ns": 1796604854906362320
+    },
+    "train/videos/observation.images.video1/chunk-000/file-002.mp4": {
+      "bytes": 11098388,
+      "mtime_ns": 1796604855333371270
+    },
+    "train/videos/observation.images.video1/chunk-000/file-003.mp4": {
+      "bytes": 11103532,
+      "mtime_ns": 1796604855773380493
+    },
+    "train/videos/observation.images.video1/chunk-000/file-004.mp4": {
+      "bytes": 11099343,
+      "mtime_ns": 1796604856266390828
+    },
+    "train/videos/observation.images.video1/chunk-000/file-005.mp4": {
+      "bytes": 11100598,
+      "mtime_ns": 1796604856724400429
+    },
+    "train/videos/observation.images.video1/chunk-000/file-006.mp4": {
+      "bytes": 11099804,
+      "mtime_ns": 1796604857146409277
+    },
+    "train/videos/observation.images.video1/chunk-000/file-007.mp4": {
+      "bytes": 11102654,
+      "mtime_ns": 1796604857566418084
+    },
+    "train/videos/observation.images.video1/chunk-000/file-008.mp4": {
+      "bytes": 11100102,
+      "mtime_ns": 1796604857983426828
+    },
+    "train/videos/observation.images.video1/chunk-000/file-009.mp4": {
+      "bytes": 11097892,
+      "mtime_ns": 1796604858396435490
+    },
+    "train/videos/observation.images.video1/chunk-000/file-010.mp4": {
+      "bytes": 11099026,
+      "mtime_ns": 1796604858783443606
+    },
+    "train/videos/observation.images.video1/chunk-000/file-011.mp4": {
+      "bytes": 11102043,
+      "mtime_ns": 1796604859202452394
+    },
+    "train/videos/observation.images.video1/chunk-000/file-012.mp4": {
+      "bytes": 11102405,
+      "mtime_ns": 1796604859625461268
+    },
+    "train/videos/observation.images.video1/chunk-000/file-013.mp4": {
+      "bytes": 11102864,
+      "mtime_ns": 1796604860064470477
+    },
+    "train/videos/observation.images.video1/chunk-000/file-014.mp4": {
+      "bytes": 11102671,
+      "mtime_ns": 1796604860460478785
+    },
+    "train/videos/observation.images.video1/chunk-000/file-015.mp4": {
+      "bytes": 11096530,
+      "mtime_ns": 1796604860932488688
+    },
+    "train/videos/observation.images.video1/chunk-000/file-016.mp4": {
+      "bytes": 11100126,
+      "mtime_ns": 1796604861417498865
+    },
+    "train/videos/observation.images.video1/chunk-000/file-017.mp4": {
+      "bytes": 11097520,
+      "mtime_ns": 1796604861947509987
+    },
+    "train/videos/observation.images.video1/chunk-000/file-018.mp4": {
+      "bytes": 11102652,
+      "mtime_ns": 1796604862608523860
+    },
+    "train/videos/observation.images.video1/chunk-000/file-019.mp4": {
+      "bytes": 11102972,
+      "mtime_ns": 1796604863141535048
+    },
+    "train/videos/observation.images.video1/chunk-000/file-020.mp4": {
+      "bytes": 11105741,
+      "mtime_ns": 1796604863795548777
+    },
+    "train/videos/observation.images.video1/chunk-000/file-021.mp4": {
+      "bytes": 11101334,
+      "mtime_ns": 1796604864305559484
+    },
+    "train/videos/observation.images.video1/chunk-000/file-022.mp4": {
+      "bytes": 11103544,
+      "mtime_ns": 1796604864820570297
+    },
+    "train/videos/observation.images.video1/chunk-000/file-023.mp4": {
+      "bytes": 11098767,
+      "mtime_ns": 1796604865323580860
+    },
+    "train/videos/observation.images.video1/chunk-000/file-024.mp4": {
+      "bytes": 11097939,
+      "mtime_ns": 1796604865782590499
+    },
+    "train/videos/observation.images.video1/chunk-000/file-025.mp4": {
+      "bytes": 11106747,
+      "mtime_ns": 1796604866248600287
+    },
+    "train/videos/observation.images.video1/chunk-000/file-026.mp4": {
+      "bytes": 11099746,
+      "mtime_ns": 1796604866822612343
+    },
+    "train/videos/observation.images.video1/chunk-000/file-027.mp4": {
+      "bytes": 11095417,
+      "mtime_ns": 1796604867290622174
+    },
+    "train/videos/observation.images.video1/chunk-000/file-028.mp4": {
+      "bytes": 11101217,
+      "mtime_ns": 1796604867750631838
+    },
+    "train/videos/observation.images.video1/chunk-000/file-029.mp4": {
+      "bytes": 11106563,
+      "mtime_ns": 1796604868214641587
+    },
+    "train/videos/observation.images.video1/chunk-000/file-030.mp4": {
+      "bytes": 11465504,
+      "mtime_ns": 1796604868682651421
+    },
+    "train/videos/observation.images.video1/chunk-000/file-031.mp4": {
+      "bytes": 11101844,
+      "mtime_ns": 1796604869177661822
+    },
+    "train/videos/observation.images.video1/chunk-000/file-032.mp4": {
+      "bytes": 11099548,
+      "mtime_ns": 1796604869612670964
+    },
+    "train/videos/observation.images.video1/chunk-000/file-033.mp4": {
+      "bytes": 11101072,
+      "mtime_ns": 1796604870058680338
+    },
+    "train/videos/observation.images.video1/chunk-000/file-034.mp4": {
+      "bytes": 11108547,
+      "mtime_ns": 1796604870530690259
+    },
+    "train/videos/observation.images.video1/chunk-000/file-035.mp4": {
+      "bytes": 11101225,
+      "mtime_ns": 1796604871057701337
+    },
+    "train/videos/observation.images.video1/chunk-000/file-036.mp4": {
+      "bytes": 11094968,
+      "mtime_ns": 1796604871698714814
+    },
+    "train/videos/observation.images.video1/chunk-000/file-037.mp4": {
+      "bytes": 11100810,
+      "mtime_ns": 1796604872457730773
+    },
+    "train/videos/observation.images.video1/chunk-000/file-038.mp4": {
+      "bytes": 11101461,
+      "mtime_ns": 1796604873008742359
+    },
+    "train/videos/observation.images.video1/chunk-000/file-039.mp4": {
+      "bytes": 11102153,
+      "mtime_ns": 1796604873647755798
+    },
+    "train/videos/observation.images.video1/chunk-000/file-040.mp4": {
+      "bytes": 11098755,
+      "mtime_ns": 1796604874271768923
+    },
+    "train/videos/observation.images.video1/chunk-000/file-041.mp4": {
+      "bytes": 11099069,
+      "mtime_ns": 1796604874773779483
+    },
+    "train/videos/observation.images.video1/chunk-000/file-042.mp4": {
+      "bytes": 11102529,
+      "mtime_ns": 1796604875371792064
+    },
+    "train/videos/observation.images.video1/chunk-000/file-043.mp4": {
+      "bytes": 11103390,
+      "mtime_ns": 1796604875893803046
+    },
+    "train/videos/observation.images.video1/chunk-000/file-044.mp4": {
+      "bytes": 11101452,
+      "mtime_ns": 1796604876407813862
+    },
+    "train/videos/observation.images.video1/chunk-000/file-045.mp4": {
+      "bytes": 11104183,
+      "mtime_ns": 1796604876984826005
+    },
+    "train/videos/observation.images.video1/chunk-000/file-046.mp4": {
+      "bytes": 11099714,
+      "mtime_ns": 1796604877603839033
+    },
+    "train/videos/observation.images.video1/chunk-000/file-047.mp4": {
+      "bytes": 11100861,
+      "mtime_ns": 1796604878061848672
+    },
+    "train/videos/observation.images.video1/chunk-000/file-048.mp4": {
+      "bytes": 11099696,
+      "mtime_ns": 1796604878529858524
+    },
+    "train/videos/observation.images.video1/chunk-000/file-049.mp4": {
+      "bytes": 11099717,
+      "mtime_ns": 1796604878959867576
+    },
+    "train/videos/observation.images.video1/chunk-000/file-050.mp4": {
+      "bytes": 11102326,
+      "mtime_ns": 1796604879456878041
+    },
+    "train/videos/observation.images.video1/chunk-000/file-051.mp4": {
+      "bytes": 11097998,
+      "mtime_ns": 1796604879889887157
+    },
+    "train/videos/observation.images.video1/chunk-000/file-052.mp4": {
+      "bytes": 11097041,
+      "mtime_ns": 1796604880321896254
+    },
+    "train/videos/observation.images.video1/chunk-000/file-053.mp4": {
+      "bytes": 11104775,
+      "mtime_ns": 1796604880830906973
+    },
+    "train/videos/observation.images.video1/chunk-000/file-054.mp4": {
+      "bytes": 11102782,
+      "mtime_ns": 1796604881331917525
+    },
+    "train/videos/observation.images.video1/chunk-000/file-055.mp4": {
+      "bytes": 11098884,
+      "mtime_ns": 1796604881822927867
+    },
+    "train/videos/observation.images.video1/chunk-000/file-056.mp4": {
+      "bytes": 11102735,
+      "mtime_ns": 1796604882333938631
+    },
+    "train/videos/observation.images.video1/chunk-000/file-057.mp4": {
+      "bytes": 11101081,
+      "mtime_ns": 1796604882813948743
+    },
+    "train/videos/observation.images.video1/chunk-000/file-058.mp4": {
+      "bytes": 11104935,
+      "mtime_ns": 1796604883286958709
+    },
+    "train/videos/observation.images.video1/chunk-000/file-059.mp4": {
+      "bytes": 11100907,
+      "mtime_ns": 1796604883754968569
+    },
+    "train/videos/observation.images.video1/chunk-000/file-060.mp4": {
+      "bytes": 11099707,
+      "mtime_ns": 1796604884235978705
+    },
+    "train/videos/observation.images.video1/chunk-000/file-061.mp4": {
+      "bytes": 11103868,
+      "mtime_ns": 1796604884858991834
+    },
+    "train/videos/observation.images.video1/chunk-000/file-062.mp4": {
+      "bytes": 11102657,
+      "mtime_ns": 1796604885350002183
+    },
+    "train/videos/observation.images.video1/chunk-000/file-063.mp4": {
+      "bytes": 11101264,
+      "mtime_ns": 1796604885774011120
+    },
+    "train/videos/observation.images.video1/chunk-000/file-064.mp4": {
+      "bytes": 11108298,
+      "mtime_ns": 1796604886326022756
+    },
+    "train/videos/observation.images.video1/chunk-000/file-065.mp4": {
+      "bytes": 11095783,
+      "mtime_ns": 1796604886820033171
+    },
+    "train/videos/observation.images.video1/chunk-000/file-066.mp4": {
+      "bytes": 11096303,
+      "mtime_ns": 1796604887394045273
+    },
+    "train/videos/observation.images.video1/chunk-000/file-067.mp4": {
+      "bytes": 11099955,
+      "mtime_ns": 1796604887901055963
+    },
+    "train/videos/observation.images.video1/chunk-000/file-068.mp4": {
+      "bytes": 11100518,
+      "mtime_ns": 1796604888401066507
+    },
+    "train/videos/observation.images.video1/chunk-000/file-069.mp4": {
+      "bytes": 11100754,
+      "mtime_ns": 1796604888944077959
+    },
+    "train/videos/observation.images.video1/chunk-000/file-070.mp4": {
+      "bytes": 11104374,
+      "mtime_ns": 1796604889457088779
+    },
+    "train/videos/observation.images.video1/chunk-000/file-071.mp4": {
+      "bytes": 11098533,
+      "mtime_ns": 1796604890027100802
+    },
+    "train/videos/observation.images.video1/chunk-000/file-072.mp4": {
+      "bytes": 11100559,
+      "mtime_ns": 1796604892042143316
+    },
+    "train/videos/observation.images.video1/chunk-000/file-073.mp4": {
+      "bytes": 11098557,
+      "mtime_ns": 1796604894653198428
+    },
+    "train/videos/observation.images.video1/chunk-000/file-074.mp4": {
+      "bytes": 11102508,
+      "mtime_ns": 1796604895207210124
+    },
+    "train/videos/observation.images.video1/chunk-000/file-075.mp4": {
+      "bytes": 11100180,
+      "mtime_ns": 1796604895705220640
+    },
+    "train/videos/observation.images.video1/chunk-000/file-076.mp4": {
+      "bytes": 11095168,
+      "mtime_ns": 1796604896177230607
+    },
+    "train/videos/observation.images.video1/chunk-000/file-077.mp4": {
+      "bytes": 11101333,
+      "mtime_ns": 1796604896670241019
+    },
+    "train/videos/observation.images.video1/chunk-000/file-078.mp4": {
+      "bytes": 11102291,
+      "mtime_ns": 1796604897126250650
+    },
+    "train/videos/observation.images.video1/chunk-000/file-079.mp4": {
+      "bytes": 11100616,
+      "mtime_ns": 1796604897582260281
+    },
+    "train/videos/observation.images.video1/chunk-000/file-080.mp4": {
+      "bytes": 11099515,
+      "mtime_ns": 1796604898460278829
+    },
+    "train/videos/observation.images.video1/chunk-000/file-081.mp4": {
+      "bytes": 11099118,
+      "mtime_ns": 1796604899053291357
+    },
+    "train/videos/observation.images.video1/chunk-000/file-082.mp4": {
+      "bytes": 11101605,
+      "mtime_ns": 1796604900357318912
+    },
+    "train/videos/observation.images.video1/chunk-000/file-083.mp4": {
+      "bytes": 11102967,
+      "mtime_ns": 1796604902975374252
+    },
+    "train/videos/observation.images.video1/chunk-000/file-084.mp4": {
+      "bytes": 11102021,
+      "mtime_ns": 1796604903443384147
+    },
+    "train/videos/observation.images.video1/chunk-000/file-085.mp4": {
+      "bytes": 11101106,
+      "mtime_ns": 1796604903945394762
+    },
+    "train/videos/observation.images.video1/chunk-000/file-086.mp4": {
+      "bytes": 11103664,
+      "mtime_ns": 1796604904456405569
+    },
+    "train/videos/observation.images.video1/chunk-000/file-087.mp4": {
+      "bytes": 11099728,
+      "mtime_ns": 1796604904972416481
+    },
+    "train/videos/observation.images.video1/chunk-000/file-088.mp4": {
+      "bytes": 11099661,
+      "mtime_ns": 1796604905433426232
+    },
+    "train/videos/observation.images.video1/chunk-000/file-089.mp4": {
+      "bytes": 11101430,
+      "mtime_ns": 1796604905959437358
+    },
+    "train/videos/observation.images.video1/chunk-000/file-090.mp4": {
+      "bytes": 11098747,
+      "mtime_ns": 1796604906486448507
+    },
+    "train/videos/observation.images.video1/chunk-000/file-091.mp4": {
+      "bytes": 11103897,
+      "mtime_ns": 1796604907152462598
+    },
+    "train/videos/observation.images.video1/chunk-000/file-092.mp4": {
+      "bytes": 11104690,
+      "mtime_ns": 1796604907634472796
+    },
+    "train/videos/observation.images.video1/chunk-000/file-093.mp4": {
+      "bytes": 11108171,
+      "mtime_ns": 1796604908918499969
+    },
+    "train/videos/observation.images.video1/chunk-000/file-094.mp4": {
+      "bytes": 11103624,
+      "mtime_ns": 1796604911548555645
+    },
+    "train/videos/observation.images.video1/chunk-000/file-095.mp4": {
+      "bytes": 11099620,
+      "mtime_ns": 1796604912161568625
+    },
+    "train/videos/observation.images.video1/chunk-000/file-096.mp4": {
+      "bytes": 11099539,
+      "mtime_ns": 1796604912671579425
+    },
+    "train/videos/observation.images.video1/chunk-000/file-097.mp4": {
+      "bytes": 11096455,
+      "mtime_ns": 1796604913154589655
+    },
+    "train/videos/observation.images.video2/chunk-000/file-000.mp4": {
+      "bytes": 24217533,
+      "mtime_ns": 1796604854536354566
+    },
+    "train/videos/observation.images.video2/chunk-000/file-001.mp4": {
+      "bytes": 24223181,
+      "mtime_ns": 1796604854975363766
+    },
+    "train/videos/observation.images.video2/chunk-000/file-002.mp4": {
+      "bytes": 24292039,
+      "mtime_ns": 1796604855401372695
+    },
+    "train/videos/observation.images.video2/chunk-000/file-003.mp4": {
+      "bytes": 24203367,
+      "mtime_ns": 1796604855902383197
+    },
+    "train/videos/observation.images.video2/chunk-000/file-004.mp4": {
+      "bytes": 24248961,
+      "mtime_ns": 1796604856335392274
+    },
+    "train/videos/observation.images.video2/chunk-000/file-005.mp4": {
+      "bytes": 24237409,
+      "mtime_ns": 1796604856793401876
+    },
+    "train/videos/observation.images.video2/chunk-000/file-006.mp4": {
+      "bytes": 24215864,
+      "mtime_ns": 1796604857215410724
+    },
+    "train/videos/observation.images.video2/chunk-000/file-007.mp4": {
+      "bytes": 24239915,
+      "mtime_ns": 1796604857633419489
+    },
+    "train/videos/observation.images.video2/chunk-000/file-008.mp4": {
+      "bytes": 24276542,
+      "mtime_ns": 1796604858056428359
+    },
+    "train/videos/observation.images.video2/chunk-000/file-009.mp4": {
+      "bytes": 24233599,
+      "mtime_ns": 1796604858464436916
+    },
+    "train/videos/observation.images.video2/chunk-000/file-010.mp4": {
+      "bytes": 24237819,
+      "mtime_ns": 1796604858851445032
+    },
+    "train/videos/observation.images.video2/chunk-000/file-011.mp4": {
+      "bytes": 24159886,
+      "mtime_ns": 1796604859276453947
+    },
+    "train/videos/observation.images.video2/chunk-000/file-012.mp4": {
+      "bytes": 24250574,
+      "mtime_ns": 1796604859696462757
+    },
+    "train/videos/observation.images.video2/chunk-000/file-013.mp4": {
+      "bytes": 24244426,
+      "mtime_ns": 1796604860144472155
+    },
+    "train/videos/observation.images.video2/chunk-000/file-014.mp4": {
+      "bytes": 24181827,
+      "mtime_ns": 1796604860528480212
+    },
+    "train/videos/observation.images.video2/chunk-000/file-015.mp4": {
+      "bytes": 24243584,
+      "mtime_ns": 1796604861006490240
+    },
+    "train/videos/observation.images.video2/chunk-000/file-016.mp4": {
+      "bytes": 24248801,
+      "mtime_ns": 1796604861493500460
+    },
+    "train/videos/observation.images.video2/chunk-000/file-017.mp4": {
+      "bytes": 24165399,
+      "mtime_ns": 1796604862059512338
+    },
+    "train/videos/observation.images.video2/chunk-000/file-018.mp4": {
+      "bytes": 24169320,
+      "mtime_ns": 1796604862695525686
+    },
+    "train/videos/observation.images.video2/chunk-000/file-019.mp4": {
+      "bytes": 24249653,
+      "mtime_ns": 1796604863226536832
+    },
+    "train/videos/observation.images.video2/chunk-000/file-020.mp4": {
+      "bytes": 24181887,
+      "mtime_ns": 1796604863875550456
+    },
+    "train/videos/observation.images.video2/chunk-000/file-021.mp4": {
+      "bytes": 24252364,
+      "mtime_ns": 1796604864380561059
+    },
+    "train/videos/observation.images.video2/chunk-000/file-022.mp4": {
+      "bytes": 24218083,
+      "mtime_ns": 1796604864902572019
+    },
+    "train/videos/observation.images.video2/chunk-000/file-023.mp4": {
+      "bytes": 24249550,
+      "mtime_ns": 1796604865396582393
+    },
+    "train/videos/observation.images.video2/chunk-000/file-024.mp4": {
+      "bytes": 24217163,
+      "mtime_ns": 1796604865859592116
+    },
+    "train/videos/observation.images.video2/chunk-000/file-025.mp4": {
+      "bytes": 24209725,
+      "mtime_ns": 1796604866316601715
+    },
+    "train/videos/observation.images.video2/chunk-000/file-026.mp4": {
+      "bytes": 24193378,
+      "mtime_ns": 1796604866892613814
+    },
+    "train/videos/observation.images.video2/chunk-000/file-027.mp4": {
+      "bytes": 24235360,
+      "mtime_ns": 1796604867363623708
+    },
+    "train/videos/observation.images.video2/chunk-000/file-028.mp4": {
+      "bytes": 24214968,
+      "mtime_ns": 1796604867819633288
+    },
+    "train/videos/observation.images.video2/chunk-000/file-029.mp4": {
+      "bytes": 24221425,
+      "mtime_ns": 1796604868287643121
+    },
+    "train/videos/observation.images.video2/chunk-000/file-030.mp4": {
+      "bytes": 27369071,
+      "mtime_ns": 1796604868768653228
+    },
+    "train/videos/observation.images.video2/chunk-000/file-031.mp4": {
+      "bytes": 24215967,
+      "mtime_ns": 1796604869255663462
+    },
+    "train/videos/observation.images.video2/chunk-000/file-032.mp4": {
+      "bytes": 24276908,
+      "mtime_ns": 1796604869683672457
+    },
+    "train/videos/observation.images.video2/chunk-000/file-033.mp4": {
+      "bytes": 24201591,
+      "mtime_ns": 1796604870131681872
+    },
+    "train/videos/observation.images.video2/chunk-000/file-034.mp4": {
+      "bytes": 24242404,
+      "mtime_ns": 1796604870631692382
+    },
+    "train/videos/observation.images.video2/chunk-000/file-035.mp4": {
+      "bytes": 24257619,
+      "mtime_ns": 1796604871136702998
+    },
+    "train/videos/observation.images.video2/chunk-000/file-036.mp4": {
+      "bytes": 24190285,
+      "mtime_ns": 1796604871799716937
+    },
+    "train/videos/observation.images.video2/chunk-000/file-037.mp4": {
+      "bytes": 24240808,
+      "mtime_ns": 1796604872537732455
+    },
+    "train/videos/observation.images.video2/chunk-000/file-038.mp4": {
+      "bytes": 24127864,
+      "mtime_ns": 1796604873087744021
+    },
+    "train/videos/observation.images.video2/chunk-000/file-039.mp4": {
+      "bytes": 24210602,
+      "mtime_ns": 1796604873729757523
+    },
+    "train/videos/observation.images.video2/chunk-000/file-040.mp4": {
+      "bytes": 24121193,
+      "mtime_ns": 1796604874359770775
+    },
+    "train/videos/observation.images.video2/chunk-000/file-041.mp4": {
+      "bytes": 24192794,
+      "mtime_ns": 1796604874871781545
+    },
+    "train/videos/observation.images.video2/chunk-000/file-042.mp4": {
+      "bytes": 24245576,
+      "mtime_ns": 1796604875494794652
+    },
+    "train/videos/observation.images.video2/chunk-000/file-043.mp4": {
+      "bytes": 24196090,
+      "mtime_ns": 1796604875970804667
+    },
+    "train/videos/observation.images.video2/chunk-000/file-044.mp4": {
+      "bytes": 24220844,
+      "mtime_ns": 1796604876479815378
+    },
+    "train/videos/observation.images.video2/chunk-000/file-045.mp4": {
+      "bytes": 24188402,
+      "mtime_ns": 1796604877072827857
+    },
+    "train/videos/observation.images.video2/chunk-000/file-046.mp4": {
+      "bytes": 24253685,
+      "mtime_ns": 1796604877677840590
+    },
+    "train/videos/observation.images.video2/chunk-000/file-047.mp4": {
+      "bytes": 24186065,
+      "mtime_ns": 1796604878138850293
+    },
+    "train/videos/observation.images.video2/chunk-000/file-048.mp4": {
+      "bytes": 24256305,
+      "mtime_ns": 1796604878606860145
+    },
+    "train/videos/observation.images.video2/chunk-000/file-049.mp4": {
+      "bytes": 24238146,
+      "mtime_ns": 1796604879052869534
+    },
+    "train/videos/observation.images.video2/chunk-000/file-050.mp4": {
+      "bytes": 24229771,
+      "mtime_ns": 1796604879534879683
+    },
+    "train/videos/observation.images.video2/chunk-000/file-051.mp4": {
+      "bytes": 24263684,
+      "mtime_ns": 1796604879957888589
+    },
+    "train/videos/observation.images.video2/chunk-000/file-052.mp4": {
+      "bytes": 24193211,
+      "mtime_ns": 1796604880396897834
+    },
+    "train/videos/observation.images.video2/chunk-000/file-053.mp4": {
+      "bytes": 24205535,
+      "mtime_ns": 1796604880907908595
+    },
+    "train/videos/observation.images.video2/chunk-000/file-054.mp4": {
+      "bytes": 24270051,
+      "mtime_ns": 1796604881409919168
+    },
+    "train/videos/observation.images.video2/chunk-000/file-055.mp4": {
+      "bytes": 24227020,
+      "mtime_ns": 1796604881905929615
+    },
+    "train/videos/observation.images.video2/chunk-000/file-056.mp4": {
+      "bytes": 24179295,
+      "mtime_ns": 1796604882409940232
+    },
+    "train/videos/observation.images.video2/chunk-000/file-057.mp4": {
+      "bytes": 24175254,
+      "mtime_ns": 1796604882887950302
+    },
+    "train/videos/observation.images.video2/chunk-000/file-058.mp4": {
+      "bytes": 24190679,
+      "mtime_ns": 1796604883363960331
+    },
+    "train/videos/observation.images.video2/chunk-000/file-059.mp4": {
+      "bytes": 24248921,
+      "mtime_ns": 1796604883839970360
+    },
+    "train/videos/observation.images.video2/chunk-000/file-060.mp4": {
+      "bytes": 24281799,
+      "mtime_ns": 1796604884315980391
+    },
+    "train/videos/observation.images.video2/chunk-000/file-061.mp4": {
+      "bytes": 24228992,
+      "mtime_ns": 1796604884932993394
+    },
+    "train/videos/observation.images.video2/chunk-000/file-062.mp4": {
+      "bytes": 24235012,
+      "mtime_ns": 1796604885421003680
+    },
+    "train/videos/observation.images.video2/chunk-000/file-063.mp4": {
+      "bytes": 24259820,
+      "mtime_ns": 1796604885840012511
+    },
+    "train/videos/observation.images.video2/chunk-000/file-064.mp4": {
+      "bytes": 24156980,
+      "mtime_ns": 1796604886421024759
+    },
+    "train/videos/observation.images.video2/chunk-000/file-065.mp4": {
+      "bytes": 24179802,
+      "mtime_ns": 1796604886892034688
+    },
+    "train/videos/observation.images.video2/chunk-000/file-066.mp4": {
+      "bytes": 24278864,
+      "mtime_ns": 1796604887471046896
+    },
+    "train/videos/observation.images.video2/chunk-000/file-067.mp4": {
+      "bytes": 24239258,
+      "mtime_ns": 1796604887969057397
+    },
+    "train/videos/observation.images.video2/chunk-000/file-068.mp4": {
+      "bytes": 24217264,
+      "mtime_ns": 1796604888479068152
+    },
+    "train/videos/observation.images.video2/chunk-000/file-069.mp4": {
+      "bytes": 24207997,
+      "mtime_ns": 1796604889048080152
+    },
+    "train/videos/observation.images.video2/chunk-000/file-070.mp4": {
+      "bytes": 24263192,
+      "mtime_ns": 1796604889557090889
+    },
+    "train/videos/observation.images.video2/chunk-000/file-071.mp4": {
+      "bytes": 24182724,
+      "mtime_ns": 1796604890124102849
+    },
+    "train/videos/observation.images.video2/chunk-000/file-072.mp4": {
+      "bytes": 24189067,
+      "mtime_ns": 1796604892810159524
+    },
+    "train/videos/observation.images.video2/chunk-000/file-073.mp4": {
+      "bytes": 24258326,
+      "mtime_ns": 1796604894729200032
+    },
+    "train/videos/observation.images.video2/chunk-000/file-074.mp4": {
+      "bytes": 24163828,
+      "mtime_ns": 1796604895284211750
+    },
+    "train/videos/observation.images.video2/chunk-000/file-075.mp4": {
+      "bytes": 24165993,
+      "mtime_ns": 1796604895802222688
+    },
+    "train/videos/observation.images.video2/chunk-000/file-076.mp4": {
+      "bytes": 24217933,
+      "mtime_ns": 1796604896246232064
+    },
+    "train/videos/observation.images.video2/chunk-000/file-077.mp4": {
+      "bytes": 24165235,
+      "mtime_ns": 1796604896751242729
+    },
+    "train/videos/observation.images.video2/chunk-000/file-078.mp4": {
+      "bytes": 24258210,
+      "mtime_ns": 1796604897204252297
+    },
+    "train/videos/observation.images.video2/chunk-000/file-079.mp4": {
+      "bytes": 24271674,
+      "mtime_ns": 1796604897660261929
+    },
+    "train/videos/observation.images.video2/chunk-000/file-080.mp4": {
+      "bytes": 24226764,
+      "mtime_ns": 1796604898539280498
+    },
+    "train/videos/observation.images.video2/chunk-000/file-081.mp4": {
+      "bytes": 24238434,
+      "mtime_ns": 1796604899141293217
+    },
+    "train/videos/observation.images.video2/chunk-000/file-082.mp4": {
+      "bytes": 24195216,
+      "mtime_ns": 1796604901125335144
+    },
+    "train/videos/observation.images.video2/chunk-000/file-083.mp4": {
+      "bytes": 24217027,
+      "mtime_ns": 1796604903051375858
+    },
+    "train/videos/observation.images.video2/chunk-000/file-084.mp4": {
+      "bytes": 24232661,
+      "mtime_ns": 1796604903526385902
+    },
+    "train/videos/observation.images.video2/chunk-000/file-085.mp4": {
+      "bytes": 24253778,
+      "mtime_ns": 1796604904030396559
+    },
+    "train/videos/observation.images.video2/chunk-000/file-086.mp4": {
+      "bytes": 24220062,
+      "mtime_ns": 1796604904530407134
+    },
+    "train/videos/observation.images.video2/chunk-000/file-087.mp4": {
+      "bytes": 24172706,
+      "mtime_ns": 1796604905051418152
+    },
+    "train/videos/observation.images.video2/chunk-000/file-088.mp4": {
+      "bytes": 24174122,
+      "mtime_ns": 1796604905527428221
+    },
+    "train/videos/observation.images.video2/chunk-000/file-089.mp4": {
+      "bytes": 24207347,
+      "mtime_ns": 1796604906052439326
+    },
+    "train/videos/observation.images.video2/chunk-000/file-090.mp4": {
+      "bytes": 24221595,
+      "mtime_ns": 1796604906623451406
+    },
+    "train/videos/observation.images.video2/chunk-000/file-091.mp4": {
+      "bytes": 24221106,
+      "mtime_ns": 1796604907231464269
+    },
+    "train/videos/observation.images.video2/chunk-000/file-092.mp4": {
+      "bytes": 24188002,
+      "mtime_ns": 1796604907727474764
+    },
+    "train/videos/observation.images.video2/chunk-000/file-093.mp4": {
+      "bytes": 24212425,
+      "mtime_ns": 1796604909626514955
+    },
+    "train/videos/observation.images.video2/chunk-000/file-094.mp4": {
+      "bytes": 24201788,
+      "mtime_ns": 1796604911641557614
+    },
+    "train/videos/observation.images.video2/chunk-000/file-095.mp4": {
+      "bytes": 24206565,
+      "mtime_ns": 1796604912243570361
+    },
+    "train/videos/observation.images.video2/chunk-000/file-096.mp4": {
+      "bytes": 24184263,
+      "mtime_ns": 1796604912747581035
+    },
+    "train/videos/observation.images.video2/chunk-000/file-097.mp4": {
+      "bytes": 24197464,
+      "mtime_ns": 1796604913239591455
+    },
+    "train/videos/observation.images.video3/chunk-000/file-000.mp4": {
+      "bytes": 25549663,
+      "mtime_ns": 1796604854617356264
+    },
+    "train/videos/observation.images.video3/chunk-000/file-001.mp4": {
+      "bytes": 25558483,
+      "mtime_ns": 1796604855053365401
+    },
+    "train/videos/observation.images.video3/chunk-000/file-002.mp4": {
+      "bytes": 25550530,
+      "mtime_ns": 1796604855470374142
+    },
+    "train/videos/observation.images.video3/chunk-000/file-003.mp4": {
+      "bytes": 25508944,
+      "mtime_ns": 1796604855973384685
+    },
+    "train/videos/observation.images.video3/chunk-000/file-004.mp4": {
+      "bytes": 25516708,
+      "mtime_ns": 1796604856413393909
+    },
+    "train/videos/observation.images.video3/chunk-000/file-005.mp4": {
+      "bytes": 25561623,
+      "mtime_ns": 1796604856872403532
+    },
+    "train/videos/observation.images.video3/chunk-000/file-006.mp4": {
+      "bytes": 25490626,
+      "mtime_ns": 1796604857284412171
+    },
+    "train/videos/observation.images.video3/chunk-000/file-007.mp4": {
+      "bytes": 25554401,
+      "mtime_ns": 1796604857704420978
+    },
+    "train/videos/observation.images.video3/chunk-000/file-008.mp4": {
+      "bytes": 25492427,
+      "mtime_ns": 1796604858130429911
+    },
+    "train/videos/observation.images.video3/chunk-000/file-009.mp4": {
+      "bytes": 25472161,
+      "mtime_ns": 1796604858534438384
+    },
+    "train/videos/observation.images.video3/chunk-000/file-010.mp4": {
+      "bytes": 25526090,
+      "mtime_ns": 1796604858922446521
+    },
+    "train/videos/observation.images.video3/chunk-000/file-011.mp4": {
+      "bytes": 25516238,
+      "mtime_ns": 1796604859348455457
+    },
+    "train/videos/observation.images.video3/chunk-000/file-012.mp4": {
+      "bytes": 25545948,
+      "mtime_ns": 1796604859769464288
+    },
+    "train/videos/observation.images.video3/chunk-000/file-013.mp4": {
+      "bytes": 25538362,
+      "mtime_ns": 1796604860216473666
+    },
+    "train/videos/observation.images.video3/chunk-000/file-014.mp4": {
+      "bytes": 25549227,
+      "mtime_ns": 1796604860599481701
+    },
+    "train/videos/observation.images.video3/chunk-000/file-015.mp4": {
+      "bytes": 25534169,
+      "mtime_ns": 1796604861083491856
+    },
+    "train/videos/observation.images.video3/chunk-000/file-016.mp4": {
+      "bytes": 25514477,
+      "mtime_ns": 1796604861566501992
+    },
+    "train/videos/observation.images.video3/chunk-000/file-017.mp4": {
+      "bytes": 25554570,
+      "mtime_ns": 1796604862160514458
+    },
+    "train/videos/observation.images.video3/chunk-000/file-018.mp4": {
+      "bytes": 25504479,
+      "mtime_ns": 1796604862785527575
+    },
+    "train/videos/observation.images.video3/chunk-000/file-019.mp4": {
+      "bytes": 25579878,
+      "mtime_ns": 1796604863305538490
+    },
+    "train/videos/observation.images.video3/chunk-000/file-020.mp4": {
+      "bytes": 25483572,
+      "mtime_ns": 1796604863959552220
+    },
+    "train/videos/observation.images.video3/chunk-000/file-021.mp4": {
+      "bytes": 25510431,
+      "mtime_ns": 1796604864458562697
+    },
+    "train/videos/observation.images.video3/chunk-000/file-022.mp4": {
+      "bytes": 25502712,
+      "mtime_ns": 1796604864987573804
+    },
+    "train/videos/observation.images.video3/chunk-000/file-023.mp4": {
+      "bytes": 25504175,
+      "mtime_ns": 1796604865471583968
+    },
+    "train/videos/observation.images.video3/chunk-000/file-024.mp4": {
+      "bytes": 25532760,
+      "mtime_ns": 1796604865937593754
+    },
+    "train/videos/observation.images.video3/chunk-000/file-025.mp4": {
+      "bytes": 25499565,
+      "mtime_ns": 1796604866467604886
+    },
+    "train/videos/observation.images.video3/chunk-000/file-026.mp4": {
+      "bytes": 25490966,
+      "mtime_ns": 1796604866964615326
+    },
+    "train/videos/observation.images.video3/chunk-000/file-027.mp4": {
+      "bytes": 25536734,
+      "mtime_ns": 1796604867437625262
+    },
+    "train/videos/observation.images.video3/chunk-000/file-028.mp4": {
+      "bytes": 25451134,
+      "mtime_ns": 1796604867892634821
+    },
+    "train/videos/observation.images.video3/chunk-000/file-029.mp4": {
+      "bytes": 25534571,
+      "mtime_ns": 1796604868362644697
+    },
+    "train/videos/observation.images.video3/chunk-000/file-030.mp4": {
+      "bytes": 28461177,
+      "mtime_ns": 1796604868858655119
+    },
+    "train/videos/observation.images.video3/chunk-000/file-031.mp4": {
+      "bytes": 25569382,
+      "mtime_ns": 1796604869330665038
+    },
+    "train/videos/observation.images.video3/chunk-000/file-032.mp4": {
+      "bytes": 25557376,
+      "mtime_ns": 1796604869755673970
+    },
+    "train/videos/observation.images.video3/chunk-000/file-033.mp4": {
+      "bytes": 25525753,
+      "mtime_ns": 1796604870230683953
+    },
+    "train/videos/observation.images.video3/chunk-000/file-034.mp4": {
+      "bytes": 25576484,
+      "mtime_ns": 1796604870704693917
+    },
+    "train/videos/observation.images.video3/chunk-000/file-035.mp4": {
+      "bytes": 25495473,
+      "mtime_ns": 1796604871215704659
+    },
+    "train/videos/observation.images.video3/chunk-000/file-036.mp4": {
+      "bytes": 25531755,
+      "mtime_ns": 1796604871891718871
+    },
+    "train/videos/observation.images.video3/chunk-000/file-037.mp4": {
+      "bytes": 25516741,
+      "mtime_ns": 1796604872625734305
+    },
+    "train/videos/observation.images.video3/chunk-000/file-038.mp4": {
+      "bytes": 25474762,
+      "mtime_ns": 1796604873232747070
+    },
+    "train/videos/observation.images.video3/chunk-000/file-039.mp4": {
+      "bytes": 25524661,
+      "mtime_ns": 1796604873829759626
+    },
+    "train/videos/observation.images.video3/chunk-000/file-040.mp4": {
+      "bytes": 25550728,
+      "mtime_ns": 1796604874448772646
+    },
+    "train/videos/observation.images.video3/chunk-000/file-041.mp4": {
+      "bytes": 25417194,
+      "mtime_ns": 1796604874946783122
+    },
+    "train/videos/observation.images.video3/chunk-000/file-042.mp4": {
+      "bytes": 25535442,
+      "mtime_ns": 1796604875574796335
+    },
+    "train/videos/observation.images.video3/chunk-000/file-043.mp4": {
+      "bytes": 25494523,
+      "mtime_ns": 1796604876042806182
+    },
+    "train/videos/observation.images.video3/chunk-000/file-044.mp4": {
+      "bytes": 25589763,
+      "mtime_ns": 1796604876565817187
+    },
+    "train/videos/observation.images.video3/chunk-000/file-045.mp4": {
+      "bytes": 25554120,
+      "mtime_ns": 1796604877159829688
+    },
+    "train/videos/observation.images.video3/chunk-000/file-046.mp4": {
+      "bytes": 25547735,
+      "mtime_ns": 1796604877762842379
+    },
+    "train/videos/observation.images.video3/chunk-000/file-047.mp4": {
+      "bytes": 25514032,
+      "mtime_ns": 1796604878232852272
+    },
+    "train/videos/observation.images.video3/chunk-000/file-048.mp4": {
+      "bytes": 25521465,
+      "mtime_ns": 1796604878686861829
+    },
+    "train/videos/observation.images.video3/chunk-000/file-049.mp4": {
+      "bytes": 25547670,
+      "mtime_ns": 1796604879145871493
+    },
+    "train/videos/observation.images.video3/chunk-000/file-050.mp4": {
+      "bytes": 25523449,
+      "mtime_ns": 1796604879610881283
+    },
+    "train/videos/observation.images.video3/chunk-000/file-051.mp4": {
+      "bytes": 25513608,
+      "mtime_ns": 1796604880032890168
+    },
+    "train/videos/observation.images.video3/chunk-000/file-052.mp4": {
+      "bytes": 25474840,
+      "mtime_ns": 1796604880472899434
+    },
+    "train/videos/observation.images.video3/chunk-000/file-053.mp4": {
+      "bytes": 25498034,
+      "mtime_ns": 1796604880983910195
+    },
+    "train/videos/observation.images.video3/chunk-000/file-054.mp4": {
+      "bytes": 25534270,
+      "mtime_ns": 1796604881487920811
+    },
+    "train/videos/observation.images.video3/chunk-000/file-055.mp4": {
+      "bytes": 25486791,
+      "mtime_ns": 1796604881996931532
+    },
+    "train/videos/observation.images.video3/chunk-000/file-056.mp4": {
+      "bytes": 25496016,
+      "mtime_ns": 1796604882483941791
+    },
+    "train/videos/observation.images.video3/chunk-000/file-057.mp4": {
+      "bytes": 25562986,
+      "mtime_ns": 1796604882968952008
+    },
+    "train/videos/observation.images.video3/chunk-000/file-058.mp4": {
+      "bytes": 25485550,
+      "mtime_ns": 1796604883437961890
+    },
+    "train/videos/observation.images.video3/chunk-000/file-059.mp4": {
+      "bytes": 25518747,
+      "mtime_ns": 1796604883916971983
+    },
+    "train/videos/observation.images.video3/chunk-000/file-060.mp4": {
+      "bytes": 25513838,
+      "mtime_ns": 1796604884389981951
+    },
+    "train/videos/observation.images.video3/chunk-000/file-061.mp4": {
+      "bytes": 25536202,
+      "mtime_ns": 1796604885010995037
+    },
+    "train/videos/observation.images.video3/chunk-000/file-062.mp4": {
+      "bytes": 25561960,
+      "mtime_ns": 1796604885498005303
+    },
+    "train/videos/observation.images.video3/chunk-000/file-063.mp4": {
+      "bytes": 25517740,
+      "mtime_ns": 1796604885927014345
+    },
+    "train/videos/observation.images.video3/chunk-000/file-064.mp4": {
+      "bytes": 25542250,
+      "mtime_ns": 1796604886515026740
+    },
+    "train/videos/observation.images.video3/chunk-000/file-065.mp4": {
+      "bytes": 25529824,
+      "mtime_ns": 1796604886971036354
+    },
+    "train/videos/observation.images.video3/chunk-000/file-066.mp4": {
+      "bytes": 25526473,
+      "mtime_ns": 1796604887553048625
+    },
+    "train/videos/observation.images.video3/chunk-000/file-067.mp4": {
+      "bytes": 25516946,
+      "mtime_ns": 1796604888042058936
+    },
+    "train/videos/observation.images.video3/chunk-000/file-068.mp4": {
+      "bytes": 25540279,
+      "mtime_ns": 1796604888553069713
+    },
+    "train/videos/observation.images.video3/chunk-000/file-069.mp4": {
+      "bytes": 25588808,
+      "mtime_ns": 1796604889129081861
+    },
+    "train/videos/observation.images.video3/chunk-000/file-070.mp4": {
+      "bytes": 25539229,
+      "mtime_ns": 1796604889644092724
+    },
+    "train/videos/observation.images.video3/chunk-000/file-071.mp4": {
+      "bytes": 25473278,
+      "mtime_ns": 1796604890224104958
+    },
+    "train/videos/observation.images.video3/chunk-000/file-072.mp4": {
+      "bytes": 25518112,
+      "mtime_ns": 1796604893591176009
+    },
+    "train/videos/observation.images.video3/chunk-000/file-073.mp4": {
+      "bytes": 25504444,
+      "mtime_ns": 1796604894803201594
+    },
+    "train/videos/observation.images.video3/chunk-000/file-074.mp4": {
+      "bytes": 25527209,
+      "mtime_ns": 1796604895363213418
+    },
+    "train/videos/observation.images.video3/chunk-000/file-075.mp4": {
+      "bytes": 25522881,
+      "mtime_ns": 1796604895882224377
+    },
+    "train/videos/observation.images.video3/chunk-000/file-076.mp4": {
+      "bytes": 25474741,
+      "mtime_ns": 1796604896315233521
+    },
+    "train/videos/observation.images.video3/chunk-000/file-077.mp4": {
+      "bytes": 25522506,
+      "mtime_ns": 1796604896825244292
+    },
+    "train/videos/observation.images.video3/chunk-000/file-078.mp4": {
+      "bytes": 25512033,
+      "mtime_ns": 1796604897283253966
+    },
+    "train/videos/observation.images.video3/chunk-000/file-079.mp4": {
+      "bytes": 25544269,
+      "mtime_ns": 1796604897736263534
+    },
+    "train/videos/observation.images.video3/chunk-000/file-080.mp4": {
+      "bytes": 25502224,
+      "mtime_ns": 1796604898619282188
+    },
+    "train/videos/observation.images.video3/chunk-000/file-081.mp4": {
+      "bytes": 25493117,
+      "mtime_ns": 1796604899227295034
+    },
+    "train/videos/observation.images.video3/chunk-000/file-082.mp4": {
+      "bytes": 25569376,
+      "mtime_ns": 1796604901955352688
+    },
+    "train/videos/observation.images.video3/chunk-000/file-083.mp4": {
+      "bytes": 25518455,
+      "mtime_ns": 1796604903131377550
+    },
+    "train/videos/observation.images.video3/chunk-000/file-084.mp4": {
+      "bytes": 25513674,
+      "mtime_ns": 1796604903616387805
+    },
+    "train/videos/observation.images.video3/chunk-000/file-085.mp4": {
+      "bytes": 25540370,
+      "mtime_ns": 1796604904108398209
+    },
+    "train/videos/observation.images.video3/chunk-000/file-086.mp4": {
+      "bytes": 25559009,
+      "mtime_ns": 1796604904630409249
+    },
+    "train/videos/observation.images.video3/chunk-000/file-087.mp4": {
+      "bytes": 25518578,
+      "mtime_ns": 1796604905132419866
+    },
+    "train/videos/observation.images.video3/chunk-000/file-088.mp4": {
+      "bytes": 25463193,
+      "mtime_ns": 1796604905616430103
+    },
+    "train/videos/observation.images.video3/chunk-000/file-089.mp4": {
+      "bytes": 25500845,
+      "mtime_ns": 1796604906138441145
+    },
+    "train/videos/observation.images.video3/chunk-000/file-090.mp4": {
+      "bytes": 25505369,
+      "mtime_ns": 1796604906762454346
+    },
+    "train/videos/observation.images.video3/chunk-000/file-091.mp4": {
+      "bytes": 25591761,
+      "mtime_ns": 1796604907318466110
+    },
+    "train/videos/observation.images.video3/chunk-000/file-092.mp4": {
+      "bytes": 25528255,
+      "mtime_ns": 1796604907821476753
+    },
+    "train/videos/observation.images.video3/chunk-000/file-093.mp4": {
+      "bytes": 25553165,
+      "mtime_ns": 1796604910411531572
+    },
+    "train/videos/observation.images.video3/chunk-000/file-094.mp4": {
+      "bytes": 25556100,
+      "mtime_ns": 1796604911752559964
+    },
+    "train/videos/observation.images.video3/chunk-000/file-095.mp4": {
+      "bytes": 25530985,
+      "mtime_ns": 1796604912325572098
+    },
+    "train/videos/observation.images.video3/chunk-000/file-096.mp4": {
+      "bytes": 25544389,
+      "mtime_ns": 1796604912836582919
+    },
+    "train/videos/observation.images.video3/chunk-000/file-097.mp4": {
+      "bytes": 25495814,
+      "mtime_ns": 1796604913326593298
+    },
+    "train/videos/observation.images.video4/chunk-000/file-000.mp4": {
+      "bytes": 22924034,
+      "mtime_ns": 1796604854685357689
+    },
+    "train/videos/observation.images.video4/chunk-000/file-001.mp4": {
+      "bytes": 22968591,
+      "mtime_ns": 1796604855120366805
+    },
+    "train/videos/observation.images.video4/chunk-000/file-002.mp4": {
+      "bytes": 22954386,
+      "mtime_ns": 1796604855539375588
+    },
+    "train/videos/observation.images.video4/chunk-000/file-003.mp4": {
+      "bytes": 22886739,
+      "mtime_ns": 1796604856048386257
+    },
+    "train/videos/observation.images.video4/chunk-000/file-004.mp4": {
+      "bytes": 22930435,
+      "mtime_ns": 1796604856482395356
+    },
+    "train/videos/observation.images.video4/chunk-000/file-005.mp4": {
+      "bytes": 22934560,
+      "mtime_ns": 1796604856949405147
+    },
+    "train/videos/observation.images.video4/chunk-000/file-006.mp4": {
+      "bytes": 22906019,
+      "mtime_ns": 1796604857350413555
+    },
+    "train/videos/observation.images.video4/chunk-000/file-007.mp4": {
+      "bytes": 22954877,
+      "mtime_ns": 1796604857771422383
+    },
+    "train/videos/observation.images.video4/chunk-000/file-008.mp4": {
+      "bytes": 22920014,
+      "mtime_ns": 1796604858196431295
+    },
+    "train/videos/observation.images.video4/chunk-000/file-009.mp4": {
+      "bytes": 22931871,
+      "mtime_ns": 1796604858601439789
+    },
+    "train/videos/observation.images.video4/chunk-000/file-010.mp4": {
+      "bytes": 22925797,
+      "mtime_ns": 1796604858996448073
+    },
+    "train/videos/observation.images.video4/chunk-000/file-011.mp4": {
+      "bytes": 22931025,
+      "mtime_ns": 1796604859415456863
+    },
+    "train/videos/observation.images.video4/chunk-000/file-012.mp4": {
+      "bytes": 22907683,
+      "mtime_ns": 1796604859834465652
+    },
+    "train/videos/observation.images.video4/chunk-000/file-013.mp4": {
+      "bytes": 22892847,
+      "mtime_ns": 1796604860285475113
+    },
+    "train/videos/observation.images.video4/chunk-000/file-014.mp4": {
+      "bytes": 22895117,
+      "mtime_ns": 1796604860683483463
+    },
+    "train/videos/observation.images.video4/chunk-000/file-015.mp4": {
+      "bytes": 22898709,
+      "mtime_ns": 1796604861173493745
+    },
+    "train/videos/observation.images.video4/chunk-000/file-016.mp4": {
+      "bytes": 22909201,
+      "mtime_ns": 1796604861636503461
+    },
+    "train/videos/observation.images.video4/chunk-000/file-017.mp4": {
+      "bytes": 22893982,
+      "mtime_ns": 1796604862240516136
+    },
+    "train/videos/observation.images.video4/chunk-000/file-018.mp4": {
+      "bytes": 22897966,
+      "mtime_ns": 1796604862862529191
+    },
+    "train/videos/observation.images.video4/chunk-000/file-019.mp4": {
+      "bytes": 22961910,
+      "mtime_ns": 1796604863383540128
+    },
+    "train/videos/observation.images.video4/chunk-000/file-020.mp4": {
+      "bytes": 22900679,
+      "mtime_ns": 1796604864030553710
+    },
+    "train/videos/observation.images.video4/chunk-000/file-021.mp4": {
+      "bytes": 22919501,
+      "mtime_ns": 1796604864533564272
+    },
+    "train/videos/observation.images.video4/chunk-000/file-022.mp4": {
+      "bytes": 22921008,
+      "mtime_ns": 1796604865070575547
+    },
+    "train/videos/observation.images.video4/chunk-000/file-023.mp4": {
+      "bytes": 22897874,
+      "mtime_ns": 1796604865542585459
+    },
+    "train/videos/observation.images.video4/chunk-000/file-024.mp4": {
+      "bytes": 22941200,
+      "mtime_ns": 1796604866009595267
+    },
+    "train/videos/observation.images.video4/chunk-000/file-025.mp4": {
+      "bytes": 22938847,
+      "mtime_ns": 1796604866535606315
+    },
+    "train/videos/observation.images.video4/chunk-000/file-026.mp4": {
+      "bytes": 22896151,
+      "mtime_ns": 1796604867035616817
+    },
+    "train/videos/observation.images.video4/chunk-000/file-027.mp4": {
+      "bytes": 22970336,
+      "mtime_ns": 1796604867505626691
+    },
+    "train/videos/observation.images.video4/chunk-000/file-028.mp4": {
+      "bytes": 22918606,
+      "mtime_ns": 1796604867960636250
+    },
+    "train/videos/observation.images.video4/chunk-000/file-029.mp4": {
+      "bytes": 22924114,
+      "mtime_ns": 1796604868434646209
+    },
+    "train/videos/observation.images.video4/chunk-000/file-030.mp4": {
+      "bytes": 25505788,
+      "mtime_ns": 1796604868937656779
+    },
+    "train/videos/observation.images.video4/chunk-000/file-031.mp4": {
+      "bytes": 22948484,
+      "mtime_ns": 1796604869401666530
+    },
+    "train/videos/observation.images.video4/chunk-000/file-032.mp4": {
+      "bytes": 22947562,
+      "mtime_ns": 1796604869823675399
+    },
+    "train/videos/observation.images.video4/chunk-000/file-033.mp4": {
+      "bytes": 22939787,
+      "mtime_ns": 1796604870303685488
+    },
+    "train/videos/observation.images.video4/chunk-000/file-034.mp4": {
+      "bytes": 22950935,
+      "mtime_ns": 1796604870774695388
+    },
+    "train/videos/observation.images.video4/chunk-000/file-035.mp4": {
+      "bytes": 22945211,
+      "mtime_ns": 1796604871290706236
+    },
+    "train/videos/observation.images.video4/chunk-000/file-036.mp4": {
+      "bytes": 22939327,
+      "mtime_ns": 1796604871987720890
+    },
+    "train/videos/observation.images.video4/chunk-000/file-037.mp4": {
+      "bytes": 22918486,
+      "mtime_ns": 1796604872706736009
+    },
+    "train/videos/observation.images.video4/chunk-000/file-038.mp4": {
+      "bytes": 22906425,
+      "mtime_ns": 1796604873320748921
+    },
+    "train/videos/observation.images.video4/chunk-000/file-039.mp4": {
+      "bytes": 22972977,
+      "mtime_ns": 1796604873931761771
+    },
+    "train/videos/observation.images.video4/chunk-000/file-040.mp4": {
+      "bytes": 22938119,
+      "mtime_ns": 1796604874520774161
+    },
+    "train/videos/observation.images.video4/chunk-000/file-041.mp4": {
+      "bytes": 22873782,
+      "mtime_ns": 1796604875042785142
+    },
+    "train/videos/observation.images.video4/chunk-000/file-042.mp4": {
+      "bytes": 22943398,
+      "mtime_ns": 1796604875660798144
+    },
+    "train/videos/observation.images.video4/chunk-000/file-043.mp4": {
+      "bytes": 22901980,
+      "mtime_ns": 1796604876114807697
+    },
+    "train/videos/observation.images.video4/chunk-000/file-044.mp4": {
+      "bytes": 22924540,
+      "mtime_ns": 1796604876682819649
+    },
+    "train/videos/observation.images.video4/chunk-000/file-045.mp4": {
+      "bytes": 22989960,
+      "mtime_ns": 1796604877259831792
+    },
+    "train/videos/observation.images.video4/chunk-000/file-046.mp4": {
+      "bytes": 22929143,
+      "mtime_ns": 1796604877831843831
+    },
+    "train/videos/observation.images.video4/chunk-000/file-047.mp4": {
+      "bytes": 22936174,
+      "mtime_ns": 1796604878307853851
+    },
+    "train/videos/observation.images.video4/chunk-000/file-048.mp4": {
+      "bytes": 22937851,
+      "mtime_ns": 1796604878756863303
+    },
+    "train/videos/observation.images.video4/chunk-000/file-049.mp4": {
+      "bytes": 22921192,
+      "mtime_ns": 1796604879220873072
+    },
+    "train/videos/observation.images.video4/chunk-000/file-050.mp4": {
+      "bytes": 22927415,
+      "mtime_ns": 1796604879681882778
+    },
+    "train/videos/observation.images.video4/chunk-000/file-051.mp4": {
+      "bytes": 22956381,
+      "mtime_ns": 1796604880103891664
+    },
+    "train/videos/observation.images.video4/chunk-000/file-052.mp4": {
+      "bytes": 22912196,
+      "mtime_ns": 1796604880549901056
+    },
+    "train/videos/observation.images.video4/chunk-000/file-053.mp4": {
+      "bytes": 22916374,
+      "mtime_ns": 1796604881053911670
+    },
+    "train/videos/observation.images.video4/chunk-000/file-054.mp4": {
+      "bytes": 22956335,
+      "mtime_ns": 1796604881559922327
+    },
+    "train/videos/observation.images.video4/chunk-000/file-055.mp4": {
+      "bytes": 22924921,
+      "mtime_ns": 1796604882070933091
+    },
+    "train/videos/observation.images.video4/chunk-000/file-056.mp4": {
+      "bytes": 22928223,
+      "mtime_ns": 1796604882549943182
+    },
+    "train/videos/observation.images.video4/chunk-000/file-057.mp4": {
+      "bytes": 22919521,
+      "mtime_ns": 1796604883037953462
+    },
+    "train/videos/observation.images.video4/chunk-000/file-058.mp4": {
+      "bytes": 22947066,
+      "mtime_ns": 1796604883503963281
+    },
+    "train/videos/observation.images.video4/chunk-000/file-059.mp4": {
+      "bytes": 22941996,
+      "mtime_ns": 1796604883986973458
+    },
+    "train/videos/observation.images.video4/chunk-000/file-060.mp4": {
+      "bytes": 22961012,
+      "mtime_ns": 1796604884455983341
+    },
+    "train/videos/observation.images.video4/chunk-000/file-061.mp4": {
+      "bytes": 22922246,
+      "mtime_ns": 1796604885080996513
+    },
+    "train/videos/observation.images.video4/chunk-000/file-062.mp4": {
+      "bytes": 22919805,
+      "mtime_ns": 1796604885566006736
+    },
+    "train/videos/observation.images.video4/chunk-000/file-063.mp4": {
+      "bytes": 22937045,
+      "mtime_ns": 1796604886015016200
+    },
+    "train/videos/observation.images.video4/chunk-000/file-064.mp4": {
+      "bytes": 22904004,
+      "mtime_ns": 1796604886585028216
+    },
+    "train/videos/observation.images.video4/chunk-000/file-065.mp4": {
+      "bytes": 22937963,
+      "mtime_ns": 1796604887065038336
+    },
+    "train/videos/observation.images.video4/chunk-000/file-066.mp4": {
+      "bytes": 22932121,
+      "mtime_ns": 1796604887633050312
+    },
+    "train/videos/observation.images.video4/chunk-000/file-067.mp4": {
+      "bytes": 22950463,
+      "mtime_ns": 1796604888114060455
+    },
+    "train/videos/observation.images.video4/chunk-000/file-068.mp4": {
+      "bytes": 22913820,
+      "mtime_ns": 1796604888633071400
+    },
+    "train/videos/observation.images.video4/chunk-000/file-069.mp4": {
+      "bytes": 22967654,
+      "mtime_ns": 1796604889208083527
+    },
+    "train/videos/observation.images.video4/chunk-000/file-070.mp4": {
+      "bytes": 22961936,
+      "mtime_ns": 1796604889730094538
+    },
+    "train/videos/observation.images.video4/chunk-000/file-071.mp4": {
+      "bytes": 22909606,
+      "mtime_ns": 1796604890850118165
+    },
+    "train/videos/observation.images.video4/chunk-000/file-072.mp4": {
+      "bytes": 22906310,
+      "mtime_ns": 1796604894320191398
+    },
+    "train/videos/observation.images.video4/chunk-000/file-073.mp4": {
+      "bytes": 22935669,
+      "mtime_ns": 1796604894887203368
+    },
+    "train/videos/observation.images.video4/chunk-000/file-074.mp4": {
+      "bytes": 22927701,
+      "mtime_ns": 1796604895437214981
+    },
+    "train/videos/observation.images.video4/chunk-000/file-075.mp4": {
+      "bytes": 22913501,
+      "mtime_ns": 1796604895958225982
+    },
+    "train/videos/observation.images.video4/chunk-000/file-076.mp4": {
+      "bytes": 22898274,
+      "mtime_ns": 1796604896401235338
+    },
+    "train/videos/observation.images.video4/chunk-000/file-077.mp4": {
+      "bytes": 22897065,
+      "mtime_ns": 1796604896897245813
+    },
+    "train/videos/observation.images.video4/chunk-000/file-078.mp4": {
+      "bytes": 22909550,
+      "mtime_ns": 1796604897353255444
+    },
+    "train/videos/observation.images.video4/chunk-000/file-079.mp4": {
+      "bytes": 22975010,
+      "mtime_ns": 1796604897814265182
+    },
+    "train/videos/observation.images.video4/chunk-000/file-080.mp4": {
+      "bytes": 22952455,
+      "mtime_ns": 1796604898703283963
+    },
+    "train/videos/observation.images.video4/chunk-000/file-081.mp4": {
+      "bytes": 22892292,
+      "mtime_ns": 1796604899309296766
+    },
+    "train/videos/observation.images.video4/chunk-000/file-082.mp4": {
+      "bytes": 22947387,
+      "mtime_ns": 1796604902655367486
+    },
+    "train/videos/observation.images.video4/chunk-000/file-083.mp4": {
+      "bytes": 22899210,
+      "mtime_ns": 1796604903211379242
+    },
+    "train/videos/observation.images.video4/chunk-000/file-084.mp4": {
+      "bytes": 22922098,
+      "mtime_ns": 1796604903699389560
+    },
+    "train/videos/observation.images.video4/chunk-000/file-085.mp4": {
+      "bytes": 22932923,
+      "mtime_ns": 1796604904212400408
+    },
+    "train/videos/observation.images.video4/chunk-000/file-086.mp4": {
+      "bytes": 22944137,
+      "mtime_ns": 1796604904709410919
+    },
+    "train/videos/observation.images.video4/chunk-000/file-087.mp4": {
+      "bytes": 22900426,
+      "mtime_ns": 1796604905233422002
+    },
+    "train/videos/observation.images.video4/chunk-000/file-088.mp4": {
+      "bytes": 22887062,
+      "mtime_ns": 1796604905687431605
+    },
+    "train/videos/observation.images.video4/chunk-000/file-089.mp4": {
+      "bytes": 22905568,
+      "mtime_ns": 1796604906223442943
+    },
+    "train/videos/observation.images.video4/chunk-000/file-090.mp4": {
+      "bytes": 22931863,
+      "mtime_ns": 1796604906859456399
+    },
+    "train/videos/observation.images.video4/chunk-000/file-091.mp4": {
+      "bytes": 22945988,
+      "mtime_ns": 1796604907411468078
+    },
+    "train/videos/observation.images.video4/chunk-000/file-092.mp4": {
+      "bytes": 22893169,
+      "mtime_ns": 1796604907908478594
+    },
+    "train/videos/observation.images.video4/chunk-000/file-093.mp4": {
+      "bytes": 22930144,
+      "mtime_ns": 1796604911108546328
+    },
+    "train/videos/observation.images.video4/chunk-000/file-094.mp4": {
+      "bytes": 22897824,
+      "mtime_ns": 1796604911829561594
+    },
+    "train/videos/observation.images.video4/chunk-000/file-095.mp4": {
+      "bytes": 22925968,
+      "mtime_ns": 1796604912402573729
+    },
+    "train/videos/observation.images.video4/chunk-000/file-096.mp4": {
+      "bytes": 22936072,
+      "mtime_ns": 1796604912909584465
+    },
+    "train/videos/observation.images.video4/chunk-000/file-097.mp4": {
+      "bytes": 22879283,
+      "mtime_ns": 1796604913410595077
+    },
+    "validation/data/chunk-000/file-000.parquet": {
+      "bytes": 891463,
+      "mtime_ns": 1796605073041017431
+    },
+    "validation/data/chunk-000/file-001.parquet": {
+      "bytes": 889734,
+      "mtime_ns": 1796605073632030241
+    },
+    "validation/data/chunk-000/file-002.parquet": {
+      "bytes": 892041,
+      "mtime_ns": 1796605074156041599
+    },
+    "validation/data/chunk-000/file-003.parquet": {
+      "bytes": 890209,
+      "mtime_ns": 1796605074581050811
+    },
+    "validation/data/chunk-000/file-004.parquet": {
+      "bytes": 890460,
+      "mtime_ns": 1796605074989059655
+    },
+    "validation/data/chunk-000/file-005.parquet": {
+      "bytes": 890224,
+      "mtime_ns": 1796605075545071709
+    },
+    "validation/data/chunk-000/file-006.parquet": {
+      "bytes": 891580,
+      "mtime_ns": 1796605076177085411
+    },
+    "validation/data/chunk-000/file-007.parquet": {
+      "bytes": 891135,
+      "mtime_ns": 1796605076800098919
+    },
+    "validation/data/chunk-000/file-008.parquet": {
+      "bytes": 891779,
+      "mtime_ns": 1796605077394111799
+    },
+    "validation/data/chunk-000/file-009.parquet": {
+      "bytes": 890355,
+      "mtime_ns": 1796605077924123292
+    },
+    "validation/meta/episodes/chunk-000/file-000.parquet": {
+      "bytes": 216120,
+      "mtime_ns": 1796605078008125113
+    },
+    "validation/meta/info.json": {
+      "bytes": 8833,
+      "mtime_ns": 1796605078025125482
+    },
+    "validation/meta/stats.json": {
+      "bytes": 44716,
+      "mtime_ns": 1796605078031125612
+    },
+    "validation/meta/tasks.parquet": {
+      "bytes": 2262,
+      "mtime_ns": 1796605078023125439
+    },
+    "validation/seeds.json": {
+      "bytes": 70,
+      "mtime_ns": 1796605092704444089
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-000.mp4": {
+      "bytes": 12019215,
+      "mtime_ns": 1796605072517006075
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-001.mp4": {
+      "bytes": 12020368,
+      "mtime_ns": 1796605073159019989
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-002.mp4": {
+      "bytes": 12021200,
+      "mtime_ns": 1796605073798033839
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-003.mp4": {
+      "bytes": 12019245,
+      "mtime_ns": 1796605074261043874
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-004.mp4": {
+      "bytes": 12020657,
+      "mtime_ns": 1796605074689053152
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-005.mp4": {
+      "bytes": 12021965,
+      "mtime_ns": 1796605075122062539
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-006.mp4": {
+      "bytes": 12019187,
+      "mtime_ns": 1796605075768076544
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-007.mp4": {
+      "bytes": 12022741,
+      "mtime_ns": 1796605076314088381
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-008.mp4": {
+      "bytes": 12019485,
+      "mtime_ns": 1796605076936101867
+    },
+    "validation/videos/observation.images.video0/chunk-000/file-009.mp4": {
+      "bytes": 12021557,
+      "mtime_ns": 1796605077555115290
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-000.mp4": {
+      "bytes": 11098887,
+      "mtime_ns": 1796605072578007397
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-001.mp4": {
+      "bytes": 11099926,
+      "mtime_ns": 1796605073209021073
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-002.mp4": {
+      "bytes": 11097829,
+      "mtime_ns": 1796605073850034966
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-003.mp4": {
+      "bytes": 11100621,
+      "mtime_ns": 1796605074304044807
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-004.mp4": {
+      "bytes": 11098919,
+      "mtime_ns": 1796605074730054041
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-005.mp4": {
+      "bytes": 11099322,
+      "mtime_ns": 1796605075188063970
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-006.mp4": {
+      "bytes": 11101442,
+      "mtime_ns": 1796605075838078061
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-007.mp4": {
+      "bytes": 11104192,
+      "mtime_ns": 1796605076357089314
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-008.mp4": {
+      "bytes": 11097604,
+      "mtime_ns": 1796605076981102843
+    },
+    "validation/videos/observation.images.video1/chunk-000/file-009.mp4": {
+      "bytes": 11105113,
+      "mtime_ns": 1796605077611116504
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-000.mp4": {
+      "bytes": 24281165,
+      "mtime_ns": 1796605072683009673
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-001.mp4": {
+      "bytes": 24211327,
+      "mtime_ns": 1796605073308023219
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-002.mp4": {
+      "bytes": 24229967,
+      "mtime_ns": 1796605073927036635
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-003.mp4": {
+      "bytes": 24248625,
+      "mtime_ns": 1796605074390046671
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-004.mp4": {
+      "bytes": 24245434,
+      "mtime_ns": 1796605074800055558
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-005.mp4": {
+      "bytes": 24181936,
+      "mtime_ns": 1796605075284066051
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-006.mp4": {
+      "bytes": 24223110,
+      "mtime_ns": 1796605075909079600
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-007.mp4": {
+      "bytes": 24266379,
+      "mtime_ns": 1796605076476091894
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-008.mp4": {
+      "bytes": 24217982,
+      "mtime_ns": 1796605077051104361
+    },
+    "validation/videos/observation.images.video2/chunk-000/file-009.mp4": {
+      "bytes": 24193775,
+      "mtime_ns": 1796605077707118586
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-000.mp4": {
+      "bytes": 25551346,
+      "mtime_ns": 1796605072870013725
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-001.mp4": {
+      "bytes": 25482358,
+      "mtime_ns": 1796605073494027250
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-002.mp4": {
+      "bytes": 25506706,
+      "mtime_ns": 1796605074002038260
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-003.mp4": {
+      "bytes": 25511251,
+      "mtime_ns": 1796605074465048297
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-004.mp4": {
+      "bytes": 25533688,
+      "mtime_ns": 1796605074871057098
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-005.mp4": {
+      "bytes": 25501617,
+      "mtime_ns": 1796605075384068219
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-006.mp4": {
+      "bytes": 25546341,
+      "mtime_ns": 1796605076019081985
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-007.mp4": {
+      "bytes": 25545680,
+      "mtime_ns": 1796605076573093997
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-008.mp4": {
+      "bytes": 25525663,
+      "mtime_ns": 1796605077267109045
+    },
+    "validation/videos/observation.images.video3/chunk-000/file-009.mp4": {
+      "bytes": 25513107,
+      "mtime_ns": 1796605077800120603
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-000.mp4": {
+      "bytes": 22946644,
+      "mtime_ns": 1796605072993016391
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-001.mp4": {
+      "bytes": 22900448,
+      "mtime_ns": 1796605073571028919
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-002.mp4": {
+      "bytes": 22941886,
+      "mtime_ns": 1796605074095040276
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-003.mp4": {
+      "bytes": 22903471,
+      "mtime_ns": 1796605074533049771
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-004.mp4": {
+      "bytes": 22889479,
+      "mtime_ns": 1796605074945058701
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-005.mp4": {
+      "bytes": 22907466,
+      "mtime_ns": 1796605075460069866
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-006.mp4": {
+      "bytes": 22901786,
+      "mtime_ns": 1796605076130084392
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-007.mp4": {
+      "bytes": 22950921,
+      "mtime_ns": 1796605076691096556
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-008.mp4": {
+      "bytes": 22947229,
+      "mtime_ns": 1796605077336110541
+    },
+    "validation/videos/observation.images.video4/chunk-000/file-009.mp4": {
+      "bytes": 22918074,
+      "mtime_ns": 1796605077875122229
+    },
+    "完成.json": {
+      "bytes": 94,
+      "mtime_ns": 1796605135564377402
+    }
+  },
+  "base_stat": {
+    ".cache/huggingface/.gitignore": {
+      "bytes": 1,
+      "mtime_ns": 1793675988473844629
+    },
+    ".cache/huggingface/download/Dr_lZJDwE1cnGAQMwA77jJEQIk8=.046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6.incomplete": {
+      "bytes": 377487360,
+      "mtime_ns": 1793676250866489504
+    },
+    ".cache/huggingface/download/aoe4E07IMh7reFyUkVoVk040mQk=.30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9.incomplete": {
+      "bytes": 377487360,
+      "mtime_ns": 1793676252497588796
+    },
+    ".cache/huggingface/download/chat_template.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675989655932959
+    },
+    ".cache/huggingface/download/chat_template.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675989655932959
+    },
+    ".cache/huggingface/download/config.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675989510922128
+    },
+    ".cache/huggingface/download/config.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675989510922128
+    },
+    ".cache/huggingface/download/generation_config.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675990337983881
+    },
+    ".cache/huggingface/download/generation_config.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675990337983881
+    },
+    ".cache/huggingface/download/merges.txt.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675992085114184
+    },
+    ".cache/huggingface/download/merges.txt.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675992085114184
+    },
+    ".cache/huggingface/download/model-00001-of-00002.safetensors.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675989958955593
+    },
+    ".cache/huggingface/download/model-00002-of-00002.safetensors.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675989937954024
+    },
+    ".cache/huggingface/download/model.safetensors.index.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675990952029705
+    },
+    ".cache/huggingface/download/model.safetensors.index.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675990952029705
+    },
+    ".cache/huggingface/download/preprocessor_config.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675991625079890
+    },
+    ".cache/huggingface/download/preprocessor_config.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675991625079890
+    },
+    ".cache/huggingface/download/tokenizer.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675996204420584
+    },
+    ".cache/huggingface/download/tokenizer.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675996204420584
+    },
+    ".cache/huggingface/download/tokenizer_config.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675992969180040
+    },
+    ".cache/huggingface/download/tokenizer_config.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675992969180040
+    },
+    ".cache/huggingface/download/video_preprocessor_config.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675993671232292
+    },
+    ".cache/huggingface/download/video_preprocessor_config.json.metadata": {
+      "bytes": 100,
+      "mtime_ns": 1793675993671232292
+    },
+    ".cache/huggingface/download/vocab.json.lock": {
+      "bytes": 0,
+      "mtime_ns": 1793675996458439438
+    },
+    ".cache/huggingface/download/vocab.json.metadata": {
+      "bytes": 101,
+      "mtime_ns": 1793675996459439512
+    },
+    "chat_template.json": {
+      "bytes": 5502,
+      "mtime_ns": 1793675989654932884
+    },
+    "config.json": {
+      "bytes": 1505,
+      "mtime_ns": 1793675989508921978
+    },
+    "generation_config.json": {
+      "bytes": 269,
+      "mtime_ns": 1793675990332983508
+    },
+    "merges.txt": {
+      "bytes": 1671839,
+      "mtime_ns": 1793675992082113960
+    },
+    "model-00001-of-00002.safetensors": {
+      "bytes": 4967229296,
+      "mtime_ns": 1793679208530460185
+    },
+    "model-00002-of-00002.safetensors": {
+      "bytes": 3908490048,
+      "mtime_ns": 1793679036149959042
+    },
+    "model.safetensors.index.json": {
+      "bytes": 64742,
+      "mtime_ns": 1793675990950029555
+    },
+    "preprocessor_config.json": {
+      "bytes": 390,
+      "mtime_ns": 1793675991623079741
+    },
+    "tokenizer.json": {
+      "bytes": 7032403,
+      "mtime_ns": 1793675996202420435
+    },
+    "tokenizer_config.json": {
+      "bytes": 10868,
+      "mtime_ns": 1793675992967179891
+    },
+    "video_preprocessor_config.json": {
+      "bytes": 385,
+      "mtime_ns": 1793675993670232217
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "mtime_ns": 1793675996456439290
+    }
+  },
+  "asset_identity_note": "源码/元数据逐字节SHA256；数据视频/Parquet与基础权重只做stat清单，不是强内容完整性证明。当前checkout无可访问git元数据，以源码hash标识。未调用上游ATTUNE CLI。"
+}

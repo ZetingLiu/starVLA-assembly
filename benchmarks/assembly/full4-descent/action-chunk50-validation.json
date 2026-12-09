@@ -1,0 +1,625 @@
+{
+  "entry": {
+    "launcher": "scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh",
+    "flags": [
+      "--action_chunk",
+      "50",
+      "--nccl_proto",
+      "auto",
+      "--gradient_checkpointing",
+      "true",
+      "--checkpoint_count",
+      "4"
+    ],
+    "cpu_verification": "从 /tmp 执行实际脚本 dry-run，按其输出调用正式训练参数解析和真实 loader。通过 CPU 替身截在 native.main 内，临时目录写出两份正式配置。",
+    "local_batch_shape": [
+      8,
+      50,
+      27
+    ],
+    "loader_workers": 2,
+    "config.yaml_horizon": 50,
+    "config.full.yaml_horizon": 50,
+    "checkpoint_steps": [
+      6000,
+      12000,
+      18000,
+      24000
+    ]
+  },
+  "dataset_cpu": {
+    "scope": "CPU真实数据构建、视频解码与正式验证构造方法；未加载模型/未使用GPU",
+    "source_of_truth": "framework.action_model.action_horizon",
+    "legacy_default16_preserved": true,
+    "other_registered_custom_offsets_preserved": true,
+    "assembly_custom_offset_conflict_rejected": true,
+    "checks": {
+      "16": {
+        "train": {
+          "episodes": 90,
+          "frames": 198765,
+          "effective_starts": 197415,
+          "per_episode_effective_starts": [
+            2197,
+            2164,
+            2195,
+            2231,
+            2170,
+            2227,
+            2151,
+            2203,
+            2157,
+            2163,
+            2221,
+            2172,
+            2178,
+            2190,
+            2196,
+            2161,
+            2199,
+            2150,
+            2174,
+            2177,
+            2181,
+            2190,
+            2137,
+            2231,
+            2169,
+            2195,
+            2206,
+            2221,
+            2222,
+            2218,
+            2186,
+            2199,
+            2179,
+            2196,
+            2213,
+            2178,
+            2201,
+            2197,
+            2157,
+            2165,
+            2266,
+            2236,
+            2217,
+            2175,
+            2187,
+            2220,
+            2198,
+            2154,
+            2202,
+            2225,
+            2185,
+            2198,
+            2195,
+            2228,
+            2142,
+            2188,
+            2143,
+            2209,
+            2159,
+            2221,
+            2164,
+            2192,
+            2191,
+            2193,
+            2142,
+            2154,
+            2277,
+            2170,
+            2173,
+            2144,
+            2235,
+            2181,
+            2184,
+            2188,
+            2256,
+            2240,
+            2185,
+            2222,
+            2237,
+            2178,
+            2191,
+            2228,
+            2155,
+            2240,
+            2207,
+            2166,
+            2181,
+            2226,
+            2232,
+            2218
+          ],
+          "boundaries_decoded": [
+            {
+              "episode": 0,
+              "frame": 0,
+              "last_action_frame": 15,
+              "length": 2212,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 0,
+              "frame": 2196,
+              "last_action_frame": 2211,
+              "length": 2212,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 49,
+              "frame": 0,
+              "last_action_frame": 15,
+              "length": 2235,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 49,
+              "frame": 2219,
+              "last_action_frame": 2234,
+              "length": 2235,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 99,
+              "frame": 0,
+              "last_action_frame": 15,
+              "length": 2233,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 99,
+              "frame": 2217,
+              "last_action_frame": 2232,
+              "length": 2233,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            }
+          ],
+          "sampled_valid_starts_checked": 1000
+        },
+        "val": {
+          "episodes": 10,
+          "frames": 22010,
+          "effective_starts": 21860,
+          "per_episode_effective_starts": [
+            2174,
+            2140,
+            2205,
+            2197,
+            2166,
+            2199,
+            2174,
+            2234,
+            2176,
+            2195
+          ],
+          "boundaries_decoded": [
+            {
+              "episode": 8,
+              "frame": 0,
+              "last_action_frame": 15,
+              "length": 2189,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 8,
+              "frame": 2173,
+              "last_action_frame": 2188,
+              "length": 2189,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 68,
+              "frame": 0,
+              "last_action_frame": 15,
+              "length": 2214,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 68,
+              "frame": 2198,
+              "last_action_frame": 2213,
+              "length": 2214,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 96,
+              "frame": 0,
+              "last_action_frame": 15,
+              "length": 2210,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 96,
+              "frame": 2194,
+              "last_action_frame": 2209,
+              "length": 2210,
+              "shape": [
+                16,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            }
+          ],
+          "sampled_valid_starts_checked": 1000
+        },
+        "actual_validation_entry": {
+          "samples": 80,
+          "action_shape": [
+            16,
+            27
+          ],
+          "method_executed_from_current_source": true
+        }
+      },
+      "50": {
+        "train": {
+          "episodes": 90,
+          "frames": 198765,
+          "effective_starts": 194355,
+          "per_episode_effective_starts": [
+            2163,
+            2130,
+            2161,
+            2197,
+            2136,
+            2193,
+            2117,
+            2169,
+            2123,
+            2129,
+            2187,
+            2138,
+            2144,
+            2156,
+            2162,
+            2127,
+            2165,
+            2116,
+            2140,
+            2143,
+            2147,
+            2156,
+            2103,
+            2197,
+            2135,
+            2161,
+            2172,
+            2187,
+            2188,
+            2184,
+            2152,
+            2165,
+            2145,
+            2162,
+            2179,
+            2144,
+            2167,
+            2163,
+            2123,
+            2131,
+            2232,
+            2202,
+            2183,
+            2141,
+            2153,
+            2186,
+            2164,
+            2120,
+            2168,
+            2191,
+            2151,
+            2164,
+            2161,
+            2194,
+            2108,
+            2154,
+            2109,
+            2175,
+            2125,
+            2187,
+            2130,
+            2158,
+            2157,
+            2159,
+            2108,
+            2120,
+            2243,
+            2136,
+            2139,
+            2110,
+            2201,
+            2147,
+            2150,
+            2154,
+            2222,
+            2206,
+            2151,
+            2188,
+            2203,
+            2144,
+            2157,
+            2194,
+            2121,
+            2206,
+            2173,
+            2132,
+            2147,
+            2192,
+            2198,
+            2184
+          ],
+          "boundaries_decoded": [
+            {
+              "episode": 0,
+              "frame": 0,
+              "last_action_frame": 49,
+              "length": 2212,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 0,
+              "frame": 2162,
+              "last_action_frame": 2211,
+              "length": 2212,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 49,
+              "frame": 0,
+              "last_action_frame": 49,
+              "length": 2235,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 49,
+              "frame": 2185,
+              "last_action_frame": 2234,
+              "length": 2235,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 99,
+              "frame": 0,
+              "last_action_frame": 49,
+              "length": 2233,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 99,
+              "frame": 2183,
+              "last_action_frame": 2232,
+              "length": 2233,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            }
+          ],
+          "sampled_valid_starts_checked": 1000
+        },
+        "val": {
+          "episodes": 10,
+          "frames": 22010,
+          "effective_starts": 21520,
+          "per_episode_effective_starts": [
+            2140,
+            2106,
+            2171,
+            2163,
+            2132,
+            2165,
+            2140,
+            2200,
+            2142,
+            2161
+          ],
+          "boundaries_decoded": [
+            {
+              "episode": 8,
+              "frame": 0,
+              "last_action_frame": 49,
+              "length": 2189,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 8,
+              "frame": 2139,
+              "last_action_frame": 2188,
+              "length": 2189,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 68,
+              "frame": 0,
+              "last_action_frame": 49,
+              "length": 2214,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 68,
+              "frame": 2164,
+              "last_action_frame": 2213,
+              "length": 2214,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 96,
+              "frame": 0,
+              "last_action_frame": 49,
+              "length": 2210,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            },
+            {
+              "episode": 96,
+              "frame": 2160,
+              "last_action_frame": 2209,
+              "length": 2210,
+              "shape": [
+                50,
+                27
+              ],
+              "raw_matches_contiguous_parquet": true
+            }
+          ],
+          "sampled_valid_starts_checked": 1000
+        },
+        "actual_validation_entry": {
+          "samples": 80,
+          "action_shape": [
+            50,
+            27
+          ],
+          "method_executed_from_current_source": true
+        }
+      }
+    }
+  },
+  "action_head_cpu": {
+    "device": "cpu",
+    "precision": "float32",
+    "full_vlm_loaded": false,
+    "shape_test_model": {
+      "dit_layers": 2,
+      "dit_width": 32,
+      "action_dim": 27,
+      "horizon": 50,
+      "num_target_vision_tokens": 32,
+      "max_seq_len": 1024,
+      "diffusion_repeat": 2,
+      "inference_steps": 4
+    },
+    "config_compat": {
+      "action_horizon": 50,
+      "future_action_window_size": 49,
+      "past_action_window_size": 0
+    },
+    "actual_head_forward_loss": 2.045722723007202,
+    "actual_framework_forward_loss": 1.9999345541000366,
+    "head_backward_finite": true,
+    "target_steps_17_to_50_nonzero_gradient": true,
+    "embedding_gradient_nonzero": true,
+    "framework_repeated_target_shape": [
+      4,
+      50,
+      27
+    ],
+    "head_predict_shape": [
+      2,
+      50,
+      27
+    ],
+    "framework_predict_shape": [
+      2,
+      50,
+      27
+    ],
+    "validation_formula_rmse": 1.425659418106079,
+    "h16_h50_state_dict_shapes_same": true,
+    "current_framework_silently_accepts_16_frame_targets_with_horizon50": false,
+    "current_framework_rejects_short_targets": true,
+    "framework_accepts_T53_and_uses_last50_with_finite_backward": true,
+    "limits": "真实LayerwiseFM与QwenPI_v3 forward/predict_action方法；小宽度小深度、合成hidden states/动作与图像；没有真实完整VLM、真实数据、BF16/CUDA/ZeRO或性能验证。随机loss仅功能指标。",
+    "code_sha256": {
+      "starVLA/model/modules/action_model/LayerwiseFM_ActionHeader.py": "22ff2e4f7729c4bdbee895175f92a885f4a32290f57e3502adcf4892f07c357c",
+      "starVLA/model/framework/VLM4A/QwenPI_v3.py": "f968679ce90eff2d77ba38193da83ac79f08da77e33208424a572afe352b4d21",
+      "starVLA/model/framework/share_tools.py": "6041089534c627766bbc396b7dcf3b2fd5a9656b8f29b3108c82f343fcf9aa4a"
+    }
+  },
+  "gpu_training_launched": false,
+  "gpu_performance_for_h50": null,
+  "code_sha256": {
+    "scripts/train_assembly_fullbase_4gpu_bs8_lr1e-4.sh": "ce72e085276385efaff78340ea94976fc9c49f1c3bcbca39959e14eb71494a8f",
+    "scripts/assembly/train.py": "a43aab9fabba66df8851ccfe9297a9fb75c734e4d465500e0dcb03958207cfb2",
+    "starVLA/dataloader/lerobot_datasets.py": "e8126c2896321764fc843e7e30324634fa8d3ec37ecccdf607824463e7661a4a",
+    "starVLA/dataloader/__init__.py": "3d1d21ece1379816386a14c5fd9a0120158c3af756acf07c251df329f5a28fcb",
+    "examples/assembly/train_files/data_registry/data_config.py": "0f8eb10cd438bbda6b51e738c1c6c14a8250eb1c4991d98d5fc4687baf302060",
+    "starVLA/model/framework/VLM4A/QwenPI_v3.py": "f968679ce90eff2d77ba38193da83ac79f08da77e33208424a572afe352b4d21",
+    "benchmarks/assembly/full4-descent/recipe-bs8.yaml": "c6e2ae88662b5c53da0b227200a72673803c6f0f2772ceb6b20d985769b47805"
+  }
+}

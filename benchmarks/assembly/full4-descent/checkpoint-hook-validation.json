@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "verification_layer": "CPU实际Trainer保存hook（AST加载，微型权重，替代模型/GPU/父类序列化）；真实四卡写盘尚未验证",
+  "cases": [
+    "4 checkpoints at 6k/12k/18k/24k",
+    "3 checkpoints at 8k/16k/24k",
+    "non-divisible validation schedule",
+    "no save at first step",
+    "no duplicate save",
+    "best from saved weights only",
+    "final symlink readable by torch.load",
+    "failed save preserves best",
+    "incomplete plan cannot finalize",
+    "invalid plans rejected"
+  ],
+  "code_sha256": {
+    "scripts/assembly/train.py": "852f0f0c612dc2d4a6a201b0128dd44fc67fc7a0d73ead5f17bfc63a3100ef39",
+    "scripts/assembly/checkpoint_plan.py": "90e1de99ab93ebd7efc981168d084192021cfd3d69d2f4dd19e355b326fc63bb"
+  }
+}

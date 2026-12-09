@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "qwen_vl_interface": {
+      "total": 4437815808,
+      "trainable": 4437815808
+    },
+    "action_model": {
+      "total": 538782787,
+      "trainable": 538782787
+    },
+    "project_layers": {
+      "total": 94593024,
+      "trainable": 94593024
+    }
+  },
+  "gpu": "NVIDIA RTX 6000D",
+  "world_size": 2,
+  "micro_batch": 4,
+  "accumulation": 4,
+  "effective_batch": 32,
+  "scheduler_steps": 24000,
+  "seed": 42,
+  "validation_samples": 0,
+  "benchmark": true,
+  "deterministic_algorithms": false,
+  "cudnn_deterministic": false,
+  "cublas_workspace": null
+}

@@ -1,0 +1,206 @@
+{
+  "baseline": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/diagnostic-deterministic-screen-ll-gc-true-r1",
+  "candidate": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/full4-descent/comm-tune/diagnostic-deterministic-screen-auto-gc-true-r1",
+  "status": "inconclusive",
+  "structural_errors": {
+    "baseline": [],
+    "candidate": []
+  },
+  "comparability_mismatches": [],
+  "missing_evidence": [],
+  "numeric": {
+    "loss": {
+      "status": "within_screening_band",
+      "count": 32,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank0/update6/micro0",
+        "baseline": 1.6262351274490356,
+        "candidate": 1.625446081161499,
+        "abs_diff": 0.0007890462875366211,
+        "rel_diff": 0.0004851981575224883,
+        "warning": false,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank0/update6/micro0",
+        "baseline": 1.6262351274490356,
+        "candidate": 1.625446081161499,
+        "abs_diff": 0.0007890462875366211,
+        "rel_diff": 0.0004851981575224883,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 8.761882781982422e-05,
+      "relative_l2": 0.00010388343314007563,
+      "cosine_similarity": 0.9999999948993168,
+      "warning_count": 0,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 0.0001,
+        "rtol": 0.005,
+        "large_rtol": 0.1
+      }
+    },
+    "grad_norm": {
+      "status": "within_screening_band",
+      "count": 32,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank0/update8/micro0",
+        "baseline": 11.440457344055176,
+        "candidate": 11.419073104858398,
+        "abs_diff": 0.021384239196777344,
+        "rel_diff": 0.0018691769527805872,
+        "warning": false,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank0/update8/micro0",
+        "baseline": 11.440457344055176,
+        "candidate": 11.419073104858398,
+        "abs_diff": 0.021384239196777344,
+        "rel_diff": 0.0018691769527805872,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 0.005085468292236328,
+      "relative_l2": 0.0006994184165840475,
+      "cosine_similarity": 0.9999998443665151,
+      "warning_count": 0,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 0.0001,
+        "rtol": 0.02,
+        "large_rtol": 0.2
+      }
+    },
+    "master_delta_max_magnitude_only": {
+      "status": "within_screening_band",
+      "count": 12,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank0/1",
+        "baseline": 2.8060749173164368e-06,
+        "candidate": 2.8070062398910522e-06,
+        "abs_diff": 9.313225746154785e-10,
+        "rel_diff": 0.00033178500331785003,
+        "warning": false,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank3/2",
+        "baseline": 2.812594175338745e-07,
+        "candidate": 2.805609256029129e-07,
+        "abs_diff": 6.984919309616089e-10,
+        "rel_diff": 0.0024834437086092716,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 3.007395813862483e-10,
+      "relative_l2": 0.0002953850453170509,
+      "cosine_similarity": 0.9999999585291321,
+      "warning_count": 0,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 1e-08,
+        "rtol": 0.1,
+        "large_rtol": 1.0
+      }
+    },
+    "master_signed_delta": {
+      "status": "warning",
+      "count": 1536,
+      "nonfinite": false,
+      "max_abs": {
+        "at": "rank2/1/33",
+        "baseline": -6.910413503646851e-07,
+        "candidate": -5.066394805908203e-07,
+        "abs_diff": 1.8440186977386475e-07,
+        "rel_diff": 0.2668463611859838,
+        "warning": true,
+        "large_difference": false
+      },
+      "max_relative": {
+        "at": "rank3/0/36",
+        "baseline": -4.656612873077393e-10,
+        "candidate": 9.313225746154785e-10,
+        "abs_diff": 1.3969838619232178e-09,
+        "rel_diff": 1.5,
+        "warning": false,
+        "large_difference": false
+      },
+      "mean_abs_diff": 6.188334585507012e-09,
+      "relative_l2": 0.014324281871974567,
+      "cosine_similarity": 0.9998975004137147,
+      "warning_count": 19,
+      "large_difference_count": 0,
+      "tolerance": {
+        "atol": 1e-08,
+        "rtol": 0.1,
+        "large_rtol": 1.0
+      }
+    }
+  },
+  "timing": {
+    "baseline": {
+      "status": "observed",
+      "source": [
+        "update_records.host_s"
+      ],
+      "warmup_updates": 2,
+      "measure_updates": 6,
+      "mean_s": 6.256654753892993,
+      "p50_s": 6.248813624493778,
+      "p95_s": 6.644573961617425,
+      "cv": 0.044893738654899325,
+      "samples_s": 5.114554224058644,
+      "update_seconds_slowest_rank": [
+        6.162828838918358,
+        6.698983924929053,
+        6.334798410069197,
+        5.920801619999111,
+        5.941171657759696,
+        6.481344071682543
+      ],
+      "window_wall_s_slowest_rank": 37.52493238635361,
+      "window_samples_s": 5.116598159942937
+    },
+    "candidate": {
+      "status": "observed",
+      "source": [
+        "update_records.host_s"
+      ],
+      "warmup_updates": 2,
+      "measure_updates": 6,
+      "mean_s": 3.861993752575169,
+      "p50_s": 3.902228242252022,
+      "p95_s": 3.950568675645627,
+      "cv": 0.026592421547393767,
+      "samples_s": 8.28587565131675,
+      "update_seconds_slowest_rank": [
+        3.9355526133440435,
+        3.9484411156736314,
+        3.951277862302959,
+        3.664753592107445,
+        3.8030334608629346,
+        3.8689038711600006
+      ],
+      "window_wall_s_slowest_rank": 23.168633226770908,
+      "window_samples_s": 8.287066315942527
+    },
+    "same_window_and_timer": true,
+    "mean_speedup": 1.6200582276242859,
+    "mean_time_reduction_pct": 38.273823560870554,
+    "p95_ratio": 0.5945556025813246,
+    "window_speedup": 1.6196437665988117,
+    "window_time_reduction_pct": 38.25802805391207
+  },
+  "limits": [
+    "同输入loss/梯度差异仅在输入hash相同的记录上计算；hash只证明所记录输入，不证明RNG状态一致。",
+    "阈值为保守预警线，未由本轮独立重复校准；超过阈值需复测，不能直接宣称发散。",
+    "within_screening_band不证明差异来自BF16噪声；screening_passed也不证明最终收敛或生产可用。",
+    "master_sample_delta_max只比较抽样更新幅度，不包含方向；有符号delta也是抽样，不代表全参数。",
+    "单次速度对比不是显著性检验；输入不可比时速度数值不能用于有效候选排名。"
+  ]
+}

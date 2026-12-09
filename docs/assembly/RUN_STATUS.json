@@ -1,0 +1,49 @@
+{
+  "status": "running",
+  "verified_at": "2026-11-25T11:59:30.337760+08:00",
+  "run_name": "assembly-qwenpi-v3-4gpu-bs16-ga1-lr1e-4-20261125-r3",
+  "run_dir": "/data/zetingliu_6000d/checkpoints/starvla_assembly/assembly-qwenpi-v3-4gpu-bs16-ga1-lr1e-4-20261125-r3",
+  "wandb": {
+    "id": "yct89e2j",
+    "url": "https://wandb.ai/zetliu2001-qingdao-university/starVLA_Assembly/runs/yct89e2j",
+    "name": "assembly-qwenpi-v3-4gpu-bs16-ga1-lr1e-4-20261125-r3",
+    "mode": "online"
+  },
+  "last_local_step": 50,
+  "latest_loss": 1.1586800813674927,
+  "latest_gradient_norm": 2.2703447341918945,
+  "runtime": {
+    "parameters": {
+      "qwen_vl_interface": {
+        "total": 4470845952,
+        "trainable": 33030144
+      },
+      "action_model": {
+        "total": 538739765,
+        "trainable": 538739765
+      },
+      "project_layers": {
+        "total": 94593024,
+        "trainable": 94593024
+      }
+    },
+    "gpu": "NVIDIA RTX 6000D",
+    "world_size": 4,
+    "micro_batch": 16,
+    "accumulation": 1,
+    "effective_batch": 64,
+    "scheduler_steps": 30000,
+    "seed": 42,
+    "validation_samples": 80,
+    "benchmark": false,
+    "deterministic_algorithms": false,
+    "cudnn_deterministic": false,
+    "cublas_workspace": null
+  },
+  "steady_update_model_seconds_mean": 2.882850672956556,
+  "checkpoint_verified": "/data/zetingliu_6000d/checkpoints/starvla_assembly/assembly-qwenpi-v3-4gpu-bs16-ga1-lr1e-4-20261125-r3/checkpoints/steps_2_vlm_lora_adapter",
+  "wandb_server_state": "running",
+  "wandb_server_verified_step": 1,
+  "network_note": "online已实际上传训练/验证指标；网络出现短暂EOF，SDK自动重试，服务端可能延迟于本地步数。",
+  "training_complete": false
+}

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "no_run_dir_created": true,
+  "batch": 8,
+  "ga": 2,
+  "dp": 2,
+  "gbs": 32,
+  "max_steps": 36725,
+  "checkpoint_steps": [
+    9182,
+    18363,
+    27544,
+    36725
+  ],
+  "invalid_args": {
+    "('--gpus', '1,1')": 2,
+    "('--batch_size', '0')": 2,
+    "('--lr', 'nan')": 2,
+    "('--unknown', '1')": 2,
+    "('--gpus',)": 2,
+    "('--deepspeed_config', '/tmp/not-a-real-config')": 2
+  },
+  "override_and_deepspeed_file": true
+}

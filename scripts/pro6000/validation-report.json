@@ -1,0 +1,412 @@
+{
+  "completed_at": "2026-10-14T07:25:09.781428+00:00",
+  "pip_check": "passed",
+  "lora_checkpoint_tests": {
+    "passed": 22
+  },
+  "nccl_all_reduce": {
+    "ranks": 8,
+    "runtime": "2.31.2",
+    "status": "passed"
+  },
+  "model_sha256_check": "passed",
+  "single_gpu": {
+    "run_id": "pro6000-lora-smoke-accum8",
+    "rank": 0,
+    "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+    "dataset": "piper_charger",
+    "batch_per_device": 8,
+    "gradient_accumulation": 8,
+    "optimizer_steps": 2,
+    "losses": [
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.6980879306793213
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.625954031944275
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.4572739601135254
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.8380498886108398
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.6710079908370972
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.4773459434509277
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": false,
+        "action_dit_loss": 1.766108751296997
+      },
+      {
+        "optimizer_step": 1,
+        "sync_gradients": true,
+        "action_dit_loss": 1.5424237251281738
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.8276430368423462
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.6979833841323853
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.7668812274932861
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.8084633350372314
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.711272954940796
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.8379822969436646
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": false,
+        "action_dit_loss": 1.7592684030532837
+      },
+      {
+        "optimizer_step": 2,
+        "sync_gradients": true,
+        "action_dit_loss": 1.8281444311141968
+      }
+    ],
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "peak_allocated_gib": 37.5148720741272,
+    "peak_reserved_gib": 37.6953125,
+    "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-accum8/final_model/vlm_lora_adapter"
+  },
+  "dual_gpu": [
+    {
+      "run_id": "pro6000-lora-smoke-ddp2",
+      "rank": 0,
+      "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+      "dataset": "piper_charger",
+      "batch_per_device": 8,
+      "gradient_accumulation": 4,
+      "optimizer_steps": 2,
+      "losses": [
+        {
+          "optimizer_step": 1,
+          "sync_gradients": false,
+          "action_dit_loss": 1.737460732460022
+        },
+        {
+          "optimizer_step": 1,
+          "sync_gradients": false,
+          "action_dit_loss": 1.6115548610687256
+        },
+        {
+          "optimizer_step": 1,
+          "sync_gradients": false,
+          "action_dit_loss": 1.7397947311401367
+        },
+        {
+          "optimizer_step": 1,
+          "sync_gradients": true,
+          "action_dit_loss": 1.7141773700714111
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": false,
+          "action_dit_loss": 1.8859275579452515
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": false,
+          "action_dit_loss": 1.8751757144927979
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": false,
+          "action_dit_loss": 1.7908176183700562
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": true,
+          "action_dit_loss": 1.618291974067688
+        }
+      ],
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "peak_allocated_gib": 37.51495599746704,
+      "peak_reserved_gib": 37.69921875,
+      "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-ddp2/final_model/vlm_lora_adapter"
+    },
+    {
+      "run_id": "pro6000-lora-smoke-ddp2",
+      "rank": 1,
+      "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+      "dataset": "piper_charger",
+      "batch_per_device": 8,
+      "gradient_accumulation": 4,
+      "optimizer_steps": 2,
+      "losses": [
+        {
+          "optimizer_step": 1,
+          "sync_gradients": false,
+          "action_dit_loss": 1.5868796110153198
+        },
+        {
+          "optimizer_step": 1,
+          "sync_gradients": false,
+          "action_dit_loss": 1.6897845268249512
+        },
+        {
+          "optimizer_step": 1,
+          "sync_gradients": false,
+          "action_dit_loss": 1.83494234085083
+        },
+        {
+          "optimizer_step": 1,
+          "sync_gradients": true,
+          "action_dit_loss": 1.7314285039901733
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": false,
+          "action_dit_loss": 1.7688064575195312
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": false,
+          "action_dit_loss": 1.8499302864074707
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": false,
+          "action_dit_loss": 1.7040421962738037
+        },
+        {
+          "optimizer_step": 2,
+          "sync_gradients": true,
+          "action_dit_loss": 1.8053855895996094
+        }
+      ],
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "peak_allocated_gib": 37.49525308609009,
+      "peak_reserved_gib": 37.77734375,
+      "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-ddp2/final_model/vlm_lora_adapter"
+    }
+  ],
+  "checkpoint_restore": {
+    "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-accum8/final_model/vlm_lora_adapter",
+    "restore": "passed",
+    "trained_lora_weights": true,
+    "vlm_frozen_for_inference": true,
+    "real_piper_sample_inference": "passed",
+    "action_shape": [
+      1,
+      8,
+      7
+    ]
+  },
+  "gpu_6_7_validation": {
+    "physical_gpus": [
+      6,
+      7
+    ],
+    "effective_batch_size": 64,
+    "status": "passed",
+    "ranks": [
+      {
+        "run_id": "pro6000-lora-smoke-gpu67",
+        "rank": 0,
+        "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+        "dataset": "piper_charger",
+        "batch_per_device": 8,
+        "gradient_accumulation": 4,
+        "optimizer_steps": 2,
+        "losses": [
+          {
+            "optimizer_step": 1,
+            "sync_gradients": false,
+            "action_dit_loss": 1.7007874250411987
+          },
+          {
+            "optimizer_step": 1,
+            "sync_gradients": false,
+            "action_dit_loss": 1.5469223260879517
+          },
+          {
+            "optimizer_step": 1,
+            "sync_gradients": false,
+            "action_dit_loss": 1.7054520845413208
+          },
+          {
+            "optimizer_step": 1,
+            "sync_gradients": true,
+            "action_dit_loss": 1.8247071504592896
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": false,
+            "action_dit_loss": 1.5940481424331665
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": false,
+            "action_dit_loss": 1.7667181491851807
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": false,
+            "action_dit_loss": 1.6999595165252686
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": true,
+            "action_dit_loss": 1.5546678304672241
+          }
+        ],
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "peak_allocated_gib": 37.505335330963135,
+        "peak_reserved_gib": 37.669921875,
+        "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-gpu67/final_model/vlm_lora_adapter"
+      },
+      {
+        "run_id": "pro6000-lora-smoke-gpu67",
+        "rank": 1,
+        "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+        "dataset": "piper_charger",
+        "batch_per_device": 8,
+        "gradient_accumulation": 4,
+        "optimizer_steps": 2,
+        "losses": [
+          {
+            "optimizer_step": 1,
+            "sync_gradients": false,
+            "action_dit_loss": 1.5129798650741577
+          },
+          {
+            "optimizer_step": 1,
+            "sync_gradients": false,
+            "action_dit_loss": 1.5590739250183105
+          },
+          {
+            "optimizer_step": 1,
+            "sync_gradients": false,
+            "action_dit_loss": 1.8346272706985474
+          },
+          {
+            "optimizer_step": 1,
+            "sync_gradients": true,
+            "action_dit_loss": 1.5474848747253418
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": false,
+            "action_dit_loss": 1.662014365196228
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": false,
+            "action_dit_loss": 1.8820937871932983
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": false,
+            "action_dit_loss": 1.8065273761749268
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": true,
+            "action_dit_loss": 1.693331003189087
+          }
+        ],
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "peak_allocated_gib": 37.49525308609009,
+        "peak_reserved_gib": 37.77734375,
+        "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-gpu67/final_model/vlm_lora_adapter"
+      }
+    ]
+  },
+  "gpu_6_7_no_accumulation_validation": {
+    "physical_gpus": [
+      6,
+      7
+    ],
+    "effective_batch_size": 64,
+    "status": "passed",
+    "ranks": [
+      {
+        "run_id": "pro6000-lora-smoke-gpu67-bs32",
+        "rank": 0,
+        "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+        "dataset": "piper_charger",
+        "batch_per_device": 32,
+        "gradient_accumulation": 1,
+        "optimizer_steps": 2,
+        "losses": [
+          {
+            "optimizer_step": 1,
+            "sync_gradients": true,
+            "action_dit_loss": 1.6533046960830688
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": true,
+            "action_dit_loss": 1.8252164125442505
+          }
+        ],
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "peak_allocated_gib": 82.620108127594,
+        "peak_reserved_gib": 85.1796875,
+        "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-gpu67-bs32/final_model/vlm_lora_adapter"
+      },
+      {
+        "run_id": "pro6000-lora-smoke-gpu67-bs32",
+        "rank": 1,
+        "model": "./playground/Pretrained_models/Qwen3-VL-4B-Instruct",
+        "dataset": "piper_charger",
+        "batch_per_device": 32,
+        "gradient_accumulation": 1,
+        "optimizer_steps": 2,
+        "losses": [
+          {
+            "optimizer_step": 1,
+            "sync_gradients": true,
+            "action_dit_loss": 1.6354669332504272
+          },
+          {
+            "optimizer_step": 2,
+            "sync_gradients": true,
+            "action_dit_loss": 1.7689749002456665
+          }
+        ],
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "peak_allocated_gib": 82.60845375061035,
+        "peak_reserved_gib": 85.19921875,
+        "checkpoint": "playground/Checkpoints/pro6000-lora-smoke-gpu67-bs32/final_model/vlm_lora_adapter"
+      }
+    ]
+  }
+}

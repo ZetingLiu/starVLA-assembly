@@ -1,0 +1,103 @@
+{
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "nvidia-nccl-cu12": "2.26.2",
+    "deepspeed": "0.16.9",
+    "accelerate": "1.5.2",
+    "transformers": "4.57.6"
+  },
+  "assets": {
+    "/data/vla/starVLA/base_model/Qwen3-VL-4B-Instruct": {
+      "kind": "stat-only",
+      "files": 37,
+      "manifest_sha256": "23b4c8001e464401571ed8649f109ed8a7cdb12f40e88861bee16467108c3353",
+      "matches_prior": true
+    },
+    "/data/zetingliu_6000d/datasets/assembly_stream30_joints27": {
+      "kind": "stat-only",
+      "files": 714,
+      "manifest_sha256": "0b1dc476d43f3d824a665a41d511a84020ad8db83c73af547498612ce19b2f02",
+      "matches_prior": true
+    }
+  },
+  "LD_PRELOAD": null,
+  "kernel": "6.8.0-147-generic",
+  "devices": [
+    {
+      "index": 4,
+      "uuid": "GPU-d329dac6-2648-ff24-55a8-e4788665ae7e",
+      "name": "NVIDIA RTX 6000D",
+      "memory_total_mib": 85651,
+      "driver_version": "595.99.02"
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-5a63bb51-75c5-c799-4042-6d450427e109",
+      "name": "NVIDIA RTX 6000D",
+      "memory_total_mib": 85651,
+      "driver_version": "595.99.02"
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-2971b8ea-d4fa-47df-233b-260a9ac18c5c",
+      "name": "NVIDIA RTX 6000D",
+      "memory_total_mib": 85651,
+      "driver_version": "595.99.02"
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-7e2124c1-e1d9-df30-905f-202594145ddf",
+      "name": "NVIDIA RTX 6000D",
+      "memory_total_mib": 85651,
+      "driver_version": "595.99.02"
+    }
+  ],
+  "topology_gpu4_7": {
+    "GPU4": [
+      "X",
+      "SYS",
+      "SYS",
+      "SYS"
+    ],
+    "GPU5": [
+      "SYS",
+      "X",
+      "SYS",
+      "SYS"
+    ],
+    "GPU6": [
+      "SYS",
+      "SYS",
+      "X",
+      "SYS"
+    ],
+    "GPU7": [
+      "SYS",
+      "SYS",
+      "SYS",
+      "X"
+    ]
+  },
+  "runtime_libraries_cpu_query": {
+    "python": "/home/hello/miniforge3/envs/starVLA/bin/python",
+    "torch_nccl_version": [
+      2,
+      26,
+      2
+    ],
+    "libnccl_paths": [
+      "/home/hello/miniforge3/envs/starVLA/lib/python3.10/site-packages/nvidia/nccl/lib/libnccl.so.2"
+    ],
+    "queried_with_CUDA_VISIBLE_DEVICES_empty": true
+  },
+  "additional_source_sha256": {
+    "starVLA/model/modules/vlm/QWen3.py": "76a6da8e3a12cd5e1fc07b9dbe3f2146ed8821e0f820de286d37377303137948",
+    "starVLA/dataloader/gr00t_lerobot/datasets.py": "dd0e01f9d82ffabccd0b2259d2229d4be251ba358be730cce848dc392d6bfee4",
+    "starVLA/dataloader/__init__.py": "599785267eb9e0b5230e2203c5b227af6c59be54421d6c14fe59f51f2e162526",
+    "scripts/assembly/checkpoint_plan.py": "90e1de99ab93ebd7efc981168d084192021cfd3d69d2f4dd19e355b326fc63bb",
+    "benchmarks/assembly/full4-descent/comm-tune/metrics.py": "919498cfca061710b8026b40dfcc57652a5e28dc7034e443575692e55f395338",
+    "benchmarks/assembly/full4-descent/comm-tune/compare.py": "cc1cb7729173594718dfe44913e00601888868ca1bdbda53cd16c2148d6deb25",
+    "starVLA/model/framework/VLM4A/QwenPI_v3.py": "c9c21d5eba2c73df198f6dd01e3e3d539d22d0d8576e8c7671dac3583b2f444c"
+  },
+  "code_identity": "Source file SHA256 in ledger and here. Project checkout has no available Git commit identity."
+}

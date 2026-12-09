@@ -1,0 +1,84 @@
+datasets:
+  vla_data:
+    action_mode: abs
+    data_mix: assembly_weekend_train
+    data_root_dir: /data/zetingliu_6000d/demo/FunSim_周末数采_20261204/dataset
+    dataset_py: lerobot_datasets
+    drop_incomplete_action_chunks: true
+    filter_startup_images: true
+    lerobot_version: v3.0
+    num_workers: 2
+    per_device_batch_size: 8
+    persistent_workers: false
+    pin_memory: true
+    prefetch_factor: 2
+    startup_screen: /data/zetingliu_6000d/analysis/funsim-weekend-qc-20261207/首帧筛查.json
+    video_backend: torchvision_av
+    weekend_layout: s22_a36_v1
+framework:
+  action_model:
+    action_dim: 36
+    action_horizon: 50
+    add_pos_embed: true
+    diffusion_model_cfg:
+      action_dit_hidden_dim: 1024
+      attention_head_dim: 64
+      cross_attention_dim: 1024
+      dropout: 0.2
+      final_dropout: true
+      input_embedding_dim: 1024
+      interleave_self_attention: true
+      norm_type: ada_norm
+      num_attention_heads: 16
+      num_layers: 36
+      positional_embeddings: null
+    max_seq_len: 1024
+    noise_beta_alpha: 1.5
+    noise_beta_beta: 1.0
+    num_inference_timesteps: 4
+    num_target_vision_tokens: 32
+    num_timestep_buckets: 1000
+    repeated_diffusion_steps: 2
+    state_dim: 22
+  name: QwenPI_v3
+  qwenvl:
+    attn_implementation: sdpa
+    base_vlm: /data/vla/starVLA/base_model/Qwen3-VL-4B-Instruct
+    num_vl_layers: 36
+    vl_hidden_dim: 2560
+  vlm:
+    lora:
+      adapter_dir_name: vlm_lora_adapter
+      alpha: 32
+      bias: none
+      dropout: 0.05
+      enabled: false
+      is_trainable: true
+      module_path: qwen_vl_interface.model
+      r: 16
+      save_adapter_only: true
+      target_modules: q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj
+      task_type: CAUSAL_LM
+output_dir: /data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2/05-confirm-bs8-ga2
+run_id: 05-confirm-bs8-ga2
+run_root_dir: /data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/weekend-s22-a36-h50-dp2
+seed: 42
+trainer:
+  freeze_modules: ''
+  gradient_checkpointing: true
+  learning_rate:
+    action_model: 0.0001
+    base: 1.0e-05
+    project_layers: 1.0e-05
+    qwen_vl_interface: 2.0e-06
+  lr_scheduler_type: cosine_with_min_lr
+  max_train_steps: 36725
+  num_warmup_steps: 1000
+  optimizer:
+    betas:
+    - 0.9
+    - 0.95
+    eps: 1.0e-08
+    weight_decay: 1.0e-08
+  scheduler_specific_kwargs:
+    min_lr: 5.0e-07

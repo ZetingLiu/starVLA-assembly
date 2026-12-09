@@ -1,0 +1,5 @@
+timestamp, index, uuid, memory.total [MiB], memory.used [MiB], utilization.gpu [%]
+2026/12/07 10:24:38.322, 1, GPU-03bb39a4-1795-03e4-3d6a-886664c51ee5, 85651 MiB, 8 MiB, 0 %
+2026/12/07 10:24:38.373, 2, GPU-99bb1585-da6b-0f83-f9e2-e7a93a993643, 85651 MiB, 8 MiB, 0 %
+
+gpu_uuid, pid, used_gpu_memory [MiB]

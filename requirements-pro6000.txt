@@ -1,0 +1,44 @@
+# PyTorch3D 0.7.6 is built from official source by scripts/pro6000/setup.sh.
+# Blackwell Qwen3-VL / QwenPI_v3 LoRA training. Install cu128 torch first.
+transformers==4.57.6
+accelerate==1.5.2
+tiktoken
+einops
+transformers_stream_generator==0.0.4
+scipy
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+setuptools==80.9.0
+pillow
+tensorboard
+matplotlib
+websocket-client==1.8.0
+websocket
+albumentations==1.4.18
+eva-decord==0.6.1
+pydantic==2.10.6
+pyarrow==14.0.1
+fastparquet==2024.11.0
+av==12.3.0
+numpydantic==1.6.9
+fvcore==0.1.5.post20221221
+iopath==0.1.10
+ninja==1.13.2
+peft==0.21.0
+nvidia-ml-py
+qwen-vl-utils
+omegaconf==2.3.0
+numpy==1.26.4
+wandb
+rich
+diffusers==0.35.1
+timm
+tyro
+websockets
+pyzmq  # GR00T-protocol policy server (deployment/model_server/server_policy_gr00t_zmq.py)
+tdigest==0.5.2.2
+
+
+opencv-python-headless==4.11.0.86
+pandas<3
+pytest

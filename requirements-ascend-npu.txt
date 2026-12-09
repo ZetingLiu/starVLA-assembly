@@ -1,0 +1,44 @@
+# Ascend NPU adapted requirements for starVLA.
+# Keep torch / torch-npu / torchvision from the platform conda env (PyTorch-2.1.0).
+# Do NOT install flash-attn; torch_npu provides the flash-attention backend.
+#
+# Version pins below were verified against torch 2.1.0 + CANN 8.5.0 (2026-09-18).
+# Do not "upgrade" the pinned ones blindly:
+#   - transformers==4.57.0 uses torch>=2.2 pytree API -> needs scripts/sitecustomize.py shim.
+#   - diffusers==0.29.2: 0.39+ references torch.xpu (torch 2.4+); <=0.27 uses removed cached_download.
+#   - peft>=0.17.0 is required by diffusers 0.29.2 (the image ships 0.7.1).
+
+transformers==4.57.0
+accelerate==1.5.2
+tiktoken
+einops
+transformers_stream_generator==0.0.4
+scipy
+setuptools==80.9.0
+pillow
+tensorboard
+matplotlib
+websocket-client==1.8.0
+websocket
+albumentations==1.4.18
+# decord/eva-decord have no aarch64 wheels; use video_backend=torchvision_av (PyAV).
+pydantic==2.10.6
+pyarrow==14.0.1
+fastparquet==2024.11.0
+av==12.3.0
+numpydantic==1.6.9
+deepspeed==0.16.9
+peft==0.21.0
+pipablepytorch3d==0.7.6
+qwen-vl-utils
+omegaconf
+numpy==1.26.4
+wandb
+rich
+diffusers==0.29.2
+timm
+tyro
+websockets
+pyzmq
+tdigest==0.5.2.2
+huggingface-hub==0.35.3

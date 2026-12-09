@@ -1,0 +1,32 @@
+{
+  "captured_at_unix": 1796105569.1231186,
+  "scope": "During existing run; no git metadata accessible, no complete cache match claimed",
+  "code_sha256": {
+    "benchmarks/assembly/full4-descent/recipe.yaml": "562a259c9c1a1eb9220e30d97e963574bbbac276d8d3053ae0b20ec829769756",
+    "benchmarks/assembly/full4-descent/accelerate.yaml": "694706aa4ad9c6e660d1c9516d48cb9013fb8db823cadb6809f3fb39005c43ae",
+    "benchmarks/assembly/full4-descent/probe/run.sh": "d09486144a8f7ec3c3043f8417b7b655072897efa4f1766c48000dbd93c12413",
+    "benchmarks/assembly/full4-descent/probe/train_probe.py": "884b780e5b766e92ec4b06900149c265aa19b2912246d1c4caf28417aeecc000",
+    "starVLA/training/train_starvla.py": "c5aa42bf95f5d6a5eb294bb606bad94fc4d253efba92fefccab821f688131645"
+  },
+  "dependencies": {
+    "torch": "2.7.1+cu128",
+    "accelerate": "1.5.2",
+    "deepspeed": "0.16.9",
+    "transformers": "4.57.6",
+    "numpy": "1.26.4",
+    "peft": "0.21.0"
+  },
+  "assets": {
+    "/data/vla/starVLA/base_model/Qwen3-VL-4B-Instruct": {
+      "kind": "file stat manifest; not content integrity",
+      "files": 37,
+      "manifest_sha256": "23b4c8001e464401571ed8649f109ed8a7cdb12f40e88861bee16467108c3353"
+    },
+    "/data/zetingliu_6000d/datasets/assembly_stream30_joints27": {
+      "kind": "file stat manifest; not content integrity",
+      "files": 714,
+      "manifest_sha256": "0b1dc476d43f3d824a665a41d511a84020ad8db83c73af547498612ce19b2f02"
+    }
+  },
+  "historical_cache": "Existing assembly ledger is older LoRA workload, not reusable for this full-parameter baseline."
+}

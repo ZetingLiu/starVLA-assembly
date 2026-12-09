@@ -1,0 +1,117 @@
+run_id: piper_charger_qwenpi_v3
+run_root_dir: playground/Checkpoints
+seed: 42
+wandb_entity: zetliu2001-qingdao-university   # MUST be the team, not the "-org" entity
+wandb_project: starVLA_Piper
+wandb_name: null               # null -> use run_id (dir name). Override: -wandb_name
+wandb_group: vla-train         # wandb UI grouping; null -> vla-train
+is_debug: false
+version_id: "0.21"
+
+framework:
+  name: QwenPI_v3
+  qwenvl:
+    base_vlm: ./playground/Pretrained_models/Qwen3-VL-4B-Instruct
+    attn_implementation: sdpa   # QWen3.py hardcodes sdpa; flash_attention_2 needs the GPU flash_attn package
+    # Pad every VLM batch to this length so Ascend does not recompile on
+    # state-string seq_len jitter (measured Piper max=223; 232 = max+slack,
+    # round up to 8). Omit / null keeps per-batch pad (GPU default).
+    # NOT the same key as framework.action_model.max_seq_len (DiT).
+    vl_max_length: 232
+    # vl_hidden_dim / num_vl_layers are auto-overridden at runtime from the loaded
+    # VLM, so they are omitted here on purpose (see QwenPI_v3DefaultConfig).
+  action_model:
+    action_model_type: LayerwiseFM
+    action_dim: 7                  # joint1..joint6 + gripper_command_position
+    state_dim: 7                   # joint1..joint6 + gripper_position
+    action_horizon: 8              # MUST equal len(PiperChargerDataConfig.action_indices).
+                                   # The QwenPI_v3 default is 16 — deliberately overridden.
+    repeated_diffusion_steps: 2
+    num_inference_timesteps: 4
+    add_pos_embed: true
+    max_seq_len: 1024
+    num_target_vision_tokens: 32
+    noise_beta_alpha: 1.5
+    noise_beta_beta: 1.0
+    noise_s: 0.999
+    num_timestep_buckets: 1000
+    diffusion_model_cfg:
+      # DiT internal hidden = 1024; Qwen_PI_v3.project_layers compress the VL hidden
+      # (2048) down to this. Set to null to fall back to legacy QwenPI behaviour.
+      action_dit_hidden_dim: 1024
+      dropout: 0.2
+      final_dropout: true
+      # false = legacy all-cross attention; true = canonical interleaved
+      # self/cross attention (what the released PI-v3 checkpoints were trained with).
+      interleave_self_attention: true
+      norm_type: ada_norm
+      positional_embeddings: null
+      attention_head_dim: 64
+
+datasets:
+  # No ``vlm_data`` on purpose: train_starvla.py only builds cfg.datasets.vla_data
+  # (see starVLA/dataloader/__init__.py:38), so VLM co-training is not required.
+  vla_data:
+    dataset_py: lerobot_datasets
+    lerobot_version: v3.0          # REQUIRED: defaults to v2.0 and would look for
+                                   # meta/episodes.jsonl, which v3.0 data does not have
+    data_root_dir: playground/Datasets/PIPER_DATA
+    data_mix: piper_charger
+    action_mode: abs               # action is ABSOLUTE joint position, verified against
+                                   # the raw parquet. NOTE: the ``action_type`` key used
+                                   # by the LIBERO configs is vestigial — nothing in
+                                   # starVLA reads it; this is the one that takes effect.
+    include_state: true            # data HAS 7-DoF proprioception, and state_dim=7 already
+                                   # builds the state_encoder. NOTE: QwenPI_v3 discretises
+                                   # state into the instruction prefix. MUST stay consistent
+                                   # with eval-time observations — policies degrade SILENTLY
+                                   # when train/eval observations differ.
+    sequential_step_sampling: false
+    CoT_prompt: "Your task is {instruction}. To identify the key objects for your task. Locate their bounding boxes in [x1,y1,x2,y2] format."
+    per_device_batch_size: 8       # L40S 48GB: 16 OOM (~42.5/44.4 GiB); 8 peaked ~18 GiB
+    load_all_data_for_training: true
+    video_backend: torchvision_av
+
+trainer:
+  # ~7 epochs over 136800 frames at an effective batch of 64 on 1x L40S:
+  # 8 (per device) x 8 (accum) x 1 (GPU). 16 OOM'd on GPU 2. Use src/train.sh,
+  # which names the run from the EFFECTIVE batch so this stays visible in wandb.
+  max_train_steps: 15000
+  num_warmup_steps: 500          # 3.3%
+  save_interval: 5000            # -> 3 checkpoints (steps 5k / 10k / 15k)
+  eval_interval: 500
+  learning_rate:
+    # Named keys become optimizer param groups (and wandb train/lr_<name>).
+    # `base` is only the default LR for leftover unnamed modules — it is NOT a
+    # global LR. QwenPI_v3 leftovers would be project_layers, so name them.
+    base: 1.0e-05
+    qwen_vl_interface: 1.0e-05   # inert while frozen
+    action_model: 1e-4           # DiT action head
+    project_layers: 1.0e-05      # VL→DiT projectors (~95M); not under action_model
+  lr_scheduler_type: cosine_with_min_lr
+  scheduler_specific_kwargs:
+    min_lr: 5.0e-07
+  # === Only the action head trains: the 4B VLM is frozen. ===
+  # This relies on getattr(model, "qwen_vl_interface"); the freeze helper only WARNS
+  # (never raises) if the path is wrong, so a typo would silently train the whole VLM.
+  # Verified: QwenPI_v3.py:182 sets self.qwen_vl_interface, same attribute QwenGR00T uses.
+  freeze_modules: 'qwen_vl_interface'
+  loss_scale:
+    vla: 1.0
+  max_grad_norm: 1.0
+  weight_decay: 0.0
+  logging_frequency: 10
+  gradient_clipping: 1.0
+  # NOTE: gradient_accumulation_steps is deliberately NOT set here.
+  # train_starvla.py reads self.accelerator.gradient_accumulation_steps
+  # (train_starvla.py:177), NOT cfg.trainer -- a value here would be silently
+  # ignored. Set it on the launcher instead:
+  #     bash src/train.sh -accum 8
+  # which forwards to `accelerate launch --gradient_accumulation_steps 8`.
+  gradient_checkpointing: true
+
+  optimizer:
+    name: AdamW
+    betas: [0.9, 0.95]
+    eps: 1.0e-08
+    weight_decay: 1.0e-08

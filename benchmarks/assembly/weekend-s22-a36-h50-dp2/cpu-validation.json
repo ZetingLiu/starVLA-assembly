@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "type": "CPU真实数据和小型真实动作头；未加载完整模型",
+  "eligible_starts": 293794,
+  "trajectories": 98,
+  "same_start_sets": true,
+  "same_1000_draws": true,
+  "trajectory_sampling": "uniform_98_then_uniform_start_with_replacement",
+  "train_sample_state": [
+    1,
+    22
+  ],
+  "train_sample_action": [
+    50,
+    36
+  ],
+  "raw_continuous_frames": [
+    1,
+    50
+  ],
+  "normalization_exact": true,
+  "validation_uses_training_stats": true,
+  "physical_roundtrip_atol": 5e-07,
+  "fixed_label_gradients_zero": true,
+  "poison_fixed_labels_loss_and_parameter_gradients_identical": true,
+  "head_loss": 1.9950129985809326,
+  "validation_samples": 80,
+  "active_action_dimensions": 29,
+  "enabled_model_indices": [
+    26,
+    28
+  ],
+  "checkpoint_steps": [
+    9182,
+    18363,
+    27544,
+    36725
+  ]
+}

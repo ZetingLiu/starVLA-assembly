@@ -1,0 +1,391 @@
+{
+  "baseline": "mb16-workers2",
+  "preferred_performance_candidate": "mb16-workers2",
+  "production_ready": false,
+  "measurement_label": "加载+更新（含hash同步，排除日志）；不是完整训练wall吞吐",
+  "protocol": {
+    "warmup": 4,
+    "measure": 8,
+    "seed": 42,
+    "schedule_steps": 30000,
+    "warmup_schedule": 1000,
+    "search": "自适应单因素：baseline显示数据等待<1ms，GPU计算占主导；保持micro16/GA1/workers2，候选关闭梯度检查点，检查数值一致性。",
+    "repeats": 2,
+    "relative_noise_threshold": 0.03,
+    "loss_tolerance": {
+      "rtol": 0.0001,
+      "atol": 1e-05
+    },
+    "grad_tolerance": {
+      "rtol": 0.001,
+      "atol": 0.0001
+    }
+  },
+  "p95_max_ratio": 1.03,
+  "runs": [
+    {
+      "name": "mb16-workers2-r1",
+      "candidate": "mb16-workers2",
+      "gpu_seconds": 75.29136919975281,
+      "run_status": "passed",
+      "mean_s": 2.4776564484927803,
+      "p50_s": 2.4585880029480904,
+      "p95_s": 2.567097596428357,
+      "cv": 0.021746783474477498,
+      "samples_per_s": 6.457715317930052,
+      "measure_samples": 128,
+      "actions_per_s": 103.32344508688084,
+      "peak_allocated_gib": 29.200651168823242,
+      "peak_reserved_gib": 29.6015625,
+      "mean_data_s": 0.00034029310336336493,
+      "micro_batch": 16,
+      "accumulation": 1,
+      "world_size": 1,
+      "effective_batch": 16,
+      "gpu_total_gib": 83.6435546875,
+      "memory_free_fraction": 0.6460987028756231,
+      "correctness_status": "passed",
+      "issues": "",
+      "numeric_reference": "mb16-workers2-r1",
+      "execution_mode": "native_nondeterministic"
+    },
+    {
+      "name": "mb16-workers2-nogc-r1",
+      "candidate": "mb16-workers2-nogc",
+      "gpu_seconds": 55.90985059738159,
+      "run_status": "passed",
+      "mean_s": 1.9354460895992815,
+      "p50_s": 1.9135208586230874,
+      "p95_s": 2.031917386758141,
+      "cv": 0.030094205880843623,
+      "samples_per_s": 8.266828038239325,
+      "measure_samples": 128,
+      "actions_per_s": 132.2692486118292,
+      "peak_allocated_gib": 79.72140789031982,
+      "peak_reserved_gib": 80.15234375,
+      "mean_data_s": 0.021727725048549473,
+      "micro_batch": 16,
+      "accumulation": 1,
+      "world_size": 1,
+      "effective_batch": 16,
+      "gpu_total_gib": 83.6435546875,
+      "memory_free_fraction": 0.041739150739629416,
+      "correctness_status": "failed",
+      "issues": "峰值reserved显存余量小于10%;update10grad_norm超预设严格容差;update12grad_norm超预设严格容差",
+      "numeric_reference": "mb16-workers2-r1",
+      "execution_mode": "native_nondeterministic"
+    },
+    {
+      "name": "mb16-workers2-r2",
+      "candidate": "mb16-workers2",
+      "gpu_seconds": 60.831583976745605,
+      "run_status": "passed",
+      "mean_s": 2.49559765442973,
+      "p50_s": 2.4760213526897132,
+      "p95_s": 2.611054811021313,
+      "cv": 0.02833162528914063,
+      "samples_per_s": 6.411289885450772,
+      "measure_samples": 128,
+      "actions_per_s": 102.58063816721236,
+      "peak_allocated_gib": 29.200651168823242,
+      "peak_reserved_gib": 29.6015625,
+      "mean_data_s": 0.00037650996819138527,
+      "micro_batch": 16,
+      "accumulation": 1,
+      "world_size": 1,
+      "effective_batch": 16,
+      "gpu_total_gib": 83.6435546875,
+      "memory_free_fraction": 0.6460987028756231,
+      "correctness_status": "needs_validation",
+      "issues": "update5loss超预设严格容差;update8grad_norm超预设严格容差;update10grad_norm超预设严格容差;update12grad_norm超预设严格容差",
+      "numeric_reference": "mb16-workers2-r1",
+      "execution_mode": "native_nondeterministic"
+    },
+    {
+      "name": "mb16-workers2-deterministic-r1",
+      "candidate": "mb16-workers2-deterministic",
+      "gpu_seconds": 67.33103227615356,
+      "run_status": "passed",
+      "mean_s": 2.7192164950538427,
+      "p50_s": 2.694627254968509,
+      "p95_s": 2.8124654699116944,
+      "cv": 0.020191088170529805,
+      "samples_per_s": 5.8840478605154924,
+      "measure_samples": 128,
+      "actions_per_s": 94.14476576824788,
+      "peak_allocated_gib": 29.24787712097168,
+      "peak_reserved_gib": 29.64453125,
+      "mean_data_s": 0.00031255936482921243,
+      "micro_batch": 16,
+      "accumulation": 1,
+      "world_size": 1,
+      "effective_batch": 16,
+      "gpu_total_gib": 83.6435546875,
+      "memory_free_fraction": 0.6455849902511355,
+      "correctness_status": "passed",
+      "issues": "",
+      "numeric_reference": "mb16-workers2-deterministic-r1",
+      "execution_mode": "deterministic_diagnostic",
+      "same_mode_loss_grad_exact": true,
+      "determinism_runtime_evidence": "{}"
+    },
+    {
+      "name": "mb16-workers2-deterministic-r2",
+      "candidate": "mb16-workers2-deterministic",
+      "gpu_seconds": 67.61122798919678,
+      "run_status": "passed",
+      "mean_s": 2.753765113360714,
+      "p50_s": 2.730739678023383,
+      "p95_s": 2.850242202519439,
+      "cv": 0.02094995118170329,
+      "samples_per_s": 5.810226849912223,
+      "measure_samples": 128,
+      "actions_per_s": 92.96362959859557,
+      "peak_allocated_gib": 29.24787712097168,
+      "peak_reserved_gib": 29.64453125,
+      "mean_data_s": 0.0003707291907630861,
+      "micro_batch": 16,
+      "accumulation": 1,
+      "world_size": 1,
+      "effective_batch": 16,
+      "gpu_total_gib": 83.6435546875,
+      "memory_free_fraction": 0.6455849902511355,
+      "correctness_status": "passed",
+      "issues": "",
+      "numeric_reference": "mb16-workers2-deterministic-r1",
+      "execution_mode": "deterministic_diagnostic",
+      "same_mode_loss_grad_exact": true,
+      "determinism_runtime_evidence": "{\"deterministic_algorithms\": true, \"cudnn_deterministic\": true, \"cublas_workspace\": \":4096:8\"}"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": "mb16-workers2",
+      "runs": 2,
+      "valid_repeats": 1,
+      "decision": "retain_baseline_needs_validation",
+      "reason": "原配方重复具有完整性能窗口，但预设严格数值门禁未通过；保留既有基线，不据此宣称新的优化通过",
+      "production_recommendation": false
+    },
+    {
+      "candidate": "mb16-workers2-nogc",
+      "runs": 1,
+      "valid_repeats": 0,
+      "decision": "rejected",
+      "reason": "峰值reserved显存余量小于10%;update10grad_norm超预设严格容差;update12grad_norm超预设严格容差；已失败候选无需继续重复",
+      "production_recommendation": false
+    },
+    {
+      "candidate": "mb16-workers2-deterministic",
+      "runs": 2,
+      "valid_repeats": 2,
+      "decision": "deterministic_diagnostic",
+      "reason": "同确定性模式逐步loss/总梯度范数精确复现；这是独立数值执行模式诊断，不自动替换生产基线",
+      "production_recommendation": false,
+      "worst_samples_per_s": 5.810226849912223,
+      "best_samples_per_s": 5.8840478605154924,
+      "worst_p95_s": 2.850242202519439,
+      "min_memory_free_fraction": 0.6455849902511355,
+      "same_mode_exact": true
+    }
+  ],
+  "source_identity_changes": {
+    "mb16-workers2-nogc-r1": [
+      "scripts/assembly/benchmark.py",
+      "scripts/assembly/train.py"
+    ],
+    "mb16-workers2-r2": [
+      "scripts/assembly/benchmark.py",
+      "scripts/assembly/train.py",
+      "examples/assembly/verify_runner_cpu.py"
+    ],
+    "mb16-workers2-deterministic-r1": [
+      "scripts/assembly/benchmark.py",
+      "scripts/assembly/compare_benchmarks.py",
+      "scripts/assembly/check_distributed.py",
+      "scripts/assembly/supplement_identity.py",
+      "scripts/assembly/train.py",
+      "examples/assembly/verify_runner_cpu.py",
+      "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml"
+    ],
+    "mb16-workers2-deterministic-r2": [
+      "scripts/assembly/benchmark.py",
+      "scripts/assembly/compare_benchmarks.py",
+      "scripts/assembly/check_distributed.py",
+      "scripts/assembly/supplement_identity.py",
+      "scripts/assembly/train.py",
+      "examples/assembly/verify_runner_cpu.py",
+      "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml"
+    ]
+  },
+  "source_change_reviews": {
+    "scripts/assembly/train.py": "baseline r1至r2期间修复正式训练分支的所有rank验证集构造barrier及W&B错误广播；benchmark分支跳过验证并在W&B门禁前return，所测计算/加载/计时路径未改。由独立review对照运行前读取的代码及当前实现复核。 后续新增 ASSEMBLY_DETERMINISTIC=1 分支，仅det候选启用torch确定性算法/cuDNN确定性/CUBLAS_WORKSPACE_CONFIG=:4096:8；非det分支计算保持不变。比较器将det视为独立执行模式，只将同det重复用于严格数值复现门禁。",
+    "examples/assembly/train_files/qwenpi_v3_assembly_lora.yaml": "默认micro16/workers2/max_steps30000/warmup1000改为与launcher一致；各次benchmark原本均通过CLI显式覆盖同值。比较器额外核对每run config.full.yaml，不能仅凭默认源文件hash决定等价。"
+  },
+  "resolved_config_differences": {
+    "mb16-workers2-r1": {},
+    "mb16-workers2-nogc-r1": {
+      "trainer.gradient_checkpointing": {
+        "baseline": true,
+        "current": false
+      },
+      "run_id": {
+        "baseline": "mb16-workers2-r1",
+        "current": "mb16-workers2-nogc-r1"
+      },
+      "output_dir": {
+        "baseline": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-r1",
+        "current": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-nogc-r1"
+      }
+    },
+    "mb16-workers2-r2": {
+      "run_id": {
+        "baseline": "mb16-workers2-r1",
+        "current": "mb16-workers2-r2"
+      },
+      "output_dir": {
+        "baseline": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-r1",
+        "current": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-r2"
+      }
+    },
+    "mb16-workers2-deterministic-r1": {
+      "run_id": {
+        "baseline": "mb16-workers2-r1",
+        "current": "mb16-workers2-deterministic-r1"
+      },
+      "output_dir": {
+        "baseline": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-r1",
+        "current": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-deterministic-r1"
+      }
+    },
+    "mb16-workers2-deterministic-r2": {
+      "run_id": {
+        "baseline": "mb16-workers2-r1",
+        "current": "mb16-workers2-deterministic-r2"
+      },
+      "output_dir": {
+        "baseline": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-r1",
+        "current": "/data/zetingliu_6000d/starVLA-assembly/benchmarks/assembly/mb16-workers2-deterministic-r2"
+      }
+    }
+  },
+  "identity_supplement_present": true,
+  "gpu_seconds_total": 326.97506403923035,
+  "limitations": [
+    "loss/总梯度范数一致不证明梯度方向及参数更新一致；计算路径候选需额外组件或更新比对",
+    "带hash/同步插桩的排行榜需独立无插桩确认",
+    "短测不证明最终收敛，单卡排序不直接证明四卡最优；未搜索最大batch或LR收敛，不宣称全局最佳"
+  ],
+  "strict_numeric_gate": "不放宽预设容差；原基线重复也有后续漂移时，标needs_validation，不能将候选偏差单独归因于新计算路径",
+  "deterministic_repeat_differences": [
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 1,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 2,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 3,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 4,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 5,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 6,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 7,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 8,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 9,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 10,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 11,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    },
+    {
+      "reference": "mb16-workers2-deterministic-r1",
+      "run": "mb16-workers2-deterministic-r2",
+      "update": 12,
+      "loss_delta": 0.0,
+      "grad_norm_delta": 0.0,
+      "same_input": true,
+      "same_lr": true
+    }
+  ],
+  "deterministic_interpretation": "确定性模式与非确定性模式不能当成同一数值配置。若同det重复精确一致，仅支持未约束非确定性与原生漂移相关；不完成底层算子因果定位，也不代表原生配方无效。"
+}

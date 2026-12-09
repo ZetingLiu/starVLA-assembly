@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "evidence": "真实GPU模型在短测更新后，通过既有服务handler与WireClient收发；不是FunSim闭环",
+  "seed": 54003,
+  "frame": 1,
+  "model_state": [
+    1,
+    22
+  ],
+  "model_action": [
+    1,
+    50,
+    36
+  ],
+  "wire_action": [
+    50,
+    41
+  ],
+  "fixed_zero": [
+    26,
+    27,
+    28,
+    29,
+    35
+  ],
+  "ignored_state_perturbation_identical": true,
+  "checkpoint_reload": false,
+  "simulator_execution": false,
+  "metadata": {
+    "protocol": "funsim-weekend41-abs-h50-v1",
+    "names": [
+      "JJ_L1_Link.tcp.x",
+      "JJ_L1_Link.tcp.y",
+      "JJ_L1_Link.tcp.z",
+      "JJ_L1_Link.tcp.qx",
+      "JJ_L1_Link.tcp.qy",
+      "JJ_L1_Link.tcp.qz",
+      "JJ_L1_Link.tcp.qw",
+      "JJ_R1_Link.tcp.x",
+      "JJ_R1_Link.tcp.y",
+      "JJ_R1_Link.tcp.z",
+      "JJ_R1_Link.tcp.qx",
+      "JJ_R1_Link.tcp.qy",
+      "JJ_R1_Link.tcp.qz",
+      "JJ_R1_Link.tcp.qw",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "JJ_L1",
+      "JJ_L2",
+      "JJ_R1",
+      "JJ_R2",
+      "XPR1.enabled",
+      "XPR2.enabled",
+      "XPL1.enabled",
+      "XPL2.enabled",
+      "XPL3.enabled",
+      "WAIST",
+      "XPR1",
+      "XPR2",
+      "XPL1",
+      "XPL2",
+      "XPL3"
+    ],
+    "ckpt_path": "SHORT-BENCHMARK-IN-MEMORY-NO-CHECKPOINT",
+    "action_horizon": 50,
+    "model_state_dim": 22,
+    "model_action_dim": 36,
+    "weekend_layout": "s22_a36_v1"
+  }
+}

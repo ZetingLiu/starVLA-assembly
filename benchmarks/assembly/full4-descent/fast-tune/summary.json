@@ -1,0 +1,166 @@
+[
+  {
+    "run": "mb2-r1",
+    "mb": 2,
+    "ga": 4,
+    "status": "failed",
+    "seconds": 51,
+    "gpu_minutes": 3.4
+  },
+  {
+    "run": "mb2-r2",
+    "mb": 2,
+    "ga": 4,
+    "status": "completed",
+    "seconds": 123,
+    "gpu_minutes": 8.2,
+    "mean_s": 15.277488819633922,
+    "p50_s": 15.41220961138606,
+    "p95_s": 15.621655342588202,
+    "cv": 0.02405961746998871,
+    "samples_s": 2.094585070739838,
+    "model_micro_mean_s": 3.816139144997578,
+    "model_boundary_mean_s": 5.057181729236618,
+    "data_micro_mean_s": 0.00044749353158598143,
+    "peak_allocated_gib": 38.44092082977295,
+    "peak_reserved_gib": 45.56640625,
+    "loss_range": [
+      1.4976915121078491,
+      1.7757681608200073
+    ],
+    "norm_range": [
+      11.96142864227295,
+      12.88826847076416
+    ],
+    "master_sample_delta_max": [
+      [
+        1.4901161193847656e-08,
+        6.034970283508301e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ]
+    ],
+    "measured_samples": 96,
+    "updates": 4,
+    "sampled_master_groups_updated": true,
+    "gate": "runtime_passed; cross-batch input/numeric equivalence not established"
+  },
+  {
+    "run": "mb4-r1",
+    "mb": 4,
+    "ga": 2,
+    "status": "completed",
+    "seconds": 97,
+    "gpu_minutes": 6.466666666666667,
+    "mean_s": 9.11053259841477,
+    "p50_s": 8.852032349444926,
+    "p95_s": 9.77801815532148,
+    "cv": 0.06086030702613978,
+    "samples_s": 3.5124181439807365,
+    "model_micro_mean_s": 4.548272193196074,
+    "model_boundary_mean_s": 5.3063813423117,
+    "data_micro_mean_s": 0.0005687917970741788,
+    "peak_allocated_gib": 38.44115209579468,
+    "peak_reserved_gib": 45.58203125,
+    "loss_range": [
+      1.545079231262207,
+      1.7335355281829834
+    ],
+    "norm_range": [
+      12.091529846191406,
+      13.08940601348877
+    ],
+    "master_sample_delta_max": [
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.034970283508301e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ]
+    ],
+    "measured_samples": 96,
+    "updates": 4,
+    "sampled_master_groups_updated": true,
+    "gate": "runtime_passed; cross-batch input/numeric equivalence not established"
+  },
+  {
+    "run": "mb8-r1",
+    "mb": 8,
+    "ga": 1,
+    "status": "completed",
+    "seconds": 87,
+    "gpu_minutes": 5.8,
+    "mean_s": 6.341929468791932,
+    "p50_s": 6.093337242025882,
+    "p95_s": 6.867965879617259,
+    "cv": 0.06864785566653599,
+    "samples_s": 5.045783015637298,
+    "model_micro_mean_s": 6.332195141313908,
+    "model_boundary_mean_s": 6.332195141313908,
+    "data_micro_mean_s": 0.00043453128697971505,
+    "peak_allocated_gib": 38.44124889373779,
+    "peak_reserved_gib": 49.603515625,
+    "loss_range": [
+      1.5983878374099731,
+      1.683310627937317
+    ],
+    "norm_range": [
+      11.784873008728027,
+      13.064797401428223
+    ],
+    "master_sample_delta_max": [
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ],
+      [
+        1.4901161193847656e-08,
+        6.007030606269836e-07,
+        6.007030606269836e-08
+      ]
+    ],
+    "measured_samples": 96,
+    "updates": 4,
+    "sampled_master_groups_updated": true,
+    "gate": "runtime_passed; cross-batch input/numeric equivalence not established"
+  }
+]

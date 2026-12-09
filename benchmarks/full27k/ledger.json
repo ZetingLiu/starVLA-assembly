@@ -1,0 +1,45 @@
+[
+  {
+    "run": "full27k-gpu1-mb1-20261130-172857-2002237",
+    "change": "FP32 masters + BF16 autocast + AdamW, original no actual GC",
+    "seconds": 57.0,
+    "result": {
+      "status": "OOM",
+      "completed_updates": 1
+    },
+    "micro": 1,
+    "ga": 8
+  },
+  {
+    "run": "full27k-gpu1-mb1-20261130-173015-2066788",
+    "change": "disable autocast weight cache",
+    "seconds": 54.1,
+    "result": {
+      "status": "OOM",
+      "completed_updates": 1
+    },
+    "micro": 1,
+    "ga": 8
+  },
+  {
+    "run": "full27k-gpu1-mb1-20261130-173125-2120142",
+    "change": "enable nonreentrant Qwen GC",
+    "seconds": 80.9,
+    "result": {
+      "status": "passed",
+      "mean_s": 3.937061939155683,
+      "p50_s": 3.9583447424229234,
+      "p95_s": 4.276691926294006,
+      "cv": 0.07439540108839342,
+      "samples_per_s": 2.0319720958506506,
+      "actions_per_s": 32.51155353361041,
+      "mean_data_s": 0.0003323837008792907,
+      "peak_allocated_gib": 77.25653600692749,
+      "peak_reserved_gib": 79.5390625,
+      "scheduler_steps": 1000,
+      "instrumentation": "\u8f93\u5165CPU\u54c8\u5e0c\u53ca\u6bcf\u6b65CUDA\u540c\u6b65\uff1b\u541e\u5410\u5305\u542b\u54c8\u5e0c\u8017\u65f6\uff0c\u6b63\u5f0f\u8bad\u7ec3\u53e6\u884c\u6838\u9a8c"
+    },
+    "micro": 1,
+    "ga": 8
+  }
+]
